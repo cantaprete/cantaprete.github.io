@@ -97,7 +97,10 @@ img { max-width: 100%; height: auto; }
   color: var(--muted); font-size: 1.0625rem; }
 .home-book-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px; }
+.home-book-card { min-width: 0; }
 .home-book-link { display: block; min-width: 0; }
+.home-book-card .publication-caption { margin-top: var(--space-3); }
+.home-book-card .publication-caption h3 { font-size: 1.125rem; }
 .book-cover { width: 100%; aspect-ratio: 3 / 4; display: grid;
   place-items: center; overflow: hidden; }
 .book-cover img { display: block; width: 100%; height: 100%; object-fit: contain; }
@@ -168,16 +171,17 @@ table { width: 100%; border-collapse: collapse; }
 th, td { padding: .75rem; border-bottom: 1px solid var(--rule); text-align: left; }
 .portfolio-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--gutter) var(--gutter); }
+.portfolio-section + .portfolio-section { margin-top: var(--space-7); }
 .portfolio-item { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr);
   align-items: start; gap: var(--space-5); min-width: 0;
   border-top: 1px solid var(--rule); padding-top: var(--space-5); }
-.portfolio-details { min-width: 0; overflow-wrap: anywhere; }
-.portfolio-details h2 { font-size: var(--h3); }
-.publication-meta { display: grid; gap: var(--space-2); margin: 0 0 var(--space-4); }
-.publication-meta > div { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr);
-  gap: var(--space-2); }
-.publication-meta dt { color: var(--muted); font-family: var(--sans); font-size: var(--small); align-self: end;}
-.publication-meta dd { margin: 0; overflow-wrap: anywhere; }
+.publication-caption { min-width: 0; overflow-wrap: anywhere; }
+.publication-caption h3 { margin: 0; font-size: var(--h3); }
+.publication-imprint, .publication-role { margin: var(--space-2) 0 0; }
+.publication-imprint { color: var(--muted); font-family: var(--sans); font-size: var(--small); }
+.publication-role { font-family: var(--sans); font-size: var(--small); }
+.publication-contributions { margin: var(--space-2) 0 0; padding: 0; list-style: none;
+  font-family: var(--serif); font-style: italic; }
 .page-hero { padding-block: var(--space-8) var(--space-6); border-bottom: 2px solid var(--ink); }
 .page-hero > * { text-align: center;/*max-width: 22ch;*/ }
 .compact-content { padding-block: var(--space-7); }

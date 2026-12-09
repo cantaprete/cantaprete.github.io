@@ -1,9 +1,9 @@
 +++
-title = "Libri"
+title = "Libri e pubblicazioni"
 description = "Opere e contributi editoriali di Jacopo Donati."
 layout = "portfolio"
 menus = ['top', 'footer']
 weight = 3
 +++
 
-Libri e pubblicazioni a cui ho contribuito come autore o curatore, dalla narrativa alla divulgazione per bambini e ragazzi.
+Libri che ho scritto, raccolte e riviste a cui ho contribuito e pubblicazioni che ho curato.

@@ -1,3 +1,4 @@
+
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
@@ -7,6 +8,7 @@
       "position": 1,
       "featured": true,
       "coverId": "9788854422315",
+      "role": "author",
       "item": {
         "@type": "Book",
         "name": "Esploratori coraggiosi",
@@ -15,23 +17,30 @@
           "name": "Jacopo Donati"
         },
         "datePublished": "2026-09-14",
-        "numberOfPages": "64",
+        "numberOfPages": 64,
         "url": "https://www.whitestar.it/product-page/esploratori-coraggiosi"
       }
     },
     {
       "@type": "ListItem",
       "position": 2,
+      "featured": false,
       "coverId": "9771973642009",
+      "role": "contributor",
+      "contributionType": "racconto",
+      "contributionTitles": [
+        "Il mistero della statua che fa le smorfie",
+        "Un concerto nel corpo umano",
+        "Il libro dalla copertina d'oro",
+        "Il misterioso caso della fragolina capricciosa"
+      ],
       "item": {
-        "@type": "CreativeWork",
+        "@type": "Periodical",
         "name": "Focus Pico",
-        "author": {
+        "contributor": {
           "@type": "Person",
           "name": "Jacopo Donati"
-        },
-        "datePublished": "2026-03-06",
-        "numberOfPages": "34"
+        }
       }
     },
     {
@@ -39,6 +48,7 @@
       "position": 3,
       "featured": true,
       "coverId": "9788854060708",
+      "role": "author",
       "item": {
         "@type": "Book",
         "name": "Creature Fantastiche. Storie e leggende dal mondo",
@@ -47,7 +57,7 @@
           "name": "Jacopo Donati"
         },
         "datePublished": "2025-11-07",
-        "numberOfPages": "64",
+        "numberOfPages": 64,
         "url": "https://www.whitestar.it/product-page/creature-fantastiche-storie-e-leggende-dal-mondo/",
         "publisher": {
           "@type": "Organization",
@@ -60,15 +70,20 @@
       "position": 4,
       "featured": true,
       "coverId": "9788866568810",
+      "role": "contributor",
+      "contributionType": "racconto",
+      "contributionTitles": [
+        "Bassa marea"
+      ],
       "item": {
         "@type": "Book",
         "name": "Black",
-        "author": {
+        "contributor": {
           "@type": "Person",
           "name": "Jacopo Donati"
         },
         "datePublished": "2025-04-01",
-        "numberOfPages": "96",
+        "numberOfPages": 96,
         "url": "https://www.edizioniel.com/prodotto/black-9788866568810/",
         "publisher": {
           "@type": "Organization",
@@ -81,15 +96,20 @@
       "position": 5,
       "featured": false,
       "coverId": "9788833645421",
+      "role": "contributor",
+      "contributionType": "racconto",
+      "contributionTitles": [
+        "Acqua minerale"
+      ],
       "item": {
         "@type": "Book",
         "name": "Il mondo è da rifare",
-        "author": {
+        "contributor": {
           "@type": "Person",
           "name": "Jacopo Donati"
         },
         "datePublished": "2023-01-24",
-        "numberOfPages": "116",
+        "numberOfPages": 116,
         "url": "https://www.pendragon.it/catalogo/produzione-varia/varia/il-mondo-è-da-rifare-detail.html",
         "publisher": {
           "@type": "Organization",
@@ -102,15 +122,20 @@
       "position": 6,
       "featured": false,
       "coverId": "9788893470636",
+      "role": "contributor",
+      "contributionType": "racconto",
+      "contributionTitles": [
+        "Esproprio proletario"
+      ],
       "item": {
         "@type": "Book",
         "name": "Misteri e manicaretti a Bologna",
-        "author": {
+        "contributor": {
           "@type": "Person",
           "name": "Jacopo Donati"
         },
         "datePublished": "2019-06-06",
-        "numberOfPages": "250",
+        "numberOfPages": 250,
         "url": "https://www.librisumisura.com/products/misteri-e-manicaretti-a-bologna",
         "publisher": {
           "@type": "Organization",
@@ -123,15 +148,20 @@
       "position": 7,
       "featured": false,
       "coverId": "9788893470551",
+      "role": "contributor",
+      "contributionType": "racconto",
+      "contributionTitles": [
+        "Briciole toscane"
+      ],
       "item": {
         "@type": "Book",
         "name": "Misteri e manicaretti con Pellegrino Artusi",
-        "author": {
+        "contributor": {
           "@type": "Person",
           "name": "Jacopo Donati"
         },
         "datePublished": "2018-03-10",
-        "numberOfPages": "192",
+        "numberOfPages": 192,
         "url": "https://www.librisumisura.com/products/copia-del-misteri-e-manicaretti-con-pellegrino-artusi",
         "publisher": {
           "@type": "Organization",
@@ -144,6 +174,7 @@
       "position": 8,
       "featured": false,
       "coverId": "storie-maledette",
+      "role": "editor",
       "item": {
         "@type": "Book",
         "name": "Storie maledette - Brividi d'estate",
@@ -152,7 +183,7 @@
           "name": "Jacopo Donati"
         },
         "datePublished": "2015-06-01",
-        "numberOfPages": "94"
+        "numberOfPages": 94
       }
     },
     {
@@ -160,6 +191,7 @@
       "position": 9,
       "featured": false,
       "coverId": "9788865985878",
+      "role": "editor",
       "item": {
         "@type": "Book",
         "name": "Poche storie, siamo artigiani",
@@ -168,7 +200,7 @@
           "name": "Jacopo Donati"
         },
         "datePublished": "2014-12-01",
-        "numberOfPages": "125",
+        "numberOfPages": 125,
         "url": "https://www.pendragon.it/catalogo/produzione-varia/varia/poche-storie,-siamo-artigiani-detail.html",
         "publisher": {
           "@type": "Organization",
@@ -181,6 +213,7 @@
       "position": 10,
       "featured": false,
       "coverId": "9788861457133",
+      "role": "editor",
       "item": {
         "@type": "Book",
         "name": "Esercizi di riscaldamento",
@@ -189,7 +222,7 @@
           "name": "Jacopo Donati"
         },
         "datePublished": "2014-06-05",
-        "numberOfPages": "150",
+        "numberOfPages": 150,
         "url": "https://www.amazon.it/Esercizi-riscaldamento-J-Donati/dp/8861457134",
         "publisher": {
           "@type": "Organization",
@@ -202,15 +235,20 @@
       "position": 11,
       "featured": false,
       "coverId": "raccontami-una-storia",
+      "role": "contributor",
+      "contributionType": "racconto",
+      "contributionTitles": [
+        "Una volta l'anno"
+      ],
       "item": {
         "@type": "Book",
         "name": "Raccontami una storia",
-        "author": {
+        "contributor": {
           "@type": "Person",
           "name": "Jacopo Donati"
         },
         "datePublished": "2013-01-01",
-        "numberOfPages": "55"
+        "numberOfPages": 55
       }
     },
     {
@@ -218,6 +256,7 @@
       "position": 12,
       "featured": false,
       "coverId": "la-casa-in-testa",
+      "role": "editor",
       "item": {
         "@type": "Book",
         "name": "La casa in testa",
@@ -226,7 +265,7 @@
           "name": "Jacopo Donati"
         },
         "datePublished": "2012-01-01",
-        "numberOfPages": "237"
+        "numberOfPages": 237
       }
     }
   ]

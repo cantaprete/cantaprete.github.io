@@ -17,7 +17,7 @@
     {{- $listItem := . -}}
     {{- $publicListItem := dict -}}
     {{- range $key, $value := $listItem -}}
-      {{- if and (ne $key "featured") (ne $key "coverId") (ne $key "item") -}}
+      {{- if and (not (in (slice "role" "contributionType" "contributionTitles" "featured" "coverId" "item") $key)) -}}
         {{- $publicListItem = merge $publicListItem (dict $key $value) -}}
       {{- end -}}
     {{- end -}}

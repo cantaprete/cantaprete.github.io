@@ -6,7 +6,12 @@
         {
             "label": "Compila (pulisci)",
             "type": "shell",
-            "command": "hugo --cleanDestinationDir"
+            "command": "hugo --cleanDestinationDir",
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
         },
         {
             "label": "Avvia server (pulisci)",

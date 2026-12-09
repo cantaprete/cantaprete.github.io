@@ -35,13 +35,16 @@
           {{ range $featuredBooks }}
             {{ $publication := .item }}
             {{ $publicationID := printf "publication-%s" (urlize (or .coverId $publication.name)) }}
-            <a class="home-book-link" href="/libri/#{{ $publicationID }}" aria-label="Scopri {{ $publication.name }} nella pagina Libri">
-              {{ partial "book-cover.html" (dict
-                "coverId" .coverId
-                "title" $publication.name
-                "sizes" "(max-width: 360px) calc(100vw - 3rem), (max-width: 767px) calc((100vw - 4rem) / 2), (max-width: 1199px) calc(22.5vw - 1.125rem), (max-width: 1440px) 13.5vw, 194px"
-              ) }}
-            </a>
+            <article class="home-book-card">
+              <a class="home-book-link" href="/libri/#{{ $publicationID }}" aria-label="Scopri {{ $publication.name }} nella pagina Libri">
+                {{ partial "book-cover.html" (dict
+                  "coverId" .coverId
+                  "title" $publication.name
+                  "sizes" "(max-width: 360px) calc(100vw - 3rem), (max-width: 767px) calc((100vw - 4rem) / 2), (max-width: 1199px) calc(22.5vw - 1.125rem), (max-width: 1440px) 13.5vw, 194px"
+                ) }}
+              </a>
+              {{ partial "publication-caption.html" . }}
+            </article>
           {{ end }}
           <div class="home-books-intro">
             <p>Racconti, narrativa e libri illustrati per bambini e ragazzi.</p>

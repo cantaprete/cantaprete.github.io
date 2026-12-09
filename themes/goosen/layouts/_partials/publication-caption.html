@@ -1,0 +1,52 @@
+{{- $entry := . -}}
+{{- $publication := $entry.item -}}
+{{- $publisher := $publication.publisher -}}
+{{- $year := "" -}}
+{{- with $publication.datePublished -}}
+  {{- $date := printf "%v" . -}}
+  {{- if ge (len $date) 4 -}}
+    {{- $year = substr $date 0 4 -}}
+  {{- end -}}
+{{- end -}}
+{{- $roleLabel := "" -}}
+{{- if eq $entry.role "author" -}}
+  {{- $roleLabel = "Autore" -}}
+{{- else if eq $entry.role "coauthor" -}}
+  {{- $roleLabel = "Coautore" -}}
+{{- else if eq $entry.role "editor" -}}
+  {{- $roleLabel = "Curatore" -}}
+{{- else if eq $entry.role "contributor" -}}
+  {{- if and (eq $entry.contributionType "racconto") (eq (index $publication "@type") "Book") -}}
+    {{- $roleLabel = "Racconto in antologia" -}}
+  {{- else if and (eq $entry.contributionType "racconto") (eq (index $publication "@type") "Periodical") -}}
+    {{- $roleLabel = "Racconti in rivista" -}}
+  {{- else -}}
+    {{- $roleLabel = "Contributo" -}}
+  {{- end -}}
+{{- end -}}
+{{- $contributionTitles := slice -}}
+{{- range $entry.contributionTitles -}}
+  {{- with . -}}
+    {{- $contributionTitles = $contributionTitles | append . -}}
+  {{- end -}}
+{{- end -}}
+<div class="publication-caption">
+  <h3>{{ $publication.name }}</h3>
+  {{- if or $publisher $year }}
+    <p class="publication-imprint">
+      {{- with $publisher }}{{ partial "book-value.html" . }}{{ end -}}
+      {{- if and $publisher $year }} · {{ end -}}
+      {{- with $year }}{{ . }}{{ end -}}
+    </p>
+  {{- end }}
+  {{- with $roleLabel }}
+    <p class="publication-role">{{ . }}</p>
+  {{- end }}
+  {{- with $contributionTitles }}
+    <ul class="publication-contributions">
+      {{- range . }}
+        <li>{{ . }}</li>
+      {{- end }}
+    </ul>
+  {{- end }}
+</div>

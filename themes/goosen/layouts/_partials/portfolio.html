@@ -6,55 +6,30 @@
 <section class="compact-content">
   <div class="container">
     <div class="lead prose">{{ .Content }}</div>
-    <div class="portfolio-grid" style="margin-top: 3rem;">
-      {{ range hugo.Data.books.itemListElement }}
-        {{ $publication := .item }}
-        {{ $publicationID := printf "publication-%s" (urlize (or .coverId $publication.name)) }}
-        <article class="portfolio-item" id="{{ $publicationID }}">
-          {{ partial "book-cover.html" (dict
-            "coverId" .coverId
-            "title" $publication.name
-            "sizes" "(max-width: 360px) calc(100vw - 3rem), (max-width: 767px) calc((100vw - 5rem) * .35), (max-width: 1199px) calc(15.75vw - .8rem), (max-width: 1440px) 14.5vw, 209px"
-          ) }}
-          <div class="portfolio-details">
-            <h2>{{ $publication.name }}</h2>
-            <dl class="publication-meta">
-              {{ with $publication.datePublished }}
-                {{ $published := printf "%v" . }}
-                <div><dt>Anno</dt><dd><time datetime="{{ $published }}">{{ substr $published 0 4 }}</time></dd></div>
-              {{ end }}
-              {{ with $publication.publisher }}
-                <div><dt>Editore</dt><dd>{{ partial "book-value.html" . }}</dd></div>
-              {{ end }}
-              {{ with $publication.author }}
-                <div><dt>Ruolo</dt><dd>Autore</dd></div>
-              {{ end }}
-              {{ with $publication.editor }}
-                <div><dt>Ruolo</dt><dd>Curatore</dd></div>
-              {{ end }}
-              {{ with $publication.contributor }}
-                <div><dt>Ruolo</dt><dd>Autore di un contributo in opera collettiva</dd></div>
-              {{ end }}
-              {{ if not (or $publication.author $publication.editor $publication.contributor) }}
-                <div><dt>Ruolo</dt><dd>Da verificare</dd></div>
-              {{ end }}
-              {{ with $publication.genre }}
-                <div><dt>Genere</dt><dd>{{ partial "book-value.html" . }}</dd></div>
-              {{ end }}
-              {{ with $publication.audience }}
-                <div><dt>Pubblico</dt><dd>{{ partial "book-value.html" . }}</dd></div>
-              {{ end }}
-              {{ with $publication.numberOfPages }}
-                <div><dt>Pagine</dt><dd>{{ . }}</dd></div>
-              {{ end }}
-            </dl>
-            {{ with $publication.description }}<p>{{ . }}</p>{{ end }}
-            {{ with $publication.url }}
-              <p><a class="publication-link" href="{{ . }}" rel="external">pagina del libro</a></p>
+    {{ $publications := hugo.Data.books.itemListElement }}
+    {{ $books := sort (where $publications "role" "in" (slice "author" "coauthor")) "position" }}
+    {{ $contributions := sort (where $publications "role" "contributor") "position" }}
+    {{ $curated := sort (where $publications "role" "editor") "position" }}
+    {{ range (slice (dict "title" "Libri" "items" $books) (dict "title" "Racconti e contributi" "items" $contributions) (dict "title" "Curatele" "items" $curated)) }}
+      {{ if .items }}
+        <section class="portfolio-section">
+          <h2>{{ .title }}</h2>
+          <div class="portfolio-grid">
+            {{ range .items }}
+              {{ $publication := .item }}
+              {{ $publicationID := printf "publication-%s" (urlize (or .coverId $publication.name)) }}
+              <article class="portfolio-item" id="{{ $publicationID }}">
+                {{ partial "book-cover.html" (dict
+                  "coverId" .coverId
+                  "title" $publication.name
+                  "sizes" "(max-width: 360px) calc(100vw - 3rem), (max-width: 767px) calc((100vw - 5rem) * .35), (max-width: 1199px) calc(15.75vw - .8rem), (max-width: 1440px) 14.5vw, 209px"
+                ) }}
+                {{ partial "publication-caption.html" . }}
+              </article>
             {{ end }}
           </div>
-        </article>
+        </section>
       {{ end }}
-    </div>
+    {{ end }}
   </div>
 </section>
