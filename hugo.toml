@@ -5,6 +5,15 @@ title = 'Jacopo Donati'
 theme = 'goosen'
 enableRobotsTXT = true
 
+[outputs]
+  taxonomy = []
+  term = []
+
+[sitemap]
+  changeFreq = 'monthly'
+  filename = 'sitemap.xml'
+  priority = 0.5
+
 [taxonomies]
   category = ''
   tag = ''

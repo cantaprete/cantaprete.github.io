@@ -7,4 +7,4 @@ weight = 1
     menuHighlighted = true
 +++
 
-Scegli il servizio e consulta il relativo percorso. Le modalità e le tariffe vengono definite in base al progetto.
+Offro servizi editoriali e di scrittura a case editrici, agenzie, studi redazionali, aziende, istituzioni culturali e autori. Lavoro sia su singoli progetti sia nell’ambito di collaborazioni continuative, occupandomi di narrativa, saggistica e divulgazione.

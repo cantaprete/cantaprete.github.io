@@ -5,7 +5,13 @@
     </div>
     <div class="service-hero-aside">
       {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
-      <a class="cta" href="/contatti/">Richiedi informazioni <span class="arrow" aria-hidden="true">→</span></a>
+      {{ with .Params.cta }}
+        {{- if and .label .url }}
+          <a class="cta" href="{{ .url }}">{{ .label }} <span class="arrow" aria-hidden="true">→</span></a>
+        {{- end }}
+      {{ else }}
+        <a class="cta" href="/contatti/">Richiedi informazioni <span class="arrow" aria-hidden="true">→</span></a>
+      {{ end }}
     </div>
   </div>
 </header>

@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /servicetopics/
 
 Sitemap: https://www.jacopodonati.it/sitemap.xml

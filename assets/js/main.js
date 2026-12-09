@@ -1,4 +1,3 @@
-console.log('im in')
 document.addEventListener('DOMContentLoaded', () => {
     const domain = atob('amFjb3BvZG9uYXRpLml0')
 

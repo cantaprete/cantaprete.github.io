@@ -30,7 +30,13 @@
                 <div><dt>Ruolo</dt><dd>Autore</dd></div>
               {{ end }}
               {{ with $publication.editor }}
-                <div><dt>Ruolo</dt><dd>Curatela</dd></div>
+                <div><dt>Ruolo</dt><dd>Curatore</dd></div>
+              {{ end }}
+              {{ with $publication.contributor }}
+                <div><dt>Ruolo</dt><dd>Autore di un contributo in opera collettiva</dd></div>
+              {{ end }}
+              {{ if not (or $publication.author $publication.editor $publication.contributor) }}
+                <div><dt>Ruolo</dt><dd>Da verificare</dd></div>
               {{ end }}
               {{ with $publication.genre }}
                 <div><dt>Genere</dt><dd>{{ partial "book-value.html" . }}</dd></div>

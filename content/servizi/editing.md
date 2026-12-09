@@ -6,6 +6,9 @@ pricing = "Da 4,50 € a 9,00 € a cartella editoriale."
 pricingNote = "Una cartella corrisponde a **2.000 caratteri, spazi inclusi**."
 duration = "Entro due settimane dalla ricezione del manoscritto comunicherò la mia disponibilità e, qualora possa prendere in carico il progetto, ti invierò un preventivo. Generalmente l’editing inizia entro uno o due mesi dall’accettazione del preventivo."
 url = "editing"
+[cta]
+  label = "Inizia il primo contatto"
+  url = "#primo-contatto"
 relatedServices = ["/servizi/schede-di-lettura/"]
 serviceTopics = ["editing", "sinossi"]
 +++
@@ -73,20 +76,27 @@ In caso di interruzione, il compenso viene determinato tenendo conto del lavoro 
 
 Se vorrai riprendere il percorso in un secondo momento, concorderemo una nuova data in base alle rispettive disponibilità.
 
-## Inviare il manoscritto
+## Primo contatto
 
-Per richiedere un preventivo, scrivimi a {{< email_contatto "manoscritti" >}}.
+Per un primo contatto, scrivimi a {{< email_contatto "manoscritti" >}}.
 
-Ti chiedo di includere nella tua email:
+Nella tua email puoi indicare:
+
+1. **Una breve descrizione del progetto.**
+2. **Il genere** del testo.
+3. **La lunghezza indicativa**, anche in termini di cartelle o pagine.
+4. **Il tipo di intervento richiesto** o la difficoltà che vorresti affrontare.
+
+È utile indicare anche se hai già ricevuto una scheda di lettura e quali osservazioni desideri discutere.
+
+## Formulazione del preventivo
+
+Una volta definita la natura del progetto, per formulare un preventivo può essere necessario inviare:
 
 1. **Il manoscritto completo**, in formato DOC, DOCX, ODT o RTF, non PDF.
-2. **Una breve presentazione personale.**
-3. **Una presentazione del manoscritto:** quando e perché lo hai scritto, da dove nasce e a quale pubblico pensi di rivolgerti.
-4. **Le tue aspettative:** quali aspetti del testo ti convincono, quali ti lasciano perplesso e che cosa vorresti ottenere dall’editing.
-5. **Una sinossi della storia**, anche provvisoria. Se non sai da dove cominciare, puoi consultare la mia [guida alla scrittura della sinossi](/come-fare-la-sinossi/).
+2. **Una sinossi della storia**, anche provvisoria. Se non sai da dove cominciare, puoi consultare la mia [guida alla scrittura della sinossi](/come-fare-la-sinossi/).
+3. **Ulteriori informazioni sul progetto**, incluse le tue aspettative e gli aspetti del testo che desideri approfondire.
 
-Se hai già ricevuto una scheda di lettura, puoi allegarla, indicando quali osservazioni condividi e quali no.
-
-Queste informazioni mi aiutano a comprendere il tuo progetto e a individuare il tipo di intervento più adatto.
+Non è necessario inviare subito il manoscritto completo: il primo contatto serve a verificare se il progetto può essere preso in carico e quale tipo di intervento può essere più adatto.
 
 Buon lavoro.

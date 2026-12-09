@@ -3,7 +3,9 @@ title: "Come scrivere una sinossi"
 description: "Come scrivere la sinossi di un romanzo, quali informazioni includere e quali errori evitare quando si presenta un manoscritto a un editore o a un'agenzia letteraria."
 date: 2026-10-25T10:25:54Z
 lastmod: 2026-12-09T09:08:26Z
-slug: "come-fare-la-sinossi"
+url: "/come-fare-la-sinossi/"
+aliases:
+  - "/guide/come-fare-la-sinossi/"
 type: "article"
 serviceTopics:
   - editing

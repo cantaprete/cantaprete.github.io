@@ -5,15 +5,18 @@
         <h1 class="display">{{ .Title }}<span class="cursor" aria-hidden="true"></span></h1>
       </div>
       <div class="hero-aside">
-        <p class="lead">Editing, correzione bozze, valutazione di manoscritti, scrittura su commissione e formazione.</p>
-        <a class="cta" href="/contatti/">Contattami <span class="arrow" aria-hidden="true">→</span></a>
+        <p class="lead">Dal 2015 lavoro con case editrici, istituzioni culturali e autori alla progettazione, alla scrittura e alla revisione di testi di narrativa e saggistica.</p>
+        <div class="hero-actions">
+          <a class="cta" href="/servizi/">Servizi professionali <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="hero-secondary-link" href="/contatti/">Contattami <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
       </div>
     </div>
   </section>
 
   {{ partial "clients.html" . }}
 
-  <section class="section">
+  <section class="section" id="servizi">
     <div class="container grid">
       <div class="services-column">
         <h2>Servizi</h2>
@@ -64,6 +67,16 @@
         {{- with $image }}
         <img src="{{ .RelPermalink }}" alt="Jacopo Donati">
         {{- end }}
+      </div>
+    </div>
+  </section>
+
+  <section class="section work-together">
+    <div class="container grid">
+      <div class="work-together-main">
+        <h2>Lavoriamo insieme</h2>
+        <p><strong>Collaborazioni e progetti professionali:</strong><br>{{ partial "email_contatto.html" "info" }}</p>
+        <p><strong>Manoscritti e servizi per autori:</strong><br>{{ partial "email_contatto.html" "manoscritti" }}</p>
       </div>
     </div>
   </section>

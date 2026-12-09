@@ -1,15 +1,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {{- $description := or .Description site.Params.description -}}
-<title>{{ if .IsHome }}{{ site.Title }} · {{ $description }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
 <meta name="description" content="{{ $description }}">
 <link rel="canonical" href="{{ .Permalink }}">
+{{- if or (eq .Kind "taxonomy") (eq .Kind "term") }}
+<meta name="robots" content="noindex, follow">
+{{- end }}
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="{{ .Title }}">
 <meta property="og:description" content="{{ $description }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:site_name" content="{{ site.Title }}">
+{{- $image := resources.Get "images/self/jacopo-donati.jpg" }}
+{{- with $image }}
+<meta property="og:image" content="{{ .Permalink }}">
+{{- end }}
 <meta name="twitter:card" content="summary">
 {{ partialCached "head/css.html" . }}
 {{ partialCached "head/js.html" . }}

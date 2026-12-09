@@ -111,7 +111,11 @@
         },
         "datePublished": "2019-06-06",
         "numberOfPages": "250",
-        "url": "https://www.librisumisura.com/products/misteri-e-manicaretti-a-bologna"
+        "url": "https://www.librisumisura.com/products/misteri-e-manicaretti-a-bologna",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Edizioni del Loggione"
+        }
       }
     },
     {
@@ -128,7 +132,11 @@
         },
         "datePublished": "2018-03-10",
         "numberOfPages": "192",
-        "url": "https://www.librisumisura.com/products/copia-del-misteri-e-manicaretti-con-pellegrino-artusi"
+        "url": "https://www.librisumisura.com/products/copia-del-misteri-e-manicaretti-con-pellegrino-artusi",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Edizioni del Loggione"
+        }
       }
     },
     {
@@ -182,7 +190,11 @@
         },
         "datePublished": "2014-06-05",
         "numberOfPages": "150",
-        "url": "https://www.amazon.it/Esercizi-riscaldamento-J-Donati/dp/8861457134"
+        "url": "https://www.amazon.it/Esercizi-riscaldamento-J-Donati/dp/8861457134",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gallucci"
+        }
       }
     },
     {
