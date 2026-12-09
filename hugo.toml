@@ -6,8 +6,18 @@ theme = 'goosen'
 enableRobotsTXT = true
 
 [outputs]
+  home = ['HTML', 'RSS', 'LLMS']
   taxonomy = []
   term = []
+
+[mediaTypes."text/plain"]
+  suffixes = ['txt']
+
+[outputFormats.LLMS]
+  mediaType = 'text/plain'
+  baseName = 'llms'
+  isPlainText = true
+  notAlternative = true
 
 [sitemap]
   changeFreq = 'monthly'
@@ -23,6 +33,7 @@ enableRobotsTXT = true
   description = 'Scrittore, editor e docente freelance. Editing, correzione bozze, schede di lettura, ghostwriting e formazione.'
   companyName = 'Jacopo Donati'
   email = ''
+  llmsIntroduction = 'Offro servizi editoriali, di scrittura e formazione a case editrici, agenzie, studi redazionali, aziende, istituzioni culturali, autori e privati. Collaboro con White Star anche su pubblicazioni a marchio National Geographic e con Bottega Finzioni per attività editoriali e formative. Lavoro da remoto con clienti in tutta Italia.'
 
 [menus]
   [[menus.main]]

@@ -1,0 +1,24 @@
+{{- $page := .page -}}
+{{- if $page -}}
+  {{- $url := $page.Permalink -}}
+  {{- $robots := lower (printf "%v" $page.Params.robots) -}}
+  {{- $noindex := or $page.Params.noindex (in $robots "noindex") -}}
+  {{- $excluded := or $page.Draft $noindex $page.Params.redirect $page.Params.llmsExclude -}}
+  {{- if and (not $excluded) (not ($.seen.Get $url)) -}}
+    {{- $.seen.Set $url true -}}
+    {{- $description := $page.Description -}}
+    {{- if not $description -}}
+      {{- with $page.Params.summary -}}
+        {{- $description = . -}}
+      {{- else -}}
+        {{- warnf "llms.txt: la pagina %q (%s) non ha description né summary esplicito" $page.Title $url -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $description = replaceRE "\\s+" " " (strings.TrimSpace (htmlUnescape (plainify $description))) -}}
+    {{- if $description -}}
+- [{{ $page.Title }}]({{ $url }}): {{ $description | safeHTML }}
+    {{- else -}}
+- [{{ $page.Title }}]({{ $url }})
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

@@ -1,0 +1,75 @@
+# Jacopo Donati
+
+> Scrittore, editor e docente. Libero professionista con partita IVA, attivo nel settore editoriale dal 2015.
+
+{{ site.Params.llmsIntroduction }}
+
+{{- $seen := newScratch -}}
+{{- $profile := slice -}}
+{{- range (slice site.Home (site.GetPage "/chi-sono") (site.GetPage "/contatti")) -}}
+  {{- $entry := partial "llms/entry.html" (dict "page" . "seen" $seen) -}}
+  {{- with $entry -}}{{- $profile = append . $profile -}}{{- end -}}
+{{- end -}}
+{{- with $profile }}
+
+## Profilo professionale
+
+{{ range . }}{{ . }}
+{{ end -}}
+{{- end }}
+
+{{- $serviceSection := site.GetPage "/servizi" -}}
+{{- $servicePages := $serviceSection.RegularPages -}}
+{{- $orderedServices := slice -}}
+{{- range hugo.Data.services -}}
+  {{- range where $servicePages "File.ContentBaseName" .slug -}}
+    {{- $orderedServices = append . $orderedServices -}}
+  {{- end -}}
+{{- end -}}
+{{- range $servicePages.ByWeight -}}
+  {{- if not (in $orderedServices .) -}}
+    {{- $orderedServices = append . $orderedServices -}}
+  {{- end -}}
+{{- end -}}
+{{- $services := slice -}}
+{{- $serviceEntry := partial "llms/entry.html" (dict "page" $serviceSection "seen" $seen) -}}
+{{- with $serviceEntry -}}{{- $services = append . $services -}}{{- end -}}
+{{- range $orderedServices -}}
+  {{- $entry := partial "llms/entry.html" (dict "page" . "seen" $seen) -}}
+  {{- with $entry -}}{{- $services = append . $services -}}{{- end -}}
+{{- end -}}
+{{- with $services }}
+
+## Servizi professionali
+
+{{ range . }}{{ . }}
+{{ end -}}
+{{- end }}
+
+{{- $guideSection := site.GetPage "/guide" -}}
+{{- $guides := slice -}}
+{{- $guideIndex := partial "llms/entry.html" (dict "page" $guideSection "seen" $seen) -}}
+{{- with $guideIndex -}}{{- $guides = append . $guides -}}{{- end -}}
+{{- range $guideSection.RegularPages.ByDate.Reverse -}}
+  {{- $entry := partial "llms/entry.html" (dict "page" . "seen" $seen) -}}
+  {{- with $entry -}}{{- $guides = append . $guides -}}{{- end -}}
+{{- end -}}
+{{- with $guides }}
+
+## Guide e approfondimenti
+
+{{ range . }}{{ . }}
+{{ end -}}
+{{- end }}
+
+{{- $books := partial "llms/entry.html" (dict "page" (site.GetPage "/libri") "seen" $seen) -}}
+{{- with $books }}
+
+## Libri e pubblicazioni
+
+{{ . }}
+{{- end }}
+
+## Optional
+
+- [Sitemap XML]({{ printf "%ssitemap.xml" site.BaseURL }}): elenco delle pagine pubblicate e canoniche del sito.
