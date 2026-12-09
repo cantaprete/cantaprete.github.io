@@ -1,0 +1,23 @@
+<header class="page-hero">
+  <div class="container"><h1>{{ .Title }}</h1></div>
+</header>
+<section class="compact-content">
+  <div class="container grid">
+    <article class="service-main prose">{{ .Content }}</article>
+    <aside class="service-aside">
+      {{- $image := resources.Get "images/self/jacopo-donati.jpg" }}
+        {{- with $image }}
+        <img class="bio-pic" src="{{ .RelPermalink }}" alt="Jacopo Donati">
+        {{- end }}
+      <p class="label">Esperienze selezionate</p>
+      <p><strong>White Star</strong> <span class="caption">dal 2024</span><br>Editing, correzione di bozze e verifica dei contenuti per pubblicazioni a marchio National Geographic e altre collane.</p>
+      <p><strong>Bottega Finzioni</strong> <span class="caption"></span>dal 2015<br>Editing, valutazione di manoscritti e formazione. Docenza dal 2019.</p>
+      <p><strong>Artestampa</strong> <span class="caption"></span>2017-2025<br>Editing narrativa gialla e storica, e affiancamento autori.</p>
+      <p><strong>Strumenti di lavoro</strong><br>Adobe InDesign · Microsoft Word · Adobe Acrobat</p>
+      {{- $cv := resources.Get "files/Jacopo_Donati_CV.pdf" }}
+      {{- with $cv }}
+      <p class="caption"><a class="download-cv" href="{{ .RelPermalink }}">Scarica il curriculum</a></p>
+      {{- end}}
+    </aside>
+  </div>
+</section>

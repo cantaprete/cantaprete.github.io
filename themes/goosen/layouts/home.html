@@ -1,0 +1,70 @@
+{{ define "main" }}
+  <section class="hero">
+    <div class="container grid">
+      <div class="hero-title">
+        <h1 class="display">{{ .Title }}<span class="cursor" aria-hidden="true"></span></h1>
+      </div>
+      <div class="hero-aside">
+        <p class="lead">Editing, correzione bozze, valutazione di manoscritti, scrittura su commissione e formazione.</p>
+        <a class="cta" href="/contatti/">Contattami <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  {{ partial "clients.html" . }}
+
+  <section class="section">
+    <div class="container grid">
+      <div class="services-column">
+        <h2>Servizi</h2>
+        {{ range hugo.Data.services }}
+          <a class="service-link" href="/{{ .slug }}/">
+            <h3>{{ .title }}</h3>
+            <span class="arrow" aria-hidden="true">→</span>
+            <p>{{ .description }}</p>
+          </a>
+        {{ end }}
+      </div>
+      <div class="portfolio-column">
+        <h2>Pubblicazioni</h2>
+        {{ $featuredBooks := where hugo.Data.books.itemListElement "featured" true | first 3 }}
+        <div class="home-book-grid">
+          {{ range $featuredBooks }}
+            {{ $publication := .item }}
+            {{ $publicationID := printf "publication-%s" (urlize (or .coverId $publication.name)) }}
+            <a class="home-book-link" href="/libri/#{{ $publicationID }}" aria-label="Scopri {{ $publication.name }} nella pagina Libri">
+              {{ partial "book-cover.html" (dict
+                "coverId" .coverId
+                "title" $publication.name
+                "sizes" "(max-width: 360px) calc(100vw - 3rem), (max-width: 767px) calc((100vw - 4rem) / 2), (max-width: 1199px) calc(22.5vw - 1.125rem), (max-width: 1440px) 13.5vw, 194px"
+              ) }}
+            </a>
+          {{ end }}
+          <div class="home-books-intro">
+            <p>Racconti, narrativa e libri illustrati per bambini e ragazzi.</p>
+            <a href="/libri/" class="home-books-link">Tutti i libri <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {{ partial "guides.html" . }}
+
+  <section class="section bio-preview">
+    <div class="container grid">
+      <div class="bio-text">
+        <p class="label">Chi sono</p>
+        <h2>Lavoro per rendere le storie più efficaci.</h2>
+        <p>Scrittore, editor e correttore di bozze freelance con partita IVA, attivo nell’editoria dal 2015.</p>
+        <p><a href="/chi-sono/">Leggi il percorso professionale <span class="arrow" aria-hidden="true">→</span></a></p>
+      </div>
+      <div class="bio-placeholder" role="img" aria-label="Ritratto di Jacopo Donati">
+        {{- $image := resources.Get "images/self/jacopo-donati.jpg" }}
+        {{- with $image }}
+        <img src="{{ .RelPermalink }}" alt="Jacopo Donati">
+        {{- end }}
+      </div>
+    </div>
+  </section>
+{{ end }}

@@ -1,0 +1,21 @@
+<header class="page-hero">
+  <div class="container">
+    <p class="label">Approfondimento</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+  </div>
+</header>
+<section class="section">
+  <div class="container grid article-grid">
+    <article class="article-main prose">{{ .Content }}</article>
+    <aside class="article-sidebar" aria-label="Approfondimenti correlati">
+      <p class="label">Correlati</p>
+      <ul>
+        <li><a href="/servizi/">Scopri i servizi</a></li>
+        <li><a href="/editing/">Editing narrativa e saggistica</a></li>
+        <li><a href="/schede-di-lettura/">Schede di lettura</a></li>
+        <li><a href="/contatti/">Richiedi un preventivo</a></li>
+      </ul>
+    </aside>
+  </div>
+</section>

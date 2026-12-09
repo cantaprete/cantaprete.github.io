@@ -1,0 +1,17 @@
+{{- $value := . -}}
+{{- if reflect.IsMap $value -}}
+  {{- if isset $value "name" -}}
+    {{- index $value "name" -}}
+  {{- else if isset $value "audienceType" -}}
+    {{- index $value "audienceType" -}}
+  {{- else if isset $value "description" -}}
+    {{- index $value "description" -}}
+  {{- end -}}
+{{- else if reflect.IsSlice $value -}}
+  {{- range $index, $item := $value -}}
+    {{- if $index }}, {{ end -}}
+    {{- partial "book-value.html" $item -}}
+  {{- end -}}
+{{- else -}}
+  {{- $value -}}
+{{- end -}}

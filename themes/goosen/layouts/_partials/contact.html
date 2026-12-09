@@ -1,0 +1,19 @@
+<header class="page-hero">
+  <div class="container"><h1>{{ .Title }}</h1></div>
+</header>
+<section class="compact-content">
+  <div class="container grid">
+    <article class="service-main prose">
+      <p>Per collaborazioni professionali e progetti editoriali o formativi, scrivi a {{ partial "email_contatto.html" "info" }}.</p>
+      <p>Per informazioni e preventivi sui servizi di editing, affiancamento alla scrittura e valutazione dei manoscritti, scrivi a {{ partial "email_contatto.html" "manoscritti" }}.</p>
+    </article>
+    <aside class="service-aside">
+      <p class="label">Informazioni</p>
+      <p>Vivo a Bologna, ma posso spostarmi e lavorare da remoto.</p>
+      {{- $cv := resources.Get "files/Jacopo_Donati_CV.pdf" }}
+      {{- with $cv }}
+      <p><a class="download-cv" href="{{ .RelPermalink }}">Scarica il curriculum</a></p>
+      {{- end}}
+    </aside>
+  </div>
+</section>

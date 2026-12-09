@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Editing",
+    "slug": "editing",
+    "description": "Revisione strutturale, narrativa e stilistica di testi di narrativa e saggistica."
+  },
+  {
+    "title": "Correzione bozze",
+    "slug": "correzione-bozze",
+    "description": "Controllo ortografico, grammaticale e tipografico, anche su impaginati."
+  },
+  {
+    "title": "Schede di lettura",
+    "slug": "schede-di-lettura",
+    "description": "Valutazione editoriale di manoscritti con analisi critica, punti di forza e suggerimenti."
+  },
+  {
+    "title": "Ghostwriting e affiancamento",
+    "slug": "ghostwriting",
+    "description": "Scrittura su commissione, redazione di libri e supporto autoriale in fase di progetto, ricerca e stesura."
+  },
+  {
+    "title": "Corsi",
+    "slug": "corsi",
+    "description": "Percorsi di scrittura creativa e formazione sulla narrazione, per privati, biblioteche, scuole, aziende ed enti culturali."
+  }
+]

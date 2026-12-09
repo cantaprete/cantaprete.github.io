@@ -1,0 +1,38 @@
+{{- $page := .page -}}
+{{- if eq .block "index" -}}
+  {{- if ge (len $page.TableOfContents) 100 }}
+<aside class="guide-aside guide-aside--index" aria-label="Indice">
+  <section>
+    <p class="label">Indice</p>
+    {{ $page.TableOfContents }}
+  </section>
+</aside>
+  {{- end }}
+{{- else -}}
+  {{- $relatedServices := partial "related-by-service-topics.html" (dict "page" $page "section" "servizi") -}}
+  {{- $relatedGuides := partial "related-by-service-topics.html" (dict "page" $page "section" "guide") -}}
+  {{- if or $relatedServices $relatedGuides }}
+<aside class="guide-aside guide-aside--related" aria-label="Contenuti correlati">
+  {{- with $relatedServices }}
+  <section>
+    <p class="label">Servizi correlati</p>
+    <ul>
+      {{- range . }}
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+  {{- with $relatedGuides }}
+  <section>
+    <p class="label">Altre guide</p>
+    <ul>
+      {{- range first 4 . }}
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+</aside>
+  {{- end }}
+{{- end -}}

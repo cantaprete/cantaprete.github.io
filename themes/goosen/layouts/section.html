@@ -1,0 +1,24 @@
+{{ define "main" }}
+  {{ if eq .Layout "portfolio" }}
+    {{ partial "portfolio.html" . }}
+  {{ else }}
+    <header class="page-hero">
+      <div class="container"><h1>{{ .Title }}</h1></div>
+    </header>
+    <section class="compact-content">
+      <div class="container">
+        <div class="prose">{{ .Content }}</div>
+        <div class="grid" style="margin-top: 3rem;">
+          {{ range hugo.Data.services }}
+            <article style="grid-column: span 4;">
+              <a class="service-link" href="/{{ .slug }}/">
+                <h2>{{ .title }}</h2>
+                <p>{{ .description }}</p>
+              </a>
+            </article>
+          {{ end }}
+        </div>
+      </div>
+    </section>
+  {{ end }}
+{{ end }}

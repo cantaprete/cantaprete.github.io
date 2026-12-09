@@ -1,0 +1,62 @@
+{{- $relatedServices := slice }}
+{{- range .Params.relatedServices }}
+  {{- $relatedPage := site.GetPage . }}
+  {{- if not $relatedPage }}
+    {{- errorf "service-aside: %q references unknown related service %q" $.File.Path . }}
+  {{- else if ne $relatedPage.Layout "service" }}
+    {{- errorf "service-aside: %q references a page that is not a service: %q" $.File.Path . }}
+  {{- else }}
+    {{- $relatedServices = $relatedServices | append $relatedPage }}
+  {{- end }}
+{{- end }}
+
+{{- $articles := partial "related-by-service-topics.html" (dict "page" . "section" "guide") }}
+{{- $articles = first 4 $articles }}
+
+<aside class="service-aside" aria-label="Informazioni sul servizio">
+  {{- if ge (len .TableOfContents) 100 }}
+  <section>
+    <p class="label">Indice</p>
+    {{ .TableOfContents }}
+  </section>
+  {{- end }}
+  {{- if or .Params.pricing .Params.pricingNote }}
+    <section>
+      <p class="label">Tariffe</p>
+      {{- with .Params.pricing }}<p>{{ . }}</p>{{ end }}
+      {{- with .Params.pricingNote }}<div class="prose">{{ $.RenderString . }}</div>{{ end }}
+    </section>
+  {{- end }}
+  {{- with .Params.duration }}
+    <section>
+      <p class="label">Tempi</p>
+      <p>{{ . }}</p>
+    </section>
+  {{- end }}
+  {{- with .Params.cta }}
+    {{- if and .label .url }}
+      <a class="cta" href="{{ .url }}">{{ .label }} <span class="arrow" aria-hidden="true">→</span></a>
+    {{- end }}
+  {{- end }}
+  {{- with $articles }}
+    <section>
+      <p class="label">Approfondimenti</p>
+      <ul>
+        {{- range . }}
+          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{- end }}
+      </ul>
+    </section>
+  {{- end }}
+  {{- with $relatedServices }}
+    <section>
+      <p class="label">Servizi correlati</p>
+      <ul>
+        {{- range . }}
+          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{- end }}
+      </ul>
+    </section>
+  {{- end }}
+  <p><a class="service-all-link" href="/servizi/">Vedi tutti i servizi</a></p>
+</aside>

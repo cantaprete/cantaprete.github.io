@@ -1,0 +1,20 @@
+{{ define "main" }}
+  <header class="page-hero">
+    <div class="container">
+      <h1>{{ .Title }}</h1>
+      <div class="prose">{{ .Content }}</div>
+    </div>
+  </header>
+  <section class="compact-content guide-index">
+    <div class="container">
+      <ul class="guide-list">
+        {{ range .RegularPages.ByTitle }}
+          <li class="guide-list-item">
+            <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+            {{ with .Description }}<p>{{ . }}</p>{{ end }}
+          </li>
+        {{ end }}
+      </ul>
+    </div>
+  </section>
+{{ end }}

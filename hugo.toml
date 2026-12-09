@@ -1,0 +1,38 @@
+baseURL = 'https://www.jacopodonati.it/'
+locale = 'it-IT'
+defaultContentLanguage = 'it'
+title = 'Jacopo Donati'
+theme = 'goosen'
+enableRobotsTXT = true
+
+[taxonomies]
+  category = ''
+  tag = ''
+  serviceTopics = 'serviceTopics'
+
+[params]
+  description = 'Scrittore, editor e docente freelance. Editing, correzione bozze, schede di lettura, ghostwriting e formazione.'
+  companyName = 'Jacopo Donati'
+  email = ''
+
+[menus]
+  [[menus.main]]
+    name = 'Jacopo Donati'
+    pageRef = '/'
+    weight = 10
+  [[menus.main]]
+    name = 'Servizi'
+    pageRef = '/servizi/'
+    weight = 20
+  [[menus.main]]
+    name = 'Libri'
+    pageRef = '/libri/'
+    weight = 30
+  [[menus.main]]
+    name = 'Chi sono'
+    pageRef = '/chi-sono/'
+    weight = 40
+  [[menus.main]]
+    name = 'Contatti'
+    pageRef = '/contatti/'
+    weight = 50

@@ -1,5 +1,0 @@
-# Consenti i crawler tradizionali
-User-agent: *
-Allow: /
-
-Sitemap: https://www.jacopodonati.it/sitemap.xml

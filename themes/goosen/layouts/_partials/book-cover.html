@@ -1,0 +1,55 @@
+{{- $result := dict -}}
+{{- $coverID := .coverId | default "" -}}
+{{- $source := false -}}
+{{- if $coverID -}}
+  {{- range resources.Match (printf "images/books/%s.*" $coverID) -}}
+    {{- $extension := lower (path.Ext .Name) -}}
+    {{- if and (not $source) (in (slice ".png" ".jpg" ".jpeg" ".webp") $extension) -}}
+      {{- $source = . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if $source -}}
+  {{- $variants := slice -}}
+  {{- range (slice 240 480 720 1080) -}}
+    {{- if le . $source.Width -}}
+      {{- $variant := $source.Resize (printf "%dx webp q85" .) -}}
+      {{- $variants = $variants | append $variant -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if not $variants -}}
+    {{- $variants = $variants | append ($source.Process "webp q85") -}}
+  {{- end -}}
+  {{- $srcset := slice -}}
+  {{- range $variants -}}
+    {{- $srcset = $srcset | append (printf "%s %dw" .RelPermalink .Width) -}}
+  {{- end -}}
+  {{- $result = dict
+    "image" (index $variants (sub (len $variants) 1))
+    "srcset" (delimit $srcset ", ")
+    "width" $source.Width
+    "height" $source.Height
+  -}}
+{{- else if ne .warn false -}}
+  {{- warnf "Missing book cover %q for %q in assets/images/books/" $coverID (.title | default "untitled publication") -}}
+{{- end -}}
+{{- if eq .mode "resource" -}}
+  {{- return $result -}}
+{{- end -}}
+{{- $sizes := .sizes | default "100vw" -}}
+{{- $loading := .loading | default "lazy" -}}
+<div class="book-cover">
+  {{- with $result.image }}
+    <img
+      src="{{ .RelPermalink }}"
+      srcset="{{ $result.srcset }}"
+      sizes="{{ $sizes }}"
+      width="{{ $result.width }}"
+      height="{{ $result.height }}"
+      alt="Copertina di {{ $.title }}"
+      loading="{{ $loading }}"
+      decoding="async">
+  {{- else }}
+    <span class="book-cover-fallback" role="img" aria-label="Copertina non disponibile: {{ $.title }}">{{ $.title }}</span>
+  {{- end }}
+</div>

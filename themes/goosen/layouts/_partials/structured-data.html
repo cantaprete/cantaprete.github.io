@@ -1,0 +1,40 @@
+{{- $pageType := cond .IsHome "WebSite" (cond (eq .Layout "portfolio") "CollectionPage" (cond (eq .Layout "service") "Service" (cond (eq .Layout "biography") "ProfilePage" "WebPage"))) -}}
+{{- $pageName := cond .IsHome site.Title .Title -}}
+{{- $pageData := dict
+  "@context" "https://schema.org"
+  "@type" $pageType
+  "name" $pageName
+  "url" .Permalink
+-}}
+{{- with or .Description site.Params.description -}}
+  {{- $pageData = merge $pageData (dict "description" .) -}}
+{{- end -}}
+<script type="application/ld+json">{{ $pageData | jsonify | safeJS }}</script>
+{{- if eq .Layout "portfolio" -}}
+  {{- $source := hugo.Data.books -}}
+  {{- $publicItems := slice -}}
+  {{- range $source.itemListElement -}}
+    {{- $listItem := . -}}
+    {{- $publicListItem := dict -}}
+    {{- range $key, $value := $listItem -}}
+      {{- if and (ne $key "featured") (ne $key "coverId") (ne $key "item") -}}
+        {{- $publicListItem = merge $publicListItem (dict $key $value) -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $publication := $listItem.item -}}
+    {{- $publicPublication := dict -}}
+    {{- range $key, $value := $publication -}}
+      {{- if ne $key "image" -}}
+        {{- $publicPublication = merge $publicPublication (dict $key $value) -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $cover := partial "book-cover.html" (dict "coverId" $listItem.coverId "mode" "resource" "warn" false) -}}
+    {{- with $cover.image -}}
+      {{- $publicPublication = merge $publicPublication (dict "image" .Permalink) -}}
+    {{- end -}}
+    {{- $publicListItem = merge $publicListItem (dict "item" $publicPublication) -}}
+    {{- $publicItems = $publicItems | append $publicListItem -}}
+  {{- end -}}
+  {{- $itemList := merge $source (dict "itemListElement" $publicItems) -}}
+  <script type="application/ld+json">{{ $itemList | jsonify | safeJS }}</script>
+{{- end -}}

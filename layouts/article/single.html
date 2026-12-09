@@ -1,0 +1,39 @@
+{{ define "main" }}
+  {{ if eq .Section "guide" }}
+    <header class="page-hero">
+      <div class="container">
+        <h1>{{ .Title }}</h1>
+      </div>
+    </header>
+    <section class="compact-content">
+      <div class="container grid service-grid guide-grid">
+        {{ partial "guide-aside.html" (dict "page" . "block" "index") }}
+        <article class="service-main guide-main prose">{{ .Content }}</article>
+        {{ partial "guide-aside.html" (dict "page" . "block" "related") }}
+      </div>
+    </section>
+  {{ else if eq .Layout "service" }}
+    {{ partial "service.html" . }}
+  {{ else if eq .Layout "article" }}
+    {{ partial "article.html" . }}
+  {{ else if eq .Layout "biography" }}
+    {{ partial "biography.html" . }}
+  {{ else if eq .Layout "contact" }}
+    {{ partial "contact.html" . }}
+  {{ else }}
+    <header class="page-hero">
+      <div class="container">
+        <h1>{{ .Title }}</h1>
+      </div>
+    </header>
+    <article class="compact-content"><div class="container"><div class="prose">{{ .Content }}</div></div></article>
+    {{- if ge (len .TableOfContents) 100 }}
+      <aside class="page-aside" aria-label="Indice">
+        <section>
+          <p class="label">Indice</p>
+          {{ .TableOfContents }}
+        </section>
+      </aside>
+    {{- end }}
+  {{ end }}
+{{ end }}

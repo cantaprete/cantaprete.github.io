@@ -1,0 +1,27 @@
+{{ define "main" }}
+  {{ if eq .Layout "service" }}
+    {{ partial "service.html" . }}
+  {{ else if eq .Layout "article" }}
+    {{ partial "article.html" . }}
+  {{ else if eq .Layout "biography" }}
+    {{ partial "biography.html" . }}
+  {{ else if eq .Layout "contact" }}
+    {{ partial "contact.html" . }}
+  {{ else }}
+    <header class="page-hero">
+      <div class="container">
+        <!-- <p class="label">{{ .Section }}</p> -->
+        <h1>{{ .Title }}</h1>
+      </div>
+    </header>
+    <article class="compact-content"><div class="container"><div class="prose">{{ .Content }}</div></div></article>
+    {{- if ge (len .TableOfContents) 100 }}
+    <aside class="page-aside" aria-label="Indice">
+      <section>
+        <p class="label">Indice</p>
+        {{ .TableOfContents }}
+      </section>
+    </aside>
+  {{- end }}
+  {{ end }}
+{{ end }}

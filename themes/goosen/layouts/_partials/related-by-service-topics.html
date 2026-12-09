@@ -1,0 +1,38 @@
+{{- $page := .page -}}
+{{- $section := .section -}}
+{{- $topicNames := slice -}}
+{{- range $page.GetTerms "servicetopics" -}}
+  {{- $topicNames = $topicNames | append .Name -}}
+{{- end -}}
+{{- $matches := slice -}}
+{{- $seen := newScratch -}}
+{{- range $page.GetTerms "servicetopics" -}}
+  {{- range .Pages -}}
+    {{- $candidate := . -}}
+    {{- if and $candidate.IsPage (eq $candidate.Section $section) (ne $candidate.RelPermalink $page.RelPermalink) -}}
+      {{- $shared := 0 -}}
+      {{- range $candidate.GetTerms "servicetopics" -}}
+        {{- if in $topicNames .Name -}}
+          {{- $shared = add $shared 1 -}}
+        {{- end -}}
+      {{- end -}}
+      {{- if and (gt $shared 0) (not ($seen.Get $candidate.RelPermalink)) -}}
+        {{- $seen.Set $candidate.RelPermalink true -}}
+        {{- $matches = $matches | append (dict "page" $candidate "shared" $shared "date" $candidate.Date) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $scores := slice -}}
+{{- range $matches -}}
+  {{- $scores = $scores | append .shared -}}
+{{- end -}}
+{{- $scores = collections.Reverse (sort (uniq $scores)) -}}
+{{- $related := slice -}}
+{{- range $scores -}}
+  {{- $score := . -}}
+  {{- range sort (where $matches "shared" $score) "date" "desc" -}}
+    {{- $related = $related | append .page -}}
+  {{- end -}}
+{{- end -}}
+{{- return $related -}}

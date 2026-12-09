@@ -1,0 +1,143 @@
+@font-face {
+  font-family: "freight-text-pro";
+  src: url("../fonts/FreightTextProBlack-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "neue-haas-grotesk-text";
+  src: url("../fonts/NHaasGroteskTXPro-56It.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "freight-text-pro";
+  src: url("../fonts/FreightTextProMedium-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "neue-haas-grotesk-text";
+  src: url("../fonts/NHaasGroteskTXPro-65Md.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "neue-haas-grotesk-text";
+  src: url("../fonts/NHaasGroteskTXPro-55Rg.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "freight-text-pro";
+  src: url("../fonts/FreightTextProBook-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "freight-text-pro";
+  src: url("../fonts/FreightTextProSemibold-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "freight-text-pro";
+  src: url("../fonts/FreightTextProBold-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "freight-text-pro";
+  src: url("../fonts/FreightTextProLight-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "freight-text-pro";
+  src: url("../fonts/FreightTextProSemibold-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "freight-text-pro";
+  src: url("../fonts/FreightTextProBold-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "neue-haas-grotesk-text";
+  src: url("../fonts/NHaasGroteskTXPro-66MdIt.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "freight-text-pro";
+  src: url("../fonts/FreightTextProMedium-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "neue-haas-grotesk-text";
+  src: url("../fonts/NHaasGroteskTXPro-75Bd.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "freight-text-pro";
+  src: url("../fonts/FreightTextProLight-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "freight-text-pro";
+  src: url("../fonts/FreightTextProBook-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "freight-text-pro";
+  src: url("../fonts/FreightTextProBlack-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "neue-haas-grotesk-text";
+  src: url("../fonts/NHaasGroteskTXPro-76BdIt.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+}

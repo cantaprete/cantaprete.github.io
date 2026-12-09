@@ -1,0 +1,17 @@
+<header class="service-hero">
+  <div class="container grid">
+    <div class="service-hero-copy">
+      <h1>{{ .Title }}</h1>
+    </div>
+    <div class="service-hero-aside">
+      {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+      <a class="cta" href="/contatti/">Richiedi informazioni <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</header>
+<section class="section">
+  <div class="container grid service-grid">
+    <article class="service-main prose">{{ .Content }}</article>
+    {{ partial "service-aside.html" . }}
+  </div>
+</section>

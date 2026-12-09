@@ -1,0 +1,18 @@
+<div class="container footer-inner">
+  <div>
+    <h2>Jacopo Donati</h2>
+    <p>Scrittore, editor e correttore di bozze freelance.</p>
+  </div>
+  <nav aria-label="Navigazione essenziale">
+    <ul class="footer-links">
+      {{ range site.Pages }}
+      {{ if in .Params.menus "footer" }}
+      <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+      {{ end }}
+      {{ end }}
+    </ul>
+  </nav>
+  <div>
+    <p class="caption">© {{ now.Year }} Jacopo Donati</p>
+  </div>
+</div>

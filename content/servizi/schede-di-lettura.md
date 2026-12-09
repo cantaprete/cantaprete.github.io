@@ -1,0 +1,53 @@
+---
+title: "Schede di lettura e valutazione manoscritti"
+description: "Valutazione professionale di manoscritti di narrativa attraverso una scheda di lettura che analizza struttura, personaggi, stile e possibilità di revisione."
+layout: service
+url: "/schede-di-lettura/"
+cta:
+  label: "Richiedi una valutazione"
+  url: "#inviare-il-manoscritto"
+relatedServices:
+  - /servizi/editing/
+  - /servizi/ghostwriting/
+serviceTopics:
+  - valutazione
+---
+
+Quando si lavora a lungo su un manoscritto, può diventare difficile distinguere ciò che funziona da ciò che richiede ancora un intervento. Una scheda di lettura serve a osservare il testo da una prospettiva diversa e a individuare le possibili direzioni di lavoro.
+
+Mi occupo di valutazione di manoscritti nell'ambito della mia attività editoriale, sia per autori sia per agenzie e case editrici.
+
+## Che cosa contiene una scheda di lettura
+
+La scheda è un documento che redigo dopo aver letto integralmente il manoscritto. L'analisi tiene conto delle caratteristiche dell'opera e delle intenzioni dell'autore e può riguardare:
+
+- Struttura narrativa, sviluppo della trama e ritmo.
+- Costruzione dei personaggi e motivazioni delle loro azioni.
+- Punto di vista, voce narrante e gestione del tempo.
+- Lingua, stile e dialoghi.
+- Coerenza complessiva, genere e pubblico di riferimento.
+- Punti di forza, criticità e possibili direzioni di revisione.
+
+L'obiettivo non è assegnare un voto al manoscritto, ma spiegare come funziona, dove incontra difficoltà e quali interventi potrebbero migliorarlo.
+
+## Scheda di lettura o editing?
+
+La scheda di lettura analizza il testo nel suo insieme e offre indicazioni per la revisione. Non prevede una correzione sistematica delle singole pagine né una riscrittura del manoscritto.
+
+È particolarmente utile se hai terminato una prima stesura, se non sai da dove cominciare la revisione o se vuoi capire quale lavoro richieda il testo prima di intraprendere un [editing](/editing/).
+
+Se invece desideri un confronto continuativo mentre scrivi o rielabori il testo, puoi valutare un percorso di [affiancamento alla scrittura](/ghostwriting/).
+
+Una valutazione professionale non garantisce la pubblicazione e non sostituisce le decisioni di un editore o di un agente letterario.
+
+## Tariffe e tempi
+
+Il compenso e i tempi di consegna vengono definiti in base alla lunghezza e alle caratteristiche del manoscritto e al tipo di analisi richiesto.
+
+## Inviare il manoscritto
+
+Scrivimi a {{< email_contatto "manoscritti" >}} allegando il manoscritto completo, una breve presentazione del progetto e le ragioni per cui desideri una valutazione.
+
+Se hai dubbi specifici sul testo, indicameli: mi aiuteranno a comprendere le tue aspettative.
+
+Per valutazioni su mandato di agenzie e case editrici, scrivi a {{< email_contatto "info" >}}.

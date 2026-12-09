@@ -1,0 +1,24 @@
+{{ $guides := where .Site.RegularPages "Section" "guide" }}
+{{ $guides = sort $guides "Date" "desc" }}
+{{ $guides = first 3 $guides }}
+{{ with $guides }}
+  {{ $guideIndex := site.GetPage "/guide" }}
+  {{ $columnCount := add (len .) 1 }}
+  <section class="section home-guides">
+    <div class="container">
+      <p class="label">Guide</p>
+      <div class="home-guides-grid home-guides-grid--{{ $columnCount }}">
+        {{ range . }}
+          <article class="home-guide-card">
+            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+            {{ with .Description }}<p>{{ . }}</p>{{ end }}
+          </article>
+        {{ end }}
+        <div class="home-guides-intro">
+          <p>Strumenti e approfondimenti sulla scrittura e sul lavoro editoriale.</p>
+          <a class="home-guides-link" href="{{ $guideIndex.RelPermalink }}">Tutte le guide <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+{{ end }}

@@ -1,0 +1,12 @@
+{{- with hugo.Data.clients }}
+<section class="editorial-clients" aria-labelledby="editorial-clients-title">
+  <div class="container">
+    <h2 class="editorial-clients-title" id="editorial-clients-title">Nel mio percorso</h2>
+    <ul class="editorial-clients-list">
+      {{- range . }}
+      <li>{{ .name }}</li>
+      {{- end }}
+    </ul>
+  </div>
+</section>
+{{- end }}
