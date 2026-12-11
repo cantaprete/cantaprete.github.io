@@ -38,6 +38,12 @@ I percorsi possono essere introduttivi o di approfondimento, articolati in singo
 
 Per chi desidera lavorare individualmente a un progetto di scrittura, propongo anche percorsi di [affiancamento](/ghostwriting/).
 
+## Laboratori e progetti
+
+**Storie da pescare** è un laboratorio di scrittura creativa per bambini e ragazzi dai 9 ai 12 anni. Dalla pesca casuale di personaggi, oggetti e ambienti nasce l’avvio di una storia, da sviluppare con fantasia e autonomia.
+
+Puoi scoprire il laboratorio e [provare l’applicazione dedicata](/corsi/storie-da-pescare/).
+
 ## Progettare un corso
 
 Per organizzare un corso o un laboratorio, scrivimi a {{< email_contatto "info" >}}.

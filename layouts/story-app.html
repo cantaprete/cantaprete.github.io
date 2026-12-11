@@ -1,0 +1,37 @@
+{{ define "main" }}
+  <header class="page-hero">
+    <div class="container">
+      <h1>{{ .Title }}</h1>
+    </div>
+  </header>
+
+  <article class="story-app-page">
+    {{- with .Description }}
+      <div class="container">
+        <p class="story-app-page__introduction lead">{{ . }}</p>
+      </div>
+    {{- end }}
+
+    <section class="story-app-page__game" aria-label="Gioco Storie da pescare">
+      <div class="container">
+        {{ .Content }}
+      </div>
+    </section>
+
+    {{- with .Params.laboratoryText }}
+      <section class="story-app-page__laboratory section">
+        <div class="container">
+          <div class="prose">{{ . | $.Page.RenderString }}</div>
+        </div>
+      </section>
+    {{- end }}
+
+    <section class="story-app-page__cta section">
+      <div class="container">
+        <h2>Organizza questo laboratorio</h2>
+        <p class="lead">Porta Storie da pescare presso la tua scuola, biblioteca o istituzione culturale.</p>
+        <a class="cta" href="/contatti/">Organizza questo laboratorio <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </article>
+{{ end }}

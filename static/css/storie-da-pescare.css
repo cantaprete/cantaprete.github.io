@@ -1,0 +1,259 @@
+.story-app {
+  width: 100%;
+  max-width: none;
+  margin-block: var(--space-6) 0;
+}
+
+.story-app-page__introduction,
+.story-app-page__laboratory .prose,
+.story-app-page__cta .container {
+  max-width: var(--measure);
+  margin-inline: auto;
+}
+
+.story-app-page__introduction {
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.story-app-page__game {
+  width: 100%;
+  padding-block: 0;
+  overflow-x: clip;
+}
+
+.story-app-page__laboratory {
+  margin-top: var(--space-7);
+}
+
+.story-app-page__laboratory h2 {
+  margin-top: 0;
+}
+
+.story-app-page__cta h2 {
+  margin-top: 0;
+}
+
+.story-app-page__cta .lead {
+  margin-bottom: var(--space-5);
+}
+
+.story-app [hidden] {
+  display: none !important;
+}
+
+.story-app__cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.story-app__card {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  min-height: 18rem;
+  aspect-ratio: 4 / 5;
+  padding: 1.25rem;
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  background: var(--accent);
+  box-shadow: 4px 4px 0 var(--rule);
+  color: var(--paper);
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.story-app__card:hover:not(:disabled):not(.is-revealed) {
+  transform: translateY(-3px) rotate(-0.5deg);
+  box-shadow: 6px 7px 0 var(--rule);
+}
+
+.story-app__card:focus-visible,
+.story-app__action:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 5px;
+}
+
+.story-app__card:disabled {
+  cursor: wait;
+}
+
+.story-app__card-category,
+.story-app__card-number {
+  position: absolute;
+  z-index: 1;
+  font-family: var(--sans);
+  font-size: var(--small);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.story-app__card-category {
+  top: 1.25rem;
+  left: 1.25rem;
+}
+
+.story-app__card-number {
+  right: 1.25rem;
+  bottom: 1.15rem;
+}
+
+.story-app__card-back {
+  position: absolute;
+  inset: 3.5rem 1rem 2.75rem;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 1rem;
+  border: 1px solid currentColor;
+  text-align: center;
+}
+
+.story-app__card-prompt {
+  font-family: var(--sans);
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  font-weight: 500;
+}
+
+.story-app__card-mark {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  line-height: 1;
+}
+
+.story-app__card-value {
+  align-self: center;
+  justify-self: center;
+  max-width: 24ch;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(1.4rem, 2.1vw, 2rem);
+  line-height: 1.2;
+  text-align: center;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.story-app__card.is-revealed {
+  background: var(--paper);
+  color: var(--ink);
+  cursor: default;
+}
+
+.story-app__card.is-revealed .story-app__card-category {
+  color: var(--accent);
+}
+
+.story-app__card.is-revealed .story-app__card-back {
+  display: none;
+}
+
+.story-app__card.is-revealed .story-app__card-value {
+  display: block;
+}
+
+.story-app__controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+
+.story-app__action {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7em 1.2em;
+  border: 2px solid var(--accent);
+  cursor: pointer;
+  font-family: var(--sans);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.story-app__action--primary {
+  background: var(--accent);
+  color: var(--paper);
+}
+
+.story-app__action--secondary {
+  background: transparent;
+  color: var(--accent);
+}
+
+.story-app__action:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.story-app__status,
+.story-app__error {
+  min-height: 1.6em;
+  margin: var(--space-3) 0 0;
+  font-family: var(--sans);
+  font-size: 1rem;
+  text-align: center;
+}
+
+.story-app__status {
+  color: var(--muted);
+}
+
+.story-app__error {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .story-app__cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .story-app__card {
+    min-height: 17rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .story-app__cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+  }
+
+  .story-app__card {
+    min-height: 15rem;
+    padding: 1rem;
+  }
+
+  .story-app__card-category {
+    top: 1rem;
+    left: 1rem;
+  }
+
+  .story-app__card-number {
+    right: 1rem;
+    bottom: 0.9rem;
+  }
+
+  .story-app__card-back {
+    inset: 3rem 0.75rem 2.5rem;
+  }
+
+  .story-app__card-value {
+    font-size: clamp(1.2rem, 4.5vw, 1.6rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .story-app *,
+  .story-app *::before,
+  .story-app *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

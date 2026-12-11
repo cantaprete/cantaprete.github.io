@@ -1,0 +1,47 @@
+<div class="story-app" data-story-app data-deck-url="{{ "data/storie-da-pescare.json" | relURL }}">
+  <div class="story-app__cards" role="group" aria-label="Le quattro carte della storia">
+    <button class="story-app__card" type="button" data-story-card data-deck="personaggi" data-label="Personaggio 1" aria-label="Personaggio 1, carta coperta" aria-pressed="false" disabled>
+      <span class="story-app__card-category" aria-hidden="true">Personaggio 1</span>
+      <span class="story-app__card-back" data-card-back aria-hidden="true">
+        <span class="story-app__card-prompt">Tocca per scoprire</span>
+        <span class="story-app__card-mark">✳</span>
+      </span>
+      <span class="story-app__card-value" data-card-value hidden></span>
+      <span class="story-app__card-number" aria-hidden="true">01</span>
+    </button>
+    <button class="story-app__card" type="button" data-story-card data-deck="personaggi" data-label="Personaggio 2" aria-label="Personaggio 2, carta coperta" aria-pressed="false" disabled>
+      <span class="story-app__card-category" aria-hidden="true">Personaggio 2</span>
+      <span class="story-app__card-back" data-card-back aria-hidden="true">
+        <span class="story-app__card-prompt">Tocca per scoprire</span>
+        <span class="story-app__card-mark">✳</span>
+      </span>
+      <span class="story-app__card-value" data-card-value hidden></span>
+      <span class="story-app__card-number" aria-hidden="true">02</span>
+    </button>
+    <button class="story-app__card" type="button" data-story-card data-deck="oggetti" data-label="Oggetto" aria-label="Oggetto, carta coperta" aria-pressed="false" disabled>
+      <span class="story-app__card-category" aria-hidden="true">Oggetto</span>
+      <span class="story-app__card-back" data-card-back aria-hidden="true">
+        <span class="story-app__card-prompt">Tocca per scoprire</span>
+        <span class="story-app__card-mark">✳</span>
+      </span>
+      <span class="story-app__card-value" data-card-value hidden></span>
+      <span class="story-app__card-number" aria-hidden="true">03</span>
+    </button>
+    <button class="story-app__card" type="button" data-story-card data-deck="ambienti" data-label="Ambiente" aria-label="Ambiente, carta coperta" aria-pressed="false" disabled>
+      <span class="story-app__card-category" aria-hidden="true">Ambiente</span>
+      <span class="story-app__card-back" data-card-back aria-hidden="true">
+        <span class="story-app__card-prompt">Tocca per scoprire</span>
+        <span class="story-app__card-mark">✳</span>
+      </span>
+      <span class="story-app__card-value" data-card-value hidden></span>
+      <span class="story-app__card-number" aria-hidden="true">04</span>
+    </button>
+  </div>
+  <div class="story-app__controls">
+    <button class="story-app__action story-app__action--primary" type="button" data-draw-all disabled>Pesca tutte le carte</button>
+    <button class="story-app__action story-app__action--secondary" type="button" data-new-round disabled>Ricomincia</button>
+  </div>
+  <p class="story-app__status" data-story-status role="status" aria-live="polite" aria-atomic="true">Caricamento dei mazzi…</p>
+  <p class="story-app__error" data-story-error role="alert" hidden></p>
+</div>
+<script defer src="{{ "js/storie-da-pescare.js" | relURL }}"></script>
