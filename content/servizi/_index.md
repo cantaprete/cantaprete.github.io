@@ -1,6 +1,6 @@
 +++
 title = "Servizi"
-description = "Editing, correzione bozze, schede di lettura, ghostwriting e formazione."
+description = "Editing, correzione bozze, schede di lettura, ghostwriting, corsi e laboratori."
 menus = ['top', 'footer']
 weight = 1
 [params]

@@ -2,7 +2,8 @@
 title: "Ghostwriting e affiancamento alla scrittura"
 description: "Scrittura su commissione e affiancamento autoriale per libri, narrativa, saggistica e progetti divulgativi."
 layout: service
-url: "/ghostwriting/"
+aliases:
+  - /ghostwriting/
 pricing: "Su preventivo"
 pricingNote: "In base alla natura del progetto e al tipo di collaborazione."
 cta:
@@ -36,7 +37,7 @@ Nell'affiancamento sei tu a scrivere. Il mio compito è aiutarti a sviluppare il
 
 Possiamo lavorare sulla struttura di un romanzo, sulla costruzione dei personaggi, sull'organizzazione dei capitoli di un saggio o sui problemi che emergono durante la scrittura.
 
-A differenza dell'[editing](/editing/), che interviene su un testo già scritto, l'affiancamento può iniziare anche prima che esista un manoscritto. Non è necessario avere già tutte le risposte: parte del lavoro consiste proprio nel trovare le domande giuste.
+A differenza dell'[editing](/servizi/editing/), che interviene su un testo già scritto, l'affiancamento può iniziare anche prima che esista un manoscritto. Non è necessario avere già tutte le risposte: parte del lavoro consiste proprio nel trovare le domande giuste.
 
 ## Modalità e compensi
 

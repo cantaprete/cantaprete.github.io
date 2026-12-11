@@ -20,7 +20,7 @@ tags:
 
 La sinossi di un romanzo è un documento che riassume l’intera storia, dall’inizio alla fine, mettendone in evidenza gli elementi narrativi essenziali.
 
-Oltre al manoscritto, un editore o un agente letterario ti chiederà spesso di inviare la sinossi dell’opera. [Anch’io la chiedo](/editing/) per capire quale tipo di intervento richieda un manoscritto. È un documento importante, eppure quasi nessuno dei miei allievi, all’inizio, sa come scriverla.
+Oltre al manoscritto, un editore o un agente letterario ti chiederà spesso di inviare la sinossi dell’opera. [Anch’io la chiedo](/servizi/editing/) per capire quale tipo di intervento richieda un manoscritto. È un documento importante, eppure quasi nessuno dei miei allievi, all’inizio, sa come scriverla.
 
 ## La differenza tra sinossi e quarta di copertina
 

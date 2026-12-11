@@ -19,7 +19,12 @@
 {{- end }}
 
 {{- $serviceSection := site.GetPage "/servizi" -}}
-{{- $servicePages := $serviceSection.RegularPages -}}
+{{- $servicePages := $serviceSection.RegularPagesRecursive -}}
+{{- with site.GetPage "/servizi/corsi" -}}
+  {{- if not (in $servicePages .) -}}
+    {{- $servicePages = $servicePages | append . -}}
+  {{- end -}}
+{{- end -}}
 {{- $orderedServices := slice -}}
 {{- range hugo.Data.services -}}
   {{- range where $servicePages "File.ContentBaseName" .slug -}}

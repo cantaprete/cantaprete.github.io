@@ -5,12 +5,12 @@ layout = "service"
 pricing = "Da 4,50 € a 9,00 € a cartella editoriale."
 pricingNote = "Una cartella corrisponde a **2.000 caratteri, spazi inclusi**."
 duration = "Entro due settimane dalla ricezione del manoscritto comunicherò la mia disponibilità e, qualora possa prendere in carico il progetto, ti invierò un preventivo. Generalmente l’editing inizia entro uno o due mesi dall’accettazione del preventivo."
-url = "editing"
+aliases = ["/editing/"]
+relatedServices = ["/servizi/schede-di-lettura/"]
+serviceTopics = ["editing", "sinossi"]
 [cta]
   label = "Inizia il primo contatto"
   url = "#primo-contatto"
-relatedServices = ["/servizi/schede-di-lettura/"]
-serviceTopics = ["editing", "sinossi"]
 +++
 
 Lavoro come editor di narrativa dal 2015, collaborando con agenzie letterarie, case editrici e autori indipendenti.

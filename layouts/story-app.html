@@ -13,24 +13,16 @@
     {{- end }}
 
     <section class="story-app-page__game" aria-label="Gioco Storie da pescare">
-      <div class="container">
+      <div class="container story-app-page__game-container">
         {{ .Content }}
       </div>
     </section>
-
-    {{- with .Params.laboratoryText }}
-      <section class="story-app-page__laboratory section">
-        <div class="container">
-          <div class="prose">{{ . | $.Page.RenderString }}</div>
-        </div>
-      </section>
-    {{- end }}
 
     <section class="story-app-page__cta section">
       <div class="container">
         <h2>Organizza questo laboratorio</h2>
         <p class="lead">Porta Storie da pescare presso la tua scuola, biblioteca o istituzione culturale.</p>
-        <a class="cta" href="/contatti/">Organizza questo laboratorio <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="cta" href="{{ with site.GetPage "/contatti" }}{{ .RelPermalink }}{{ end }}">Organizza questo laboratorio <span class="arrow" aria-hidden="true">→</span></a>
       </div>
     </section>
   </article>

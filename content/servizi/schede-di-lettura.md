@@ -2,7 +2,8 @@
 title: "Schede di lettura e valutazione manoscritti"
 description: "Valutazione professionale di manoscritti di narrativa attraverso una scheda di lettura che analizza struttura, personaggi, stile e possibilità di revisione."
 layout: service
-url: "/schede-di-lettura/"
+aliases:
+  - /schede-di-lettura/
 cta:
   label: "Richiedi una valutazione"
   url: "#inviare-il-manoscritto"
@@ -34,9 +35,9 @@ L'obiettivo non è assegnare un voto al manoscritto, ma spiegare come funziona, 
 
 La scheda di lettura analizza il testo nel suo insieme e offre indicazioni per la revisione. Non prevede una correzione sistematica delle singole pagine né una riscrittura del manoscritto.
 
-È particolarmente utile se hai terminato una prima stesura, se non sai da dove cominciare la revisione o se vuoi capire quale lavoro richieda il testo prima di intraprendere un [editing](/editing/).
+È particolarmente utile se hai terminato una prima stesura, se non sai da dove cominciare la revisione o se vuoi capire quale lavoro richieda il testo prima di intraprendere un [editing](/servizi/editing/).
 
-Se invece desideri un confronto continuativo mentre scrivi o rielabori il testo, puoi valutare un percorso di [affiancamento alla scrittura](/ghostwriting/).
+Se invece desideri un confronto continuativo mentre scrivi o rielabori il testo, puoi valutare un percorso di [affiancamento alla scrittura](/servizi/ghostwriting/).
 
 Una valutazione professionale non garantisce la pubblicazione e non sostituisce le decisioni di un editore o di un agente letterario.
 

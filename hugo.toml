@@ -30,7 +30,7 @@ enableRobotsTXT = true
   serviceTopics = 'serviceTopics'
 
 [params]
-  description = 'Scrittore, editor e docente freelance. Editing, correzione bozze, schede di lettura, ghostwriting e formazione.'
+  description = 'Scrittore, editor e docente freelance. Editing, correzione bozze, schede di lettura, ghostwriting, corsi e laboratori.'
   companyName = 'Jacopo Donati'
   email = ''
   llmsIntroduction = 'Offro servizi editoriali, di scrittura e formazione a case editrici, agenzie, studi redazionali, aziende, istituzioni culturali, autori e privati. Collaboro con White Star anche su pubblicazioni a marchio National Geographic e con Bottega Finzioni per attività editoriali e formative. Lavoro da remoto con clienti in tutta Italia.'

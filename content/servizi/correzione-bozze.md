@@ -2,7 +2,8 @@
 title: "Correzione di bozze"
 description: "Correzione di bozze per case editrici, studi redazionali e autori, su manoscritti e impaginati in Word, PDF e InDesign."
 layout: service
-url: "/correzione-bozze/"
+aliases:
+  - /correzione-bozze/
 pricing: "1,50 €"
 pricingNote: "A cartella di 2.000 caratteri, spazi inclusi. Per lavorazioni particolari, su preventivo."
 cta:
@@ -36,7 +37,7 @@ Posso intervenire su documenti Word con le revisioni attive, annotare un PDF opp
 
 Se sono disponibili norme editoriali o indicazioni specifiche, le utilizzo come riferimento per garantire l'uniformità del testo.
 
-La correzione di bozze non sostituisce l'[editing](/editing/): se il testo richiede ancora interventi sulla struttura, sulla lingua o sullo stile, è preferibile affrontarli prima di questa fase.
+La correzione di bozze non sostituisce l'[editing](/servizi/editing/): se il testo richiede ancora interventi sulla struttura, sulla lingua o sullo stile, è preferibile affrontarli prima di questa fase.
 
 ## Tariffe
 

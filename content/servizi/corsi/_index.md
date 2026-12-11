@@ -2,7 +2,8 @@
 title: "Corsi e laboratori di scrittura"
 description: "Progettazione e conduzione di corsi di scrittura creativa e laboratori di narrazione per biblioteche, scuole, istituzioni culturali, aziende e privati."
 layout: service
-url: "/corsi/"
+aliases:
+  - /corsi/
 pricing: "Su preventivo"
 pricingNote: "In base alla durata, ai destinatari e alle modalità del percorso."
 cta:
@@ -36,13 +37,13 @@ Collaboro con biblioteche, istituzioni culturali, scuole, associazioni e aziende
 
 I percorsi possono essere introduttivi o di approfondimento, articolati in singoli incontri, laboratori o cicli di lezioni. È possibile concordare attività in presenza oppure online, quando il formato lo consente.
 
-Per chi desidera lavorare individualmente a un progetto di scrittura, propongo anche percorsi di [affiancamento](/ghostwriting/).
+Per chi desidera lavorare individualmente a un progetto di scrittura, propongo anche percorsi di [affiancamento](/servizi/ghostwriting/).
 
 ## Laboratori e progetti
 
-**Storie da pescare** è un laboratorio di scrittura creativa per bambini e ragazzi dai 9 ai 12 anni. Dalla pesca casuale di personaggi, oggetti e ambienti nasce l’avvio di una storia, da sviluppare con fantasia e autonomia.
+**Storie da pescare** è uno strumento didattico per sviluppare la creatività narrativa, rivolto principalmente a bambini e bambine dai 9 ai 12 anni. Dalla pesca casuale di personaggi, oggetti e ambienti nasce l’avvio di una storia, da sviluppare con fantasia e autonomia.
 
-Puoi scoprire il laboratorio e [provare l’applicazione dedicata](/corsi/storie-da-pescare/).
+Puoi scoprire il laboratorio e [provare l’applicazione dedicata](/servizi/corsi/storie-da-pescare/).
 
 ## Progettare un corso
 
