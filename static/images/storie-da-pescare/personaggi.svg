@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 300 300"
+   role="img"
+   aria-labelledby="personaggi-title"
+   version="1.1"
+   id="svg8"
+   sodipodi:docname="personaggi.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <sodipodi:namedview
+     id="namedview8"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.3446345"
+     inkscape:cx="100.16042"
+     inkscape:cy="87.154515"
+     inkscape:window-width="1440"
+     inkscape:window-height="900"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg8" />
+  <title
+     id="personaggi-title">Personaggi</title>
+  <style
+     id="style1">svg{--primary:#a44232;--secondary:#463b35;--paper:#eddfca;--grain-opacity:.22} @media(prefers-color-scheme:dark){svg{--primary:#e58b73;--secondary:#d7c3a9;--paper:#342722;--grain-opacity:.17}}</style>
+  <defs
+     id="defs1">
+    <filter
+       id="personaggi-grain"
+       x="0"
+       y="0"
+       width="1"
+       height="1"
+       color-interpolation-filters="sRGB">
+      <feTurbulence
+         type="fractalNoise"
+         baseFrequency=".72"
+         numOctaves="3"
+         seed="17"
+         stitchTiles="stitch"
+         id="feTurbulence1" />
+      <feColorMatrix
+         type="saturate"
+         values="0"
+         id="feColorMatrix1" />
+    </filter>
+  </defs>
+  <rect
+     width="300"
+     height="300"
+     fill="var(--paper)"
+     id="rect1"
+     x="0"
+     y="0"
+     style="display:none" />
+  <path
+     fill="var(--secondary)"
+     d="M155 225 Q147 151 190 139 Q238 131 260 219 L260 253 151 253Z"
+     id="path1" />
+  <path
+     fill="var(--secondary)"
+     d="M179 86 Q210 65 235 89 Q254 113 232 137 Q205 153 181 132 Q162 111 179 86Z"
+     id="path2" />
+  <path
+     fill="var(--primary)"
+     d="M36 253 Q27 165 83 145 Q137 128 166 185 L179 253Z"
+     id="path3" />
+  <path
+     fill="var(--primary)"
+     d="m 51,79 c 10.673633,-17.678205 32.984535,-26.670172 58,-21 25.01546,5.670172 39.6659,18.276464 40,43 0.3341,24.72354 -14.29914,41.99446 -39,46 C 85.299142,151.00554 63.34052,138.67723 52,122 40.65948,105.32277 40.326367,96.678205 51,79 Z"
+     id="path4"
+     sodipodi:nodetypes="zzzzzz" />
+  <path
+     fill="var(--paper)"
+     d="M71 99 l8 -2 2 9 -9 2z M110 91 l8 1 -1 9 -8 -1z M85 120 q16 9 29 -3 q-10 18 -29 3"
+     id="path5" />
+  <path
+     fill="var(--paper)"
+     d="M192 109 l7 -1 1 7 -7 1z M220 104 l7 1 -1 7 -7 -1z"
+     id="path6" />
+  <path
+     fill="var(--primary)"
+     d="M177 79 l13 -23 12 20 18 -28 15 26 18 -9 -6 27z"
+     id="path7" />
+  <path
+     fill="var(--paper)"
+     opacity=".8"
+     d="M92 166 l16 17 -12 24 -14 -24z"
+     id="path8" />
+  <rect
+     width="300"
+     height="300"
+     filter="url(#personaggi-grain)"
+     style="opacity:var(--grain-opacity);mix-blend-mode:soft-light"
+     id="rect8" />
+  <metadata
+     id="metadata8">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Personaggi</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>

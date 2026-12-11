@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="ambientazioni-title">
+<title id="ambientazioni-title">Ambientazioni</title>
+<style>svg{--primary:#395c72;--secondary:#b68b49;--paper:#e0e5e3;--grain-opacity:.22} @media(prefers-color-scheme:dark){svg{--primary:#9dbdce;--secondary:#e2b875;--paper:#252e36;--grain-opacity:.17}}</style>
+<defs><filter id="ambientazioni-grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="17" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs>
+<rect width="300" height="300" fill="var(--paper)"/>
+<path fill="var(--secondary)" d="M211 43 Q247 38 257 71 Q265 105 231 115 Q196 125 183 94 Q168 60 211 43Z"/><path fill="var(--primary)" opacity=".68" d="M20 219 L100 69 190 219Z"/><path fill="var(--paper)" d="M76 113 L100 69 129 118 105 108 95 120 86 108Z"/><path fill="var(--primary)" d="M116 222 L203 122 281 222Z"/><path fill="var(--secondary)" d="M19 219 Q75 199 126 222 T281 217 L281 254 19 254Z"/><path fill="var(--paper)" d="M136 254 Q183 229 166 217 Q158 209 191 192 Q169 212 181 219 Q207 232 180 254Z"/><path fill="var(--primary)" d="M43 213 L43 166 37 166 53 151 68 166 61 166 61 212Z M68 211 L68 182 63 182 77 168 91 182 86 182 86 211Z"/>
+<rect width="300" height="300" filter="url(#ambientazioni-grain)" style="opacity:var(--grain-opacity);mix-blend-mode:soft-light"/>
+</svg>

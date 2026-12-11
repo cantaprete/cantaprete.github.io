@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="oggetti-title">
+<title id="oggetti-title">Oggetti</title>
+<style>svg{--primary:#536b4b;--secondary:#b17c42;--paper:#e7e5d2;--grain-opacity:.22} @media(prefers-color-scheme:dark){svg{--primary:#a9bd8c;--secondary:#e3ad69;--paper:#282f25;--grain-opacity:.17}}</style>
+<defs><filter id="oggetti-grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="17" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs>
+<rect width="300" height="300" fill="var(--paper)"/>
+<g transform="rotate(28 150 150)"><path fill="var(--primary)" fill-rule="evenodd" d="M148 35 C113 32 91 56 94 87 Q96 119 130 130 L128 250 151 251 152 233 181 233 180 215 153 215 153 198 174 197 174 179 154 180 156 129 Q191 117 194 83 Q195 43 148 35Z M145 59 Q172 57 170 83 Q169 105 145 105 Q118 104 119 82 Q120 61 145 59Z"/></g><path fill="var(--secondary)" d="M42 169 L86 145 111 186 66 213Z"/><path fill="var(--paper)" d="M55 173 L82 158 85 163 58 179Z M63 186 L89 170 92 175 66 191Z"/><path fill="var(--secondary)" d="M225 55 l5 17 17 5 -17 5 -5 17 -5 -17 -17 -5 17 -5z M239 175 l3 11 11 3 -11 3 -3 11 -3 -11 -11 -3 11 -3z"/>
+<rect width="300" height="300" filter="url(#oggetti-grain)" style="opacity:var(--grain-opacity);mix-blend-mode:soft-light"/>
+</svg>

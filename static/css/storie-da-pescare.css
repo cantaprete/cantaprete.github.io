@@ -48,18 +48,39 @@
   padding: 1.25rem;
   overflow: hidden;
   border: 2px solid var(--ink);
-  background: var(--accent);
-  box-shadow: 4px 4px 0 var(--rule);
-  color: var(--paper);
+  border-radius: 0;
+  background: var(--story-paper);
+  color: var(--story-ink);
   cursor: pointer;
   font: inherit;
   text-align: left;
-  transition: transform 160ms ease, box-shadow 160ms ease;
+  transition: border-color 160ms ease, background-color 160ms ease;
 }
 
 .story-app__card:hover:not(:disabled):not(.is-revealed) {
-  transform: translateY(-3px) rotate(-0.5deg);
-  box-shadow: 6px 7px 0 var(--rule);
+  border-color: var(--story-primary);
+  background: color-mix(in srgb, var(--story-paper) 92%, var(--story-primary));
+}
+
+.story-app__card[data-deck="personaggi"] {
+  --story-primary: #a44232;
+  --story-secondary: #463b35;
+  --story-paper: #eddfca;
+  --story-ink: #342722;
+}
+
+.story-app__card[data-deck="oggetti"] {
+  --story-primary: #536b4b;
+  --story-secondary: #b17c42;
+  --story-paper: #e7e5d2;
+  --story-ink: #282f25;
+}
+
+.story-app__card[data-deck="ambienti"] {
+  --story-primary: #395c72;
+  --story-secondary: #b68b49;
+  --story-paper: #e0e5e3;
+  --story-ink: #252e36;
 }
 
 .story-app__card:focus-visible,
@@ -97,29 +118,37 @@
   position: absolute;
   inset: 3.5rem 1rem 2.75rem;
   display: grid;
-  align-content: center;
-  justify-items: center;
-  gap: 1rem;
-  border: 1px solid currentColor;
+  place-items: center;
+  border: 1px solid var(--story-secondary);
   text-align: center;
 }
 
+.story-app__card-illustration {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 .story-app__card-prompt {
+  position: absolute;
+  z-index: 2;
+  right: 0.5rem;
+  bottom: 0.5rem;
+  left: 0.5rem;
+  padding: 0.35em 0.5em;
+  background: var(--story-paper);
+  color: var(--story-ink);
   font-family: var(--sans);
   font-size: clamp(1rem, 1.5vw, 1.2rem);
   font-weight: 500;
-}
-
-.story-app__card-mark {
-  font-size: clamp(2.5rem, 4vw, 3.5rem);
-  line-height: 1;
 }
 
 .story-app__card-value {
   align-self: center;
   justify-self: center;
   max-width: 24ch;
-  color: var(--ink);
+  color: var(--story-ink);
   font-family: var(--serif);
   font-size: clamp(1.4rem, 2.1vw, 2rem);
   line-height: 1.2;
@@ -129,13 +158,18 @@
 }
 
 .story-app__card.is-revealed {
-  background: var(--paper);
-  color: var(--ink);
+  border-color: var(--story-primary);
+  background: var(--story-paper);
+  color: var(--story-ink);
   cursor: default;
 }
 
 .story-app__card.is-revealed .story-app__card-category {
-  color: var(--accent);
+  color: var(--story-secondary);
+}
+
+.story-app__card.is-revealed .story-app__card-number {
+  color: var(--story-primary);
 }
 
 .story-app__card.is-revealed .story-app__card-back {
@@ -198,6 +232,29 @@
 .story-app__error {
   color: var(--accent);
   font-weight: 700;
+}
+
+@media (prefers-color-scheme: dark) {
+  .story-app__card[data-deck="personaggi"] {
+    --story-primary: #e58b73;
+    --story-secondary: #d7c3a9;
+    --story-paper: #342722;
+    --story-ink: #eddfca;
+  }
+
+  .story-app__card[data-deck="oggetti"] {
+    --story-primary: #a9bd8c;
+    --story-secondary: #e3ad69;
+    --story-paper: #282f25;
+    --story-ink: #e7e5d2;
+  }
+
+  .story-app__card[data-deck="ambienti"] {
+    --story-primary: #9dbdce;
+    --story-secondary: #e2b875;
+    --story-paper: #252e36;
+    --story-ink: #e0e5e3;
+  }
 }
 
 @media (min-width: 768px) and (max-width: 1199px) {
