@@ -45,7 +45,11 @@
   min-width: 0;
   min-height: 18rem;
   aspect-ratio: 4 / 5;
-  padding: 1.25rem;
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 0.5rem 0.25rem;
+  padding: clamp(0.5rem, 1.4vw, 1.25rem);
   overflow: hidden;
   border: 2px solid var(--ink);
   border-radius: 0;
@@ -95,31 +99,34 @@
 
 .story-app__card-category,
 .story-app__card-number {
-  position: absolute;
-  z-index: 1;
+  align-self: baseline;
   font-family: var(--sans);
-  font-size: var(--small);
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  line-height: 1.2;
 }
 
 .story-app__card-category {
-  top: 1.25rem;
-  left: 1.25rem;
+  font-size: clamp(0.625rem, 2.8vw, var(--small));
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
 .story-app__card-number {
-  right: 1.25rem;
-  bottom: 1.15rem;
+  grid-area: 1 / 2;
+  font-size: clamp(0.625rem, 2.5vw, 0.75rem);
+  font-weight: 400;
+  opacity: 0.7;
+}
+
+.story-app__card-back,
+.story-app__card-value {
+  grid-area: 2 / 1 / 3 / -1;
 }
 
 .story-app__card-back {
-  position: absolute;
-  inset: 3.5rem 1rem 2.75rem;
   display: grid;
-  place-items: center;
-  border: 1px solid var(--story-secondary);
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 0.5rem;
   text-align: center;
 }
 
@@ -127,21 +134,15 @@
   display: block;
   width: 100%;
   height: 100%;
+  min-height: 0;
   object-fit: contain;
 }
 
 .story-app__card-prompt {
-  position: absolute;
-  z-index: 2;
-  right: 0.5rem;
-  bottom: 0.5rem;
-  left: 0.5rem;
-  padding: 0.35em 0.5em;
-  background: var(--story-paper);
-  color: var(--story-ink);
   font-family: var(--sans);
-  font-size: clamp(1rem, 1.5vw, 1.2rem);
-  font-weight: 500;
+  font-size: clamp(0.75rem, 3.2vw, 1rem);
+  font-weight: 400;
+  line-height: 1.25;
 }
 
 .story-app__card-value {
@@ -275,21 +276,6 @@
 
   .story-app__card {
     min-height: 15rem;
-    padding: 1rem;
-  }
-
-  .story-app__card-category {
-    top: 1rem;
-    left: 1rem;
-  }
-
-  .story-app__card-number {
-    right: 1rem;
-    bottom: 0.9rem;
-  }
-
-  .story-app__card-back {
-    inset: 3rem 0.75rem 2.5rem;
   }
 
   .story-app__card-value {

@@ -1,8 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="personaggi-title">
-<title id="personaggi-title">Personaggi</title>
-<style>svg{--primary:#a44232;--secondary:#463b35;--paper:#eddfca;--grain-opacity:.22} @media(prefers-color-scheme:dark){svg{--primary:#e58b73;--secondary:#d7c3a9;--paper:#342722;--grain-opacity:.17}}</style>
-<defs><filter id="personaggi-grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="17" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs>
-<rect width="300" height="300" fill="var(--paper)"/>
-<path fill="var(--secondary)" d="M155 225 Q147 151 190 139 Q238 131 260 219 L260 253 151 253Z"/><path fill="var(--secondary)" d="M179 86 Q210 65 235 89 Q254 113 232 137 Q205 153 181 132 Q162 111 179 86Z"/><path fill="var(--primary)" d="M36 253 Q27 165 83 145 Q137 128 166 185 L179 253Z"/><path fill="var(--primary)" d="M51 79 Q71 48 109 58 Q146 65 149 101 Q147 139 110 147 Q73 151 52 122 Q39 101 51 79Z"/><path fill="var(--paper)" d="M71 99 l8 -2 2 9 -9 2z M110 91 l8 1 -1 9 -8 -1z M85 120 q16 9 29 -3 q-10 18 -29 3"/><path fill="var(--paper)" d="M192 109 l7 -1 1 7 -7 1z M220 104 l7 1 -1 7 -7 -1z"/><path fill="var(--primary)" d="M177 79 l13 -23 12 20 18 -28 15 26 18 -9 -6 27z"/><path fill="var(--paper)" opacity=".8" d="M92 166 l16 17 -12 24 -14 -24z"/>
-<rect width="300" height="300" filter="url(#personaggi-grain)" style="opacity:var(--grain-opacity);mix-blend-mode:soft-light"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <style>
+    svg { --a: #b33d26; --b: #362b30; --c: #da892f; --d: #fff0cd }
+    @media (prefers-color-scheme: dark) {
+      svg { --a: #e96b4a; --b: #805361; --c: #f5b654; --d: #ffe6bf }
+    }
+    .base { fill: var(--a) }
+    .overprint { fill: var(--b) }
+    .accent { fill: var(--c) }
+    .cut { fill: var(--d) }
+  </style>
+  <defs>
+    <filter id="ink" filterUnits="userSpaceOnUse" x="0" y="0" width="300" height="300" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".29 .38" numOctaves="2" seed="17" result="grain"/>
+      <feColorMatrix in="grain" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  4 0 0 0 -.70" result="coverage"/>
+      <feComposite in="SourceGraphic" in2="coverage" operator="in"/>
+    </filter>
+  </defs>
+  <g filter="url(#ink)">
+    <path class="accent" transform="translate(11 4)" d="M174 115 Q190 68 240 82 C295 101 283 174 253 206 L268 251 177 274 192 221 Q157 227 165 195 L181 186 163 184 167 167 147 164Z"/>
+    <path class="base" transform="translate(-10 -3)" d="M40 250 L68 173 C16 145 12 77 57 43 Q95 15 150 40 L146 80 170 124 147 133 151 146 119 155 150 156 Q161 189 111 183 L137 267Z"/>
+    <path class="overprint" transform="translate(-10 -3)" d="M28 148 Q7 98 35 52 L23 42 73 38 60 17 111 30 157 19 152 58 74 75 61 134Z"/>
+    <path class="cut" transform="translate(-10 -3)" d="M84 94 Q108 70 138 88 Q118 109 84 94Z"/>
+    <path class="cut" transform="translate(11 4)" d="M181 141 Q199 119 222 139 L184 148Z"/>
+    <path class="overprint" transform="translate(-10 -3)" d="M115 82 Q131 78 128 95 L117 99Z M83 80 L132 66 133 72Z"/>
+    <path class="overprint" transform="translate(11 4)" d="M188 136 L199 132 201 144 190 146Z M222 82 C257 66 293 103 279 150 L255 206 217 217 236 165 Q260 150 245 140 Q237 135 229 147 L222 115 174 122 Q183 87 222 82Z"/>
+    <path class="accent" transform="translate(-10 -3)" d="M42 109 Q32 84 60 91 L55 115Z"/>
+    <path class="base" transform="translate(11 4)" d="M220 189 Q208 174 227 166 Q247 185 220 189Z"/>
+    <path class="base" transform="translate(-10 -3)" d="M85 239 L226 214 217 255 112 281Z"/>
+    <path class="overprint" transform="translate(-10 -3)" d="M85 239 L122 229 137 267 112 281Z"/>
+  </g>
 </svg>

@@ -1,8 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="oggetti-title">
-<title id="oggetti-title">Oggetti</title>
-<style>svg{--primary:#536b4b;--secondary:#b17c42;--paper:#e7e5d2;--grain-opacity:.22} @media(prefers-color-scheme:dark){svg{--primary:#a9bd8c;--secondary:#e3ad69;--paper:#282f25;--grain-opacity:.17}}</style>
-<defs><filter id="oggetti-grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="17" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs>
-<rect width="300" height="300" fill="var(--paper)"/>
-<g transform="rotate(28 150 150)"><path fill="var(--primary)" fill-rule="evenodd" d="M148 35 C113 32 91 56 94 87 Q96 119 130 130 L128 250 151 251 152 233 181 233 180 215 153 215 153 198 174 197 174 179 154 180 156 129 Q191 117 194 83 Q195 43 148 35Z M145 59 Q172 57 170 83 Q169 105 145 105 Q118 104 119 82 Q120 61 145 59Z"/></g><path fill="var(--secondary)" d="M42 169 L86 145 111 186 66 213Z"/><path fill="var(--paper)" d="M55 173 L82 158 85 163 58 179Z M63 186 L89 170 92 175 66 191Z"/><path fill="var(--secondary)" d="M225 55 l5 17 17 5 -17 5 -5 17 -5 -17 -17 -5 17 -5z M239 175 l3 11 11 3 -11 3 -3 11 -3 -11 -11 -3 11 -3z"/>
-<rect width="300" height="300" filter="url(#oggetti-grain)" style="opacity:var(--grain-opacity);mix-blend-mode:soft-light"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <style>
+    svg { --a: #657622; --b: #253f30; --c: #cd792c; --d: #fff1bd }
+    @media (prefers-color-scheme: dark) {
+      svg { --a: #b7c65a; --b: #58916b; --c: #f3a649; --d: #fff2ca }
+    }
+    .base { fill: var(--a) }
+    .overprint { fill: var(--b) }
+    .accent { fill: var(--c) }
+    .cut { fill: var(--d) }
+  </style>
+  <defs>
+    <filter id="ink" filterUnits="userSpaceOnUse" x="0" y="0" width="300" height="300" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".29 .38" numOctaves="2" seed="17" result="grain"/>
+      <feColorMatrix in="grain" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  4 0 0 0 -.70" result="coverage"/>
+      <feComposite in="SourceGraphic" in2="coverage" operator="in"/>
+    </filter>
+  </defs>
+  <g filter="url(#ink)">
+    <path class="accent" d="M175 57 C201 24 264 50 259 94 C254 134 214 149 181 126 Q147 103 175 57Z"/>
+    <path class="overprint" transform="translate(-44 -15)" d="M69 209 L139 176 163 249 89 270Z"/>
+    <g transform="rotate(-42 150 150)">
+      <path class="base" fill-rule="evenodd" d="M134 102 Q75 101 69 55 C64 20 90 -4 131 5 L177 -12 Q236 32 208 75 Q196 96 165 100 L169 286 136 291 135 277 72 274 75 247 97 248 98 229 76 227 78 203 112 205 113 235 135 235Z M111 54 Q112 84 148 76 L182 53 168 20 Q105 26 111 54Z"/>
+      <path class="overprint" d="M136 120 L166 109 166 130 135 138Z M140 151 L150 148 152 272 142 273Z M78 203 L112 205 113 235 101 222 76 227Z"/>
+      <path class="cut" d="M154 153 L160 149 161 260 155 269Z"/>
+      <path class="accent" d="M80 79 Q58 43 86 18 L99 29 93 71Z"/>
+    </g>
+    <path class="cut" transform="translate(-44 -15)" d="M96 226 Q82 210 103 204 Q117 209 106 223 L120 241 100 247Z"/>
+    <path class="overprint" d="M191 104 L231 50 238 54 202 108Z M211 112 L248 89 251 98Z M180 88 L182 60 190 61Z"/>
+  </g>
 </svg>

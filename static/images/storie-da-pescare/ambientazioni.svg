@@ -1,8 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="ambientazioni-title">
-<title id="ambientazioni-title">Ambientazioni</title>
-<style>svg{--primary:#395c72;--secondary:#b68b49;--paper:#e0e5e3;--grain-opacity:.22} @media(prefers-color-scheme:dark){svg{--primary:#9dbdce;--secondary:#e2b875;--paper:#252e36;--grain-opacity:.17}}</style>
-<defs><filter id="ambientazioni-grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="17" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs>
-<rect width="300" height="300" fill="var(--paper)"/>
-<path fill="var(--secondary)" d="M211 43 Q247 38 257 71 Q265 105 231 115 Q196 125 183 94 Q168 60 211 43Z"/><path fill="var(--primary)" opacity=".68" d="M20 219 L100 69 190 219Z"/><path fill="white" d="M76 113 L100 69 129 118 105 108 95 120 86 108Z"/><path fill="var(--primary)" d="M116 222 L203 122 281 222Z"/><path fill="var(--secondary)" d="M19 219 Q75 199 126 222 T281 217 L281 254 19 254Z"/><path fill="var(--paper)" d="M136 254 Q183 229 166 217 Q158 209 191 192 Q169 212 181 219 Q207 232 180 254Z"/><path fill="var(--primary)" d="M43 213 L43 166 37 166 53 151 68 166 61 166 61 212Z M68 211 L68 182 63 182 77 168 91 182 86 182 86 211Z"/>
-<rect width="300" height="300" filter="url(#ambientazioni-grain)" style="opacity:var(--grain-opacity);mix-blend-mode:soft-light"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <style>
+    svg { --a: #426988; --b: #20374a; --c: #d96638; --d: #91b5bd }
+    @media (prefers-color-scheme: dark) {
+      svg { --a: #709aba; --b: #aacbd3; --c: #ff9358; --d: #385770 }
+    }
+    .base { fill: var(--a) }
+    .overprint { fill: var(--b) }
+    .accent { fill: var(--c) }
+    .cut { fill: var(--d) }
+  </style>
+  <defs>
+    <filter id="ink" filterUnits="userSpaceOnUse" x="0" y="0" width="300" height="300" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".29 .38" numOctaves="2" seed="17" result="grain"/>
+      <feColorMatrix in="grain" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  4 0 0 0 -.70" result="coverage"/>
+      <feComposite in="SourceGraphic" in2="coverage" operator="in"/>
+    </filter>
+  </defs>
+  <g filter="url(#ink)">
+    <path class="accent" d="M156 74 C155 8 244 6 250 64 Q258 111 202 119 C173 118 155 99 156 74Z"/>
+    <path class="cut" d="M34 168 L89 102 108 116 171 55 223 122 267 95 277 183 122 209Z"/>
+    <path class="base" d="M15 186 L63 103 70 110 112 45 185 172 230 104 277 182 269 218 151 264 42 242Z"/>
+    <path class="overprint" d="M112 45 L109 130 94 163 176 155Z M16 185 L56 156 133 189 213 149 285 132 265 228 179 256 72 281 33 246Z"/>
+    <path class="cut" d="M22 215 Q65 178 148 199 L237 240 72 281 33 246Z"/>
+    <path class="base" d="M284 162 L265 228 174 264 74 282 Q106 228 221 208Z"/>
+    <path class="accent" d="M165 160 Q92 176 162 185 C243 196 62 197 84 228 Q91 242 170 278 L233 250 Q25 216 179 202 C242 193 174 184 152 179 Q132 173 165 160Z"/>
+  </g>
 </svg>
