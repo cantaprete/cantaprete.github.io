@@ -1,5 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
-  <style>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 300 300"
+   version="1.1"
+   id="svg11"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <style
+     id="style1">
     svg { --a: #b33d26; --b: #362b30; --c: #da892f; --d: #fff0cd }
     @media (prefers-color-scheme: dark) {
       svg { --a: #e96b4a; --b: #805361; --c: #f5b654; --d: #ffe6bf }
@@ -9,24 +16,83 @@
     .accent { fill: var(--c) }
     .cut { fill: var(--d) }
   </style>
-  <defs>
-    <filter id="ink" filterUnits="userSpaceOnUse" x="0" y="0" width="300" height="300" color-interpolation-filters="sRGB">
-      <feTurbulence type="fractalNoise" baseFrequency=".29 .38" numOctaves="2" seed="17" result="grain"/>
-      <feColorMatrix in="grain" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  4 0 0 0 -.70" result="coverage"/>
-      <feComposite in="SourceGraphic" in2="coverage" operator="in"/>
+  <defs
+     id="defs1">
+    <filter
+       id="ink"
+       filterUnits="userSpaceOnUse"
+       x="0"
+       y="0"
+       width="300"
+       height="300"
+       color-interpolation-filters="sRGB">
+      <feTurbulence
+         type="fractalNoise"
+         baseFrequency=".40 .60"
+         numOctaves="2"
+         seed="17"
+         result="grain"
+         id="feTurbulence1" />
+      <feColorMatrix
+         in="grain"
+         values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  4 0 0 0 -.50"
+         result="coverage"
+         id="feColorMatrix1" />
+      <feComposite
+         in="SourceGraphic"
+         in2="coverage"
+         operator="in"
+         id="feComposite1" />
     </filter>
   </defs>
-  <g filter="url(#ink)">
-    <path class="accent" transform="translate(11 4)" d="M174 115 Q190 68 240 82 C295 101 283 174 253 206 L268 251 177 274 192 221 Q157 227 165 195 L181 186 163 184 167 167 147 164Z"/>
-    <path class="base" transform="translate(-10 -3)" d="M40 250 L68 173 C16 145 12 77 57 43 Q95 15 150 40 L146 80 170 124 147 133 151 146 119 155 150 156 Q161 189 111 183 L137 267Z"/>
-    <path class="overprint" transform="translate(-10 -3)" d="M28 148 Q7 98 35 52 L23 42 73 38 60 17 111 30 157 19 152 58 74 75 61 134Z"/>
-    <path class="cut" transform="translate(-10 -3)" d="M84 94 Q108 70 138 88 Q118 109 84 94Z"/>
-    <path class="cut" transform="translate(11 4)" d="M181 141 Q199 119 222 139 L184 148Z"/>
-    <path class="overprint" transform="translate(-10 -3)" d="M115 82 Q131 78 128 95 L117 99Z M83 80 L132 66 133 72Z"/>
-    <path class="overprint" transform="translate(11 4)" d="M188 136 L199 132 201 144 190 146Z M222 82 C257 66 293 103 279 150 L255 206 217 217 236 165 Q260 150 245 140 Q237 135 229 147 L222 115 174 122 Q183 87 222 82Z"/>
-    <path class="accent" transform="translate(-10 -3)" d="M42 109 Q32 84 60 91 L55 115Z"/>
-    <path class="base" transform="translate(11 4)" d="M220 189 Q208 174 227 166 Q247 185 220 189Z"/>
-    <path class="base" transform="translate(-10 -3)" d="M85 239 L226 214 217 255 112 281Z"/>
-    <path class="overprint" transform="translate(-10 -3)" d="M85 239 L122 229 137 267 112 281Z"/>
+  <g
+     filter="url(#ink)"
+     id="g11">
+    <path
+       class="accent"
+       transform="translate(11 4)"
+       d="M174 115 Q190 68 240 82 C295 101 283 174 253 206 L268 251 177 274 192 221 Q157 227 165 195 L181 186 163 184 167 167 147 164Z"
+       id="path1" />
+    <path
+       class="base"
+       transform="translate(-10 -3)"
+       d="M40 250 L68 173 C16 145 12 77 57 43 Q95 15 150 40 L146 80 170 124 147 133 151 146 119 155 150 156 Q161 189 111 183 L137 267Z"
+       id="path2" />
+    <path
+       class="overprint"
+       transform="translate(-10 -3)"
+       d="M28 148 Q7 98 35 52 L23 42 73 38 60 17 111 30 157 19 152 58 74 75 61 134Z"
+       id="path3" />
+    <path
+       class="cut"
+       transform="translate(-10 -3)"
+       d="M84 94 Q108 70 138 88 Q118 109 84 94Z"
+       id="path4" />
+    <path
+       class="cut"
+       transform="translate(11 4)"
+       d="M181 141 Q199 119 222 139 L184 148Z"
+       id="path5" />
+    <path
+       class="overprint"
+       transform="translate(-10 -3)"
+       d="M115 82 Q131 78 128 95 L117 99Z M83 80 L132 66 133 72Z"
+       id="path6" />
+    <path
+       class="overprint"
+       transform="translate(11,4)"
+       d="m 188,136 11,-4 2,12 -11,2 z M 220.96863,78.82492 C 255.96863,62.82492 293,103 279,150 c -3.78159,19.69129 -11.78159,38.35796 -24,56 l -38,11 19,-52 c 16,-10 19,-18.33333 9,-25 -5.33333,-3.33333 -10.66667,-1 -16,7 l -7,-32 -51.35203,6.08331 c 4.84707,-24.829594 17.87406,-47.291366 50.32066,-42.25839 z"
+       id="path7"
+       style="display:inline;fill-opacity:1" />
+    <path
+       class="accent"
+       transform="translate(-10 -3)"
+       d="M42 109 Q32 84 60 91 L55 115Z"
+       id="path8" />
+    <path
+       class="base"
+       transform="translate(11 4)"
+       d="M220 189 Q208 174 227 166 Q247 185 220 189Z"
+       id="path9" />
   </g>
 </svg>

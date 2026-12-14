@@ -1,5 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
-  <style>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 300 300"
+   version="1.1"
+   id="svg7"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <style
+     id="style1">
     svg { --a: #426988; --b: #20374a; --c: #d96638; --d: #91b5bd }
     @media (prefers-color-scheme: dark) {
       svg { --a: #709aba; --b: #aacbd3; --c: #ff9358; --d: #385770 }
@@ -9,20 +16,66 @@
     .accent { fill: var(--c) }
     .cut { fill: var(--d) }
   </style>
-  <defs>
-    <filter id="ink" filterUnits="userSpaceOnUse" x="0" y="0" width="300" height="300" color-interpolation-filters="sRGB">
-      <feTurbulence type="fractalNoise" baseFrequency=".29 .38" numOctaves="2" seed="17" result="grain"/>
-      <feColorMatrix in="grain" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  4 0 0 0 -.70" result="coverage"/>
-      <feComposite in="SourceGraphic" in2="coverage" operator="in"/>
+  <defs
+     id="defs1">
+    <filter
+       id="ink"
+       filterUnits="userSpaceOnUse"
+       x="0"
+       y="0"
+       width="300"
+       height="300"
+       color-interpolation-filters="sRGB">
+      <feTurbulence
+         type="fractalNoise"
+         baseFrequency=".40 .60"
+         numOctaves="2"
+         seed="17"
+         result="grain"
+         id="feTurbulence1" />
+      <feColorMatrix
+         in="grain"
+         values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  4 0 0 0 -.50"
+         result="coverage"
+         id="feColorMatrix1" />
+      <feComposite
+         in="SourceGraphic"
+         in2="coverage"
+         operator="in"
+         id="feComposite1" />
     </filter>
   </defs>
-  <g filter="url(#ink)">
-    <path class="accent" d="M156 74 C155 8 244 6 250 64 Q258 111 202 119 C173 118 155 99 156 74Z"/>
-    <path class="cut" d="M34 168 L89 102 108 116 171 55 223 122 267 95 277 183 122 209Z"/>
-    <path class="base" d="M15 186 L63 103 70 110 112 45 185 172 230 104 277 182 269 218 151 264 42 242Z"/>
-    <path class="overprint" d="M112 45 L109 130 94 163 176 155Z M16 185 L56 156 133 189 213 149 285 132 265 228 179 256 72 281 33 246Z"/>
-    <path class="cut" d="M22 215 Q65 178 148 199 L237 240 72 281 33 246Z"/>
-    <path class="base" d="M284 162 L265 228 174 264 74 282 Q106 228 221 208Z"/>
-    <path class="accent" d="M165 160 Q92 176 162 185 C243 196 62 197 84 228 Q91 242 170 278 L233 250 Q25 216 179 202 C242 193 174 184 152 179 Q132 173 165 160Z"/>
+  <g
+     filter="url(#ink)"
+     id="g7">
+    <path
+       class="accent"
+       d="M156 74 C155 8 244 6 250 64 Q258 111 202 119 C173 118 155 99 156 74Z"
+       id="path1" />
+    <path
+       class="cut"
+       d="M34 168 L89 102 108 116 171 55 223 122 267 95 277 183 122 209Z"
+       id="path2" />
+    <path
+       class="base"
+       d="M15 186 L63 103 70 110 112 45 185 172 230 104 277 182 269 218 151 264 42 242Z"
+       id="path3" />
+    <path
+       class="overprint"
+       d="M112 45 L109 130 94 163 176 155Z M16 185 L56 156 133 189 213 149 285 132 265 228 179 256 72 281 33 246Z"
+       id="path4" />
+    <path
+       class="cut"
+       d="M22 215 Q65 178 148 199 L237 240 72 281 33 246Z"
+       id="path5" />
+    <path
+       class="base"
+       d="M284 162 L265 228 174 264 74 282 Q106 228 221 208Z"
+       id="path6" />
+    <path
+       class="accent"
+       d="m 165,173 q -73,17.22034 -3,26.90678 c 81,11.83898 -100,12.91526 -78,46.27966 Q 91,261.25424 170,300 l 63,-30.13559 Q 25,233.27119 179,218.20339 c 63,-9.68644 -5,-19.37288 -27,-24.75424 Q 132,186.99153 165,173 Z"
+       id="path7"
+       style="stroke-width:1.03743" />
   </g>
 </svg>
