@@ -1,40 +1,69 @@
-{{- $pageType := cond .IsHome "WebSite" (cond (eq .Layout "portfolio") "CollectionPage" (cond (eq .Layout "service") "Service" (cond (eq .Layout "biography") "ProfilePage" "WebPage"))) -}}
-{{- $pageName := cond .IsHome site.Title .Title -}}
-{{- $pageData := dict
-  "@context" "https://schema.org"
-  "@type" $pageType
-  "name" $pageName
-  "url" .Permalink
--}}
-{{- with or .Description site.Params.description -}}
-  {{- $pageData = merge $pageData (dict "description" .) -}}
-{{- end -}}
-<script type="application/ld+json">{{ $pageData | jsonify | safeJS }}</script>
-{{- if eq .Layout "portfolio" -}}
-  {{- $source := hugo.Data.books -}}
-  {{- $publicItems := slice -}}
-  {{- range $source.itemListElement -}}
-    {{- $listItem := . -}}
-    {{- $publicListItem := dict -}}
-    {{- range $key, $value := $listItem -}}
-      {{- if and (not (in (slice "role" "contributionType" "contributionTitles" "featured" "coverId" "item") $key)) -}}
-        {{- $publicListItem = merge $publicListItem (dict $key $value) -}}
-      {{- end -}}
-    {{- end -}}
-    {{- $publication := $listItem.item -}}
-    {{- $publicPublication := dict -}}
-    {{- range $key, $value := $publication -}}
-      {{- if ne $key "image" -}}
-        {{- $publicPublication = merge $publicPublication (dict $key $value) -}}
-      {{- end -}}
-    {{- end -}}
-    {{- $cover := partial "book-cover.html" (dict "coverId" $listItem.coverId "mode" "resource" "warn" false) -}}
-    {{- with $cover.image -}}
-      {{- $publicPublication = merge $publicPublication (dict "image" .Permalink) -}}
-    {{- end -}}
-    {{- $publicListItem = merge $publicListItem (dict "item" $publicPublication) -}}
-    {{- $publicItems = $publicItems | append $publicListItem -}}
+{{- $ref := dict "@id" (print site.Home.Permalink "#person") -}}
+{{- $person := merge $ref (dict
+  "@type" "Person"
+  "name" site.Title
+  "url" (site.GetPage "/chi-sono").Permalink
+  "sameAs" (slice
+    "https://www.amazon.com/author/jacopodonati"
+    "https://www.goodreads.com/jacopodonati"
+    "https://www.simonandschuster.ca/authors/Jacopo-Donati/264916287"
+  )
+) -}}
+{{- $type := "WebPage" -}}
+{{- $props := dict -}}
+{{- $items := slice -}}
+
+{{- if .IsHome -}}
+  {{- $type = "WebSite" -}}
+  {{- $props = dict "publisher" $ref -}}
+{{- else if eq .Layout "biography" -}}
+  {{- $type = "ProfilePage" -}}
+  {{- $props = dict "mainEntity" $ref -}}
+{{- else if eq .Layout "contact" -}}
+  {{- $type = "ContactPage" -}}
+{{- else if eq .Layout "service" -}}
+  {{- $type = "Service" -}}
+  {{- $props = dict "provider" $ref -}}
+{{- else if eq .Layout "story-app" -}}
+  {{- $type = "LearningResource" -}}
+  {{- $props = dict "learningResourceType" "Gioco di scrittura creativa" "typicalAgeRange" "9-12" -}}
+{{- else if and .IsPage (eq .Section "guide") -}}
+  {{- $type = "Article" -}}
+  {{- $props = dict "headline" .Title "author" $ref "mainEntityOfPage" (dict "@id" .Permalink) -}}
+  {{- with .PublishDate -}}
+    {{- $props = merge $props (dict "datePublished" (.Format "2006-01-02T15:04:05Z07:00")) -}}
   {{- end -}}
-  {{- $itemList := merge $source (dict "itemListElement" $publicItems) -}}
-  <script type="application/ld+json">{{ $itemList | jsonify | safeJS }}</script>
+  {{- if and .Lastmod (ne .Lastmod .PublishDate) -}}
+    {{- $props = merge $props (dict "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")) -}}
+  {{- end -}}
+{{- else if eq .Path "/guide" -}}
+  {{- $type = "CollectionPage" -}}
+{{- else if eq .Path "/servizi" -}}
+  {{- $type = "CollectionPage" -}}
+  {{- range $index, $entry := hugo.Data.services -}}
+    {{- $service := site.GetPage (printf "/servizi/%s" $entry.slug) -}}
+    {{- $items = $items | append (dict "@type" "ListItem" "position" (add $index 1) "name" $service.Title "url" $service.Permalink) -}}
+  {{- end -}}
+{{- else if eq .Layout "portfolio" -}}
+  {{- $type = "CollectionPage" -}}
+  {{- range hugo.Data.books.itemListElement -}}
+    {{- $role := cond (eq .role "coauthor") "author" .role -}}
+    {{- $book := merge .item (dict $role $ref) -}}
+    {{- $cover := partial "book-cover.html" (dict "coverId" .coverId "mode" "resource" "warn" false) -}}
+    {{- with $cover.image -}}
+      {{- $book = merge $book (dict "image" .Permalink) -}}
+    {{- end -}}
+    {{- $items = $items | append (dict "@type" "ListItem" "position" .position "item" $book) -}}
+  {{- end -}}
 {{- end -}}
+
+{{- with $items -}}
+  {{- $props = dict "mainEntity" (dict "@type" "ItemList" "itemListElement" .) -}}
+{{- end -}}
+{{- $page := merge $props (dict
+  "@type" $type
+  "name" (cond .IsHome site.Title (or .Params.seoTitle .Title))
+  "url" .Permalink
+  "description" (or .Description site.Params.description)
+) -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice $page $person) | jsonify | safeJS }}</script>

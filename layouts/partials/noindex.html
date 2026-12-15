@@ -1,0 +1,1 @@
+{{- return (or .Params.noindex (in (slice "404" "taxonomy" "term") .Kind) (in (lower (printf "%v" .Params.robots)) "noindex")) -}}

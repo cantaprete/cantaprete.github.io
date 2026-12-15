@@ -12,10 +12,7 @@
       "item": {
         "@type": "Book",
         "name": "Esploratori coraggiosi",
-        "author": {
-          "@type": "Person",
-          "name": "Jacopo Donati"
-        },
+        "isbn": "9788854064096",
         "datePublished": "2026-09-14",
         "numberOfPages": 64,
         "url": "https://www.whitestar.it/product-page/esploratori-coraggiosi"
@@ -36,11 +33,7 @@
       ],
       "item": {
         "@type": "Periodical",
-        "name": "Focus Pico",
-        "contributor": {
-          "@type": "Person",
-          "name": "Jacopo Donati"
-        }
+        "name": "Focus Pico"
       }
     },
     {
@@ -52,10 +45,7 @@
       "item": {
         "@type": "Book",
         "name": "Creature Fantastiche. Storie e leggende dal mondo",
-        "author": {
-          "@type": "Person",
-          "name": "Jacopo Donati"
-        },
+        "isbn": "9788854060708",
         "datePublished": "2025-11-07",
         "numberOfPages": 64,
         "url": "https://www.whitestar.it/product-page/creature-fantastiche-storie-e-leggende-dal-mondo/",
@@ -78,10 +68,7 @@
       "item": {
         "@type": "Book",
         "name": "Black",
-        "contributor": {
-          "@type": "Person",
-          "name": "Jacopo Donati"
-        },
+        "isbn": "9788866568810",
         "datePublished": "2025-04-01",
         "numberOfPages": 96,
         "url": "https://www.edizioniel.com/prodotto/black-9788866568810/",
@@ -104,10 +91,7 @@
       "item": {
         "@type": "Book",
         "name": "Il mondo è da rifare",
-        "contributor": {
-          "@type": "Person",
-          "name": "Jacopo Donati"
-        },
+        "isbn": "9788833645421",
         "datePublished": "2023-01-24",
         "numberOfPages": 116,
         "url": "https://www.pendragon.it/catalogo/produzione-varia/varia/il-mondo-è-da-rifare-detail.html",
@@ -130,10 +114,7 @@
       "item": {
         "@type": "Book",
         "name": "Misteri e manicaretti a Bologna",
-        "contributor": {
-          "@type": "Person",
-          "name": "Jacopo Donati"
-        },
+        "isbn": "9788893470636",
         "datePublished": "2019-06-06",
         "numberOfPages": 250,
         "url": "https://www.librisumisura.com/products/misteri-e-manicaretti-a-bologna",
@@ -156,10 +137,7 @@
       "item": {
         "@type": "Book",
         "name": "Misteri e manicaretti con Pellegrino Artusi",
-        "contributor": {
-          "@type": "Person",
-          "name": "Jacopo Donati"
-        },
+        "isbn": "9788893470551",
         "datePublished": "2018-03-10",
         "numberOfPages": 192,
         "url": "https://www.librisumisura.com/products/copia-del-misteri-e-manicaretti-con-pellegrino-artusi",
@@ -178,10 +156,6 @@
       "item": {
         "@type": "Book",
         "name": "Storie maledette - Brividi d'estate",
-        "editor": {
-          "@type": "Person",
-          "name": "Jacopo Donati"
-        },
         "datePublished": "2015-06-01",
         "numberOfPages": 94
       }
@@ -195,10 +169,7 @@
       "item": {
         "@type": "Book",
         "name": "Poche storie, siamo artigiani",
-        "editor": {
-          "@type": "Person",
-          "name": "Jacopo Donati"
-        },
+        "isbn": "9788865985878",
         "datePublished": "2014-12-01",
         "numberOfPages": 125,
         "url": "https://www.pendragon.it/catalogo/produzione-varia/varia/poche-storie,-siamo-artigiani-detail.html",
@@ -217,10 +188,7 @@
       "item": {
         "@type": "Book",
         "name": "Esercizi di riscaldamento",
-        "editor": {
-          "@type": "Person",
-          "name": "Jacopo Donati"
-        },
+        "isbn": "9788861457133",
         "datePublished": "2014-06-05",
         "numberOfPages": 150,
         "url": "https://www.amazon.it/Esercizi-riscaldamento-J-Donati/dp/8861457134",
@@ -243,10 +211,6 @@
       "item": {
         "@type": "Book",
         "name": "Raccontami una storia",
-        "contributor": {
-          "@type": "Person",
-          "name": "Jacopo Donati"
-        },
         "datePublished": "2013-01-01",
         "numberOfPages": 55
       }
@@ -260,10 +224,7 @@
       "item": {
         "@type": "Book",
         "name": "La casa in testa",
-        "editor": {
-          "@type": "Person",
-          "name": "Jacopo Donati"
-        },
+        "isbn": "9788890843600",
         "datePublished": "2012-01-01",
         "numberOfPages": 237
       }

@@ -3,7 +3,7 @@ locale = 'it-IT'
 defaultContentLanguage = 'it'
 title = 'Jacopo Donati'
 theme = 'goosen'
-enableRobotsTXT = true
+enableRobotsTXT = false
 
 [outputs]
   home = ['HTML', 'RSS', 'LLMS']

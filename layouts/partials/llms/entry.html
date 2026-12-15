@@ -1,8 +1,7 @@
 {{- $page := .page -}}
 {{- if $page -}}
   {{- $url := $page.Permalink -}}
-  {{- $robots := lower (printf "%v" $page.Params.robots) -}}
-  {{- $noindex := or $page.Params.noindex (in $robots "noindex") -}}
+  {{- $noindex := partial "noindex.html" $page -}}
   {{- $excluded := or $page.Draft $noindex $page.Params.redirect $page.Params.llmsExclude -}}
   {{- if and (not $excluded) (not ($.seen.Get $url)) -}}
     {{- $.seen.Set $url true -}}

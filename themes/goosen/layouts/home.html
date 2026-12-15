@@ -7,8 +7,8 @@
       <div class="hero-aside">
         <p class="lead">Dal 2015 lavoro con case editrici, istituzioni culturali e autori alla progettazione, alla scrittura e alla revisione di testi di narrativa e saggistica.</p>
         <div class="hero-actions">
-          <a class="cta" href="/servizi/">Servizi professionali <span class="arrow" aria-hidden="true">→</span></a>
-          <a class="hero-secondary-link" href="/contatti/">Contattami <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="cta" href="{{ (site.GetPage "/servizi").RelPermalink }}">Servizi professionali <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="hero-secondary-link" href="{{ (site.GetPage "/contatti").RelPermalink }}">Contattami <span class="arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
     </div>
@@ -21,7 +21,7 @@
       <div class="services-column">
         <h2>Servizi</h2>
         {{ range hugo.Data.services }}
-          <a class="service-link" href="/{{ .slug }}/">
+          <a class="service-link" href="{{ (site.GetPage (printf "/servizi/%s" .slug)).RelPermalink }}">
             <h3>{{ .title }}</h3>
             <span class="arrow" aria-hidden="true">→</span>
             <p>{{ .description }}</p>
@@ -36,7 +36,7 @@
             {{ $publication := .item }}
             {{ $publicationID := printf "publication-%s" (urlize (or .coverId $publication.name)) }}
             <article class="home-book-card">
-              <a class="home-book-link" href="/libri/#{{ $publicationID }}" aria-label="Scopri {{ $publication.name }} nella pagina Libri">
+              <a class="home-book-link" href="{{ (site.GetPage "/libri").RelPermalink }}#{{ $publicationID }}" aria-label="Scopri {{ $publication.name }} nella pagina Libri">
                 {{ partial "book-cover.html" (dict
                   "coverId" .coverId
                   "title" $publication.name
@@ -48,7 +48,7 @@
           {{ end }}
           <div class="home-books-intro">
             <p>Racconti, narrativa e libri illustrati per bambini e ragazzi.</p>
-            <a href="/libri/" class="home-books-link">Tutti i libri <span class="arrow" aria-hidden="true">→</span></a>
+            <a href="{{ (site.GetPage "/libri").RelPermalink }}" class="home-books-link">Tutti i libri <span class="arrow" aria-hidden="true">→</span></a>
           </div>
         </div>
       </div>
@@ -63,7 +63,7 @@
         <p class="label">Chi sono</p>
         <h2>Lavoro per rendere le storie più efficaci.</h2>
         <p>Scrittore, editor e correttore di bozze freelance con partita IVA, attivo nell’editoria dal 2015.</p>
-        <p><a href="/chi-sono/">Leggi il percorso professionale <span class="arrow" aria-hidden="true">→</span></a></p>
+        <p><a href="{{ (site.GetPage "/chi-sono").RelPermalink }}">Leggi il percorso professionale <span class="arrow" aria-hidden="true">→</span></a></p>
       </div>
       <div class="bio-placeholder" role="img" aria-label="Ritratto di Jacopo Donati">
         {{- $image := resources.Get "images/self/jacopo-donati.jpg" }}

@@ -3,7 +3,9 @@ title: "Privacy e cookie"
 description: "Informativa sul trattamento dei dati personali."
 url: "/privacy/"
 menus: ['footer']
-llmsExclude: true
+noindex: true
+sitemap:
+  disable: true
 ---
 
 # Privacy e cookie
