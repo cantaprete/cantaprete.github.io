@@ -1,4 +1,4 @@
 +++
-title = "Scrittore, editor e docente"
-description = "Jacopo Donati lavora nell’editoria dal 2015 tra editing, correzione bozze, schede di lettura, ghostwriting e formazione."
+title = "Scrittore, editor e docente freelance"
+description = "Editor e scrittore freelance dal 2015. Editing, correzione di bozze, ghostwriting e formazione per case editrici, istituzioni culturali e autori."
 +++

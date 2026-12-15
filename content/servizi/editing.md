@@ -1,6 +1,6 @@
 +++
 title = "Editing narrativa e saggistica"
-description = "Editing editoriale per narrativa e saggistica."
+description = "Editing professionale di romanzi e saggi per autori e case editrici. Scopri il metodo di lavoro, le tariffe e come richiedere un preventivo."
 layout = "service"
 pricing = "Da 4,50 € a 9,00 € a cartella editoriale."
 pricingNote = "Una cartella corrisponde a **2.000 caratteri, spazi inclusi**."

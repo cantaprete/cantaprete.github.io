@@ -1,6 +1,6 @@
 +++
 title = "Contatti"
-description = "Contatti per richieste editoriali e collaborazioni."
+description = "Contattami per collaborazioni editoriali, editing di manoscritti, progetti di scrittura, corsi e laboratori."
 layout = "contact"
 menus = ['top', 'footer']
 weight = 4

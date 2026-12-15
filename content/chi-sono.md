@@ -1,6 +1,6 @@
 +++
 title = "Chi sono"
-description = "Esperienza professionale di Jacopo Donati nell’editoria."
+description = "Scrittore, editor e docente freelance. Esperienze professionali, collaborazioni editoriali, formazione e curriculum di Jacopo Donati."
 layout = "biography"
 menus = ['top', 'footer']
 weight = 3
