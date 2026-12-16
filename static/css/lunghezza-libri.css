@@ -1,0 +1,46 @@
+.book-length {
+  margin-block: 1.5rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  background: var(--tint);
+  border-left: 4px solid var(--accent);
+  font-family: var(--sans);
+  font-size: 1rem;
+}
+.book-length [role="group"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  accent-color: var(--accent);
+}
+.book-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 1rem;
+  margin-block: 1rem;
+}
+.book-fields :is(input, select) {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin-top: .25rem;
+  padding: .5rem;
+  border: 1px solid var(--muted);
+  background: var(--paper);
+  color: inherit;
+  font: inherit;
+}
+.book-length button { border: 0; cursor: pointer; font-family: inherit; }
+.book-length [role="alert"]:not(:empty) { color: var(--accent); margin-bottom: 1rem; }
+.book-length [role="status"]:not(:empty) {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+  overflow-wrap: anywhere;
+}
+.book-length strong { display: block; font: bold 1.6rem var(--serif); }
+.book-examples { font-variant-numeric: tabular-nums; }
+.book-examples caption { text-align: left; }
+@media (max-width: 32rem) {
+  .book-examples { display: table; font-size: 1rem; }
+  .book-examples :is(th, td) { padding: .5rem .2rem; }
+}

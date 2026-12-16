@@ -1,0 +1,17 @@
+{{- $sample := hugo.Data.lunghezza_libri.overall -}}
+{{- $density := $sample.words_per_page -}}
+<table class="book-examples">
+  <caption>Stime basate su {{ lang.FormatNumber 0 $sample.n }} libri di tutti gli editori</caption>
+  <thead>
+    <tr><th scope="col">Parole</th><th scope="col">Pagine stimate</th><th scope="col">Intervallo indicativo</th></tr>
+  </thead>
+  <tbody>
+    {{ range slice 30000 50000 75000 100000 }}
+      <tr>
+        <th scope="row">{{ lang.FormatNumber 0 . }}</th>
+        <td>{{ lang.FormatNumber 0 (math.Round (div (float .) $density.median)) }}</td>
+        <td>{{ lang.FormatNumber 0 (math.Floor (div (float .) $density.p75)) }}–{{ lang.FormatNumber 0 (math.Ceil (div (float .) $density.p25)) }}</td>
+      </tr>
+    {{ end }}
+  </tbody>
+</table>

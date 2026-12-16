@@ -1,0 +1,26 @@
+{{- $data := hugo.Data.lunghezza_libri -}}
+<form class="book-length" hidden>
+  <div role="group" aria-label="Direzione della conversione">
+    <label><input type="radio" name="direction" value="pages" checked> Da parole a pagine</label>
+    <label><input type="radio" name="direction" value="words"> Da pagine a parole</label>
+  </div>
+  <div class="book-fields">
+    <label><span>Numero di parole</span>
+      <input name="amount" type="text" inputmode="numeric" value="50.000" aria-describedby="book-error">
+    </label>
+    <label>Editore
+      <select name="publisher">
+        <option value="" data-sample="{{ $data.overall | jsonify }}">Tutti gli editori</option>
+        {{ range $data.publishers }}
+          <option value="{{ .id }}" data-sample="{{ . | jsonify }}">{{ .label }}</option>
+        {{ end }}
+      </select>
+    </label>
+  </div>
+  <div id="book-error" role="alert"></div>
+  <button class="cta" type="submit">Calcola</button>
+  <div role="status" aria-atomic="true"></div>
+</form>
+<noscript>Per usare il calcolatore attiva JavaScript. Puoi consultare gli esempi qui sotto anche senza attivarlo.</noscript>
+<p>Puoi filtrare per editore quando nella mia biblioteca ci sono almeno {{ $data.min_publisher_sample }} libri di quell’editore.</p>
+<script defer src="{{ "js/lunghezza-libri.js" | relURL }}"></script>

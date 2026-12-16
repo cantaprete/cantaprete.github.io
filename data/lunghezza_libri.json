@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "min_publisher_sample": 20,
+  "overall": {
+    "n": 1146,
+    "words_per_page": {
+      "p25": 232.77813664596272,
+      "median": 268.16290087463557,
+      "p75": 301.18484106477587
+    }
+  },
+  "publishers": [
+    {
+      "id": "adelphi",
+      "label": "Adelphi",
+      "n": 208,
+      "words_per_page": {
+        "p25": 217.74221517603326,
+        "median": 245.39473684210526,
+        "p75": 282.1175822561692
+      }
+    },
+    {
+      "id": "bompiani",
+      "label": "Bompiani",
+      "n": 38,
+      "words_per_page": {
+        "p25": 250.83249540628827,
+        "median": 286.4679211394679,
+        "p75": 320.0583980286691
+      }
+    },
+    {
+      "id": "bur",
+      "label": "BUR",
+      "n": 25,
+      "words_per_page": {
+        "p25": 252.93269230769232,
+        "median": 278.0480769230769,
+        "p75": 321.3966565349544
+      }
+    },
+    {
+      "id": "einaudi",
+      "label": "Einaudi",
+      "n": 189,
+      "words_per_page": {
+        "p25": 234.60900473933648,
+        "median": 271.75564409030545,
+        "p75": 304.0479041916168
+      }
+    },
+    {
+      "id": "feltrinelli",
+      "label": "Feltrinelli",
+      "n": 72,
+      "words_per_page": {
+        "p25": 255.76969358096966,
+        "median": 287.0448538039514,
+        "p75": 326.99007475083056
+      }
+    },
+    {
+      "id": "garzanti",
+      "label": "Garzanti",
+      "n": 27,
+      "words_per_page": {
+        "p25": 249.45703125,
+        "median": 290.78884462151393,
+        "p75": 334.5849067164179
+      }
+    },
+    {
+      "id": "il saggiatore",
+      "label": "Il Saggiatore",
+      "n": 51,
+      "words_per_page": {
+        "p25": 213.1810133029722,
+        "median": 245.24468085106383,
+        "p75": 279.92421736420727
+      }
+    },
+    {
+      "id": "mondadori",
+      "label": "Mondadori",
+      "n": 89,
+      "words_per_page": {
+        "p25": 236.6139705882353,
+        "median": 268.25,
+        "p75": 293.45508982035926
+      }
+    },
+    {
+      "id": "newton compton",
+      "label": "Newton Compton",
+      "n": 20,
+      "words_per_page": {
+        "p25": 268.64550157898276,
+        "median": 284.3442114020492,
+        "p75": 472.6695075757576
+      }
+    },
+    {
+      "id": "piemme",
+      "label": "Piemme",
+      "n": 20,
+      "words_per_page": {
+        "p25": 251.9918220249578,
+        "median": 282.47142771421716,
+        "p75": 307.7242461725168
+      }
+    },
+    {
+      "id": "rizzoli",
+      "label": "Rizzoli",
+      "n": 23,
+      "words_per_page": {
+        "p25": 228.3322249256556,
+        "median": 247.66666666666666,
+        "p75": 274.3841522625753
+      }
+    },
+    {
+      "id": "sellerio",
+      "label": "Sellerio",
+      "n": 27,
+      "words_per_page": {
+        "p25": 196.91408651734739,
+        "median": 211.2394366197183,
+        "p75": 273.7495366795367
+      }
+    }
+  ]
+}

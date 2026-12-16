@@ -24,6 +24,9 @@
 {{- end }}
 <meta name="twitter:card" content="summary">
 {{ partialCached "head/css.html" . }}
+{{- if .HasShortcode "lunghezza-libri" }}
+<link rel="stylesheet" href="{{ "css/lunghezza-libri.css" | relURL }}">
+{{- end }}
 {{- if eq .Layout "story-app" }}
 <link rel="stylesheet" href="{{ "css/storie-da-pescare.css" | relURL }}">
 {{- end }}
