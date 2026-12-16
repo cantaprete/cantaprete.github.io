@@ -165,12 +165,8 @@
   cursor: default;
 }
 
-.story-app__card.is-revealed .story-app__card-category {
-  color: var(--story-secondary);
-}
-
 .story-app__card.is-revealed .story-app__card-number {
-  color: var(--story-primary);
+  opacity: 1;
 }
 
 .story-app__card.is-revealed .story-app__card-back {
@@ -288,6 +284,6 @@
   .story-app *::before,
   .story-app *::after {
     scroll-behavior: auto !important;
-    transition-duration: 0.01ms !important;
+    transition: none;
   }
 }

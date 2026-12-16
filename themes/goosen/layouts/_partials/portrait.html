@@ -1,0 +1,17 @@
+{{- $portrait := resources.Get "images/self/jacopo-donati.jpg" -}}
+{{- $srcset := slice -}}
+{{- range slice 256 320 400 512 640 800 1024 -}}
+  {{- if le . $portrait.Width -}}
+    {{- $image := $portrait.Resize (printf "%dx webp q85" .) -}}
+    {{- $srcset = $srcset | append (printf "%s %dw" $image.RelPermalink $image.Width) -}}
+  {{- end -}}
+{{- end -}}
+{{- $fallback := $portrait.Resize "400x webp q85" -}}
+{{- /* Account for the grid gutters and the padding inside each column. */ -}}
+{{- $sizes := "(max-width: 480px) calc(100vw - 3rem), (max-width: 767px) 90vw, (max-width: 1199px) calc(33.75vw - 40px), (max-width: 1440px) calc(22.5vw - 49px), 275px" -}}
+{{- if .home -}}
+  {{- $sizes = "(max-width: 480px) calc(100vw - 5rem), (max-width: 767px) calc(90vw - 2rem), (max-width: 1199px) calc(33.75vw - 47px), (max-width: 1440px) calc(30vw - 53.33px), 379px" -}}
+{{- end -}}
+<img {{ if .home }}loading="lazy"{{ else }}class="bio-pic"{{ end }}
+  src="{{ $fallback.RelPermalink }}" srcset="{{ delimit $srcset ", " }}" sizes="{{ $sizes }}"
+  width="{{ $portrait.Width }}" height="{{ $portrait.Height }}" alt="Jacopo Donati">

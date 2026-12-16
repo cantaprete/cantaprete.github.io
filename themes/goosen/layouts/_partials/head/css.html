@@ -7,6 +7,10 @@
     {{- if hugo.IsDevelopment }}
       <link rel="stylesheet" href="{{ .RelPermalink }}">
     {{- else }}
+      {{- /* Use the exact URLs emitted by css.Build, including content hashes. */ -}}
+      {{- range findRE `[^"() ]+/(FreightTextProBook-Regular|NHaasGroteskTXPro-55Rg)-[A-Z0-9]+\.woff2` .Content }}
+        <link rel="preload" href="{{ . }}" as="font" type="font/woff2" crossorigin>
+      {{- end }}
       {{- with . | fingerprint }}
         <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous">
       {{- end }}

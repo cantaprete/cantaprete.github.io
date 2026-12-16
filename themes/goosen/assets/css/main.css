@@ -4,8 +4,8 @@
   color-scheme: light dark;
   --paper: #f8f6f1; --ink: #191919; --muted: #65635f;
   --rule: #ccc8c0; --accent: #9e2b1b; --tint: #efe7df;
-  --serif: "freight-text-pro", Georgia, serif;
-  --sans: "neue-haas-grotesk-text", Arial, sans-serif;
+  --serif: "freight-text-pro", "Freight fallback", Georgia, serif;
+  --sans: "neue-haas-grotesk-text", "Haas fallback", Arial, sans-serif;
   --display: clamp(3rem, 6vw, 5.5rem);
   --h1: clamp(2.5rem, 4.5vw, 4rem);
   --h2: clamp(2rem, 3vw, 2.5rem);
@@ -287,4 +287,8 @@ th, td { padding: .75rem; border-bottom: 1px solid var(--rule); text-align: left
 .service-all-link {
   font-size: var(--small);
   font-family: var(--sans);
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .cursor { animation: none; }
 }

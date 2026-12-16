@@ -22,7 +22,7 @@
                 {{ partial "book-cover.html" (dict
                   "coverId" .coverId
                   "title" $publication.name
-                  "sizes" "(max-width: 360px) calc(100vw - 3rem), (max-width: 767px) calc((100vw - 5rem) * .35), (max-width: 1199px) calc(15.75vw - .8rem), (max-width: 1440px) 14.5vw, 209px"
+                  "sizes" "(max-width: 360px) calc(100vw - 3rem), (max-width: 480px) calc(35vw - 25.2px), (max-width: 767px) calc(31.5vw - 8.4px), (max-width: 1199px) calc(15.75vw - 12.6px), (max-width: 1440px) calc(15.75vw - 14px), 213px"
                 ) }}
                 {{ partial "publication-caption.html" . }}
               </article>

@@ -66,13 +66,19 @@
     ];
   }
 
+  function updateCardName(button, value) {
+    const number = button.querySelector(".story-app__card-number").textContent;
+    const text = value || button.querySelector(".story-app__card-prompt").textContent;
+    const state = value ? "scoperta" : "coperta";
+    button.setAttribute("aria-label", `${button.dataset.label} ${number} ${text}, carta ${state}`);
+  }
+
   function coverCards() {
     cardButtons.forEach((button) => {
-      const label = button.dataset.label;
       const value = button.querySelector("[data-card-value]");
 
       button.classList.remove("is-revealed");
-      button.setAttribute("aria-label", `${label}, carta coperta`);
+      updateCardName(button);
       button.setAttribute("aria-pressed", "false");
       value.textContent = "";
       value.hidden = true;
@@ -91,7 +97,7 @@
     const value = currentDraw[index];
 
     button.classList.add("is-revealed");
-    button.setAttribute("aria-label", `${label}: ${value}`);
+    updateCardName(button, value);
     button.setAttribute("aria-pressed", "true");
     button.querySelector("[data-card-value]").textContent = value;
     button.querySelector("[data-card-value]").hidden = false;
