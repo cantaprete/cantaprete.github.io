@@ -1,5 +1,6 @@
 +++
-title = "Servizi editoriali e di scrittura"
+title = "Servizi"
+seoTitle = "Servizi editoriali e di scrittura"
 description = "Servizi editoriali per case editrici, agenzie e autori: editing, correzione di bozze, valutazione manoscritti, ghostwriting e formazione."
 menus = ['top', 'footer']
 weight = 1

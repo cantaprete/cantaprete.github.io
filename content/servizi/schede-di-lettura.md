@@ -1,5 +1,6 @@
 ---
-title: "Schede di lettura e valutazione manoscritti"
+title: "Schede di lettura"
+seoTitle: "Schede di lettura e valutazione manoscritti"
 description: "Valutazione professionale di manoscritti di narrativa attraverso una scheda di lettura che analizza struttura, personaggi, stile e possibilità di revisione."
 layout: service
 aliases:

@@ -1,5 +1,6 @@
 ---
-title: "Corsi e laboratori di scrittura"
+title: "Corsi e laboratori"
+seoTitle: "Corsi e laboratori di scrittura"
 description: "Progettazione e conduzione di corsi di scrittura creativa e laboratori di narrazione per biblioteche, scuole, istituzioni culturali, aziende e privati."
 layout: service
 aliases:

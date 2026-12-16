@@ -1,0 +1,6 @@
+{{- $title := or .Params.seoTitle .Title -}}
+{{- $suffix := printf " · %s" site.Title -}}
+{{- if and (not .IsHome) (ne $title site.Title) (not (hasSuffix $title $suffix)) -}}
+  {{- $title = print $title $suffix -}}
+{{- end -}}
+{{- return $title -}}

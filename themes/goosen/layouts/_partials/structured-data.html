@@ -62,7 +62,7 @@
 {{- end -}}
 {{- $page := merge $props (dict
   "@type" $type
-  "name" (cond .IsHome site.Title (or .Params.seoTitle .Title))
+  "name" .Title
   "url" .Permalink
   "description" (or .Description site.Params.description)
 ) -}}

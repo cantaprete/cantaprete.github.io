@@ -1,5 +1,6 @@
 ---
-title: "Guide di scrittura ed editoria"
+title: "Guide"
+seoTitle: "Guide di scrittura ed editoria"
 description: "Guide e approfondimenti sulla scrittura, la narrativa e il lavoro editoriale."
 url: "/guide/"
 menus: [top]

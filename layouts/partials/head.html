@@ -1,11 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {{- $description := or .Description site.Params.description -}}
-{{- $title := or .Params.seoTitle .Title -}}
-{{- $suffix := printf " · %s" site.Title -}}
-{{- if and (not .IsHome) (ne $title site.Title) (not (hasSuffix $title $suffix)) -}}
-  {{- $title = print $title $suffix -}}
-{{- end -}}
+{{- $title := partial "seo-title.html" . -}}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $description }}">
 <link rel="canonical" href="{{ .Permalink }}">
@@ -23,6 +19,7 @@
 <meta property="og:image" content="{{ .Permalink }}">
 {{- end }}
 <meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ $title }}">
 {{ partialCached "head/css.html" . }}
 {{- if .HasShortcode "lunghezza-libri" }}
 <link rel="stylesheet" href="{{ "css/lunghezza-libri.css" | relURL }}">
