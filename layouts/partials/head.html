@@ -1,4 +1,6 @@
 <meta charset="utf-8">
+<link rel="icon" href="{{ "favicon.ico" | relURL }}">
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml" sizes="any">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {{- $description := or .Description site.Params.description -}}
 {{- $title := partial "seo-title.html" . -}}

@@ -68,21 +68,18 @@
 
 .story-app__card[data-deck="personaggi"] {
   --story-primary: #a44232;
-  --story-secondary: #463b35;
   --story-paper: #eddfca;
   --story-ink: #342722;
 }
 
 .story-app__card[data-deck="oggetti"] {
   --story-primary: #536b4b;
-  --story-secondary: #b17c42;
   --story-paper: #e7e5d2;
   --story-ink: #282f25;
 }
 
 .story-app__card[data-deck="ambienti"] {
   --story-primary: #395c72;
-  --story-secondary: #b68b49;
   --story-paper: #e0e5e3;
   --story-ink: #252e36;
 }
@@ -244,21 +241,18 @@
 @media (prefers-color-scheme: dark) {
   .story-app__card[data-deck="personaggi"] {
     --story-primary: #e58b73;
-    --story-secondary: #d7c3a9;
     --story-paper: #342722;
     --story-ink: #eddfca;
   }
 
   .story-app__card[data-deck="oggetti"] {
     --story-primary: #a9bd8c;
-    --story-secondary: #e3ad69;
     --story-paper: #282f25;
     --story-ink: #e7e5d2;
   }
 
   .story-app__card[data-deck="ambienti"] {
     --story-primary: #9dbdce;
-    --story-secondary: #e2b875;
     --story-paper: #252e36;
     --story-ink: #e0e5e3;
   }

@@ -13,9 +13,9 @@
   --lead: clamp(1.3125rem, 2vw, 1.5rem);
   --body: clamp(1.1875rem, 1.5vw, 1.25rem);
   --small: .875rem; --label: .75rem;
-  --space-1: .25rem; --space-2: .5rem; --space-3: .75rem;
+  --space-2: .5rem; --space-3: .75rem;
   --space-4: 1rem; --space-5: 1.5rem; --space-6: 2rem;
-  --space-7: 3rem; --space-8: 4rem; --space-9: 6rem;
+  --space-7: 3rem; --space-8: 4rem;
   --container: 1440px; --margin: clamp(1.5rem, 5vw, 4.5rem);
   --gutter: 2rem; --measure: 68ch; --columns: 12;
 }
@@ -30,7 +30,6 @@ body { margin: 0; background: var(--paper); color: var(--ink);
 .skip-link { position: absolute; left: 1rem; top: -100px; z-index: 20;
   padding: .75rem 1rem; background: var(--ink); color: var(--paper); }
 .skip-link:focus { top: 1rem; }
-.site-header { border-bottom: 2px solid var(--ink); }
 .header-inner { min-height: 104px; display: flex; align-items: center;
   justify-content: space-between; gap: 2rem; }
 .brand { color: var(--ink); font-family: var(--sans); font-size: 1.25rem;
@@ -132,7 +131,6 @@ img { max-width: 100%; height: auto; }
 .bio-placeholder { grid-column: 9 / -1; min-height: 240px;
   border-block: 1px solid var(--rule); display: flex; align-items: end;
   padding: var(--space-4); color: var(--muted); }
-.site-footer { border-top: 2px solid var(--ink); }
 .footer-inner { min-height: 220px; display: grid;
   grid-template-columns: 2fr 1fr 1fr; gap: var(--gutter); padding-block: var(--space-7); }
 .footer-inner h2 { font-size: 1.4rem; }
@@ -165,8 +163,6 @@ img { max-width: 100%; height: auto; }
   padding-left: var(--space-5); }
 .article-sidebar ul { list-style: none; padding: 0; }
 .article-sidebar li + li { margin-top: .75rem; }
-.tint-example { margin-block: var(--space-6); padding: var(--space-5);
-  border-left: 4px solid var(--accent); background: var(--tint); }
 table { width: 100%; border-collapse: collapse; }
 th, td { padding: .75rem; border-bottom: 1px solid var(--rule); text-align: left; }
 .portfolio-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -183,7 +179,7 @@ th, td { padding: .75rem; border-bottom: 1px solid var(--rule); text-align: left
 .publication-contributions { margin: var(--space-2) 0 0; padding: 0; list-style: none;
   font-family: var(--serif); font-style: italic; }
 .page-hero { padding-block: var(--space-8) var(--space-6); border-bottom: 2px solid var(--ink); }
-.page-hero > * { text-align: center;/*max-width: 22ch;*/ }
+.page-hero > * { text-align: center; }
 .compact-content { padding-block: var(--space-7); }
 .guide-list { margin: 0; padding: 0; border-top: 1px solid var(--rule); list-style: none; }
 .guide-list-item { padding-block: var(--space-5); border-bottom: 1px solid var(--rule); }
@@ -195,9 +191,6 @@ th, td { padding: .75rem; border-bottom: 1px solid var(--rule); text-align: left
   :root { --columns: 8; --gutter: 1.5rem; }
   .editorial-clients-list { justify-content: flex-start; }
   .home-guides-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .hero-title, .hero-aside, .services-column, .portfolio-column,
-  .bio-text, .bio-placeholder, .service-hero-copy, .service-hero-aside,
-  .service-main, .service-aside, .article-main, .article-sidebar { grid-column: auto; }
   .hero-title { grid-column: span 5; }
   .hero-aside { grid-column: 6 / -1; }
   .services-column, .portfolio-column { grid-column: span 4; }
@@ -210,7 +203,6 @@ th, td { padding: .75rem; border-bottom: 1px solid var(--rule); text-align: left
   .guide-aside { grid-column: 6 / -1; }
   .article-main { grid-column: span 5; }
   .article-sidebar { grid-column: 6 / -1; }
-  .footer-inner { grid-template-columns: 2fr 1fr 1fr; }
 }
 @media (max-width: 767px) {
   :root { --columns: 4; --gutter: 1rem; }
@@ -271,14 +263,9 @@ th, td { padding: .75rem; border-bottom: 1px solid var(--rule); text-align: left
 }
 
 .email-link {
-  /* font-family: var(--sans); */
   letter-spacing: 1px;
 }
-.publication-link {
-  font-family: var(--sans);
-  font-size: var(--small);
-}
-.publication-link::after, .service-all-link::after {
+.service-all-link::after {
   content: " →";
 }
 .bio-pic {
