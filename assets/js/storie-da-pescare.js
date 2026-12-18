@@ -5,6 +5,7 @@
   const cardButtons = [...app.querySelectorAll("[data-story-card]")];
   const drawAllButton = app.querySelector("[data-draw-all]");
   const newRoundButton = app.querySelector("[data-new-round]");
+  const feedback = app.querySelector("[data-story-feedback]");
   const status = app.querySelector("[data-story-status]");
   const errorMessage = app.querySelector("[data-story-error]");
   const randomRange = 0x100000000;
@@ -89,11 +90,18 @@
     newRoundButton.disabled = false;
   }
 
-  function revealCard(button) {
-    const index = cardButtons.indexOf(button);
-    if (index < 0 || button.classList.contains("is-revealed")) return;
+  function showStatus(message, announcement = message) {
+    feedback.textContent = message;
+    if (status.textContent !== announcement) status.textContent = announcement;
+  }
 
-    const label = button.dataset.label;
+  function describeCard(button, index) {
+    return `${button.dataset.label}: ${currentDraw[index]}.`;
+  }
+
+  function revealCard(button, index) {
+    if (button.classList.contains("is-revealed")) return false;
+
     const value = currentDraw[index];
 
     button.classList.add("is-revealed");
@@ -101,13 +109,13 @@
     button.setAttribute("aria-pressed", "true");
     button.querySelector("[data-card-value]").textContent = value;
     button.querySelector("[data-card-value]").hidden = false;
-    status.textContent = `${label}: ${value}.`;
+    return true;
   }
 
   function startNewRound() {
     currentDraw = drawCards();
     coverCards();
-    status.textContent = "Nuova estrazione pronta. Scopri una carta o pescale tutte.";
+    showStatus("Nuova estrazione pronta. Scopri una carta o pescale tutte.");
   }
 
   async function loadDecks() {
@@ -120,22 +128,27 @@
       decks = validateDecks(await response.json());
       currentDraw = drawCards();
       coverCards();
-      status.textContent = "Scegli una carta oppure pescale tutte insieme.";
+      showStatus("Scegli una carta oppure pescale tutte insieme.");
     } catch (error) {
       console.error("Impossibile inizializzare Storie da pescare.", error);
       errorMessage.textContent = "Non è stato possibile caricare i mazzi. Ricarica la pagina per riprovare.";
       errorMessage.hidden = false;
-      status.textContent = "";
+      showStatus("");
     }
   }
 
-  cardButtons.forEach((button) => {
-    button.addEventListener("click", () => revealCard(button));
+  cardButtons.forEach((button, index) => {
+    button.addEventListener("click", () => {
+      if (revealCard(button, index)) showStatus(describeCard(button, index));
+    });
   });
 
   drawAllButton.addEventListener("click", () => {
     cardButtons.forEach(revealCard);
-    status.textContent = "Hai scoperto tutte e quattro le carte.";
+    showStatus(
+      "Hai scoperto tutte e quattro le carte.",
+      cardButtons.map(describeCard).join(" "),
+    );
   });
 
   newRoundButton.addEventListener("click", startNewRound);

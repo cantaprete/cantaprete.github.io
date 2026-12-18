@@ -41,7 +41,8 @@
     <button class="story-app__action story-app__action--primary" type="button" data-draw-all disabled>Pesca tutte le carte</button>
     <button class="story-app__action story-app__action--secondary" type="button" data-new-round disabled>Ricomincia</button>
   </div>
-  <p class="story-app__status" data-story-status role="status" aria-live="polite" aria-atomic="true">Caricamento dei mazzi…</p>
+  <p class="story-app__status" data-story-feedback aria-hidden="true">Caricamento dei mazzi…</p>
+  <p class="story-app__announcement" data-story-status role="status" aria-live="polite" aria-atomic="true">Caricamento dei mazzi…</p>
   <p class="story-app__error" data-story-error role="alert" hidden></p>
 </div>
-<script defer src="{{ "js/storie-da-pescare.js" | relURL }}"></script>
+{{ partialCached "head/js.html" (dict "path" "js/storie-da-pescare.js" "defer" true) "storie-da-pescare" }}

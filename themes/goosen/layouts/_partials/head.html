@@ -18,8 +18,8 @@
 <meta property="og:image" content="{{ .Permalink }}">
 {{- end }}
 <meta name="twitter:card" content="summary">
-{{ partialCached "head/css.html" . }}
-{{ partialCached "head/js.html" . }}
+{{ partialCached "head/css.html" (dict "path" "css/main.css") "main" }}
+{{ partialCached "head/js.html" (dict "path" "js/main.js") "main" }}
 {{ partial "structured-data.html" . }}
 {{- if hugo.IsProduction }}
 <script defer src="https://cloud.umami.is/script.js" data-website-id="0e6c06ac-e3fc-48c4-b350-c14ca78d6c04" data-do-not-track="true" data-exclude-search="true" data-exclude-hash="true"></script>

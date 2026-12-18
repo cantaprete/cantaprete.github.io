@@ -23,4 +23,4 @@
 </form>
 <noscript>Per usare il calcolatore attiva JavaScript. Puoi consultare gli esempi qui sotto anche senza attivarlo.</noscript>
 <p>Puoi filtrare per editore quando nella mia biblioteca ci sono almeno {{ $data.min_publisher_sample }} libri di quell’editore.</p>
-<script defer src="{{ "js/lunghezza-libri.js" | relURL }}"></script>
+{{ partialCached "head/js.html" (dict "path" "js/lunghezza-libri.js" "defer" true) "lunghezza-libri" }}

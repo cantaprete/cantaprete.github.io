@@ -20,14 +20,14 @@
 {{- end }}
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{{ $title }}">
-{{ partialCached "head/css.html" . }}
+{{ partialCached "head/css.html" (dict "path" "css/main.css") "main" }}
 {{- if .HasShortcode "lunghezza-libri" }}
-<link rel="stylesheet" href="{{ "css/lunghezza-libri.css" | relURL }}">
+{{ partialCached "head/css.html" (dict "path" "css/lunghezza-libri.css") "lunghezza-libri" }}
 {{- end }}
 {{- if eq .Layout "story-app" }}
-<link rel="stylesheet" href="{{ "css/storie-da-pescare.css" | relURL }}">
+{{ partialCached "head/css.html" (dict "path" "css/storie-da-pescare.css") "storie-da-pescare" }}
 {{- end }}
-{{ partialCached "head/js.html" . }}
+{{ partialCached "head/js.html" (dict "path" "js/main.js") "main" }}
 {{ if ne .Kind "404" }}{{ partial "structured-data.html" . }}{{ end }}
 {{- if and hugo.IsProduction (ne .Layout "story-app") }}
 <script defer src="https://cloud.umami.is/script.js" data-website-id="0e6c06ac-e3fc-48c4-b350-c14ca78d6c04" data-do-not-track="true" data-exclude-search="true" data-exclude-hash="true"></script>

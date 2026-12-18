@@ -213,6 +213,16 @@
   opacity: 0.65;
 }
 
+.story-app__announcement {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .story-app__status,
 .story-app__error {
   min-height: 1.6em;
