@@ -6,11 +6,7 @@
 <section class="compact-content">
   <div class="container">
     <div class="lead prose">{{ .Content }}</div>
-    {{ $publications := hugo.Data.books.itemListElement }}
-    {{ $books := sort (where $publications "role" "in" (slice "author" "coauthor")) "position" }}
-    {{ $contributions := sort (where $publications "role" "contributor") "position" }}
-    {{ $curated := sort (where $publications "role" "editor") "position" }}
-    {{ range (slice (dict "title" "Libri" "items" $books) (dict "title" "Racconti e contributi" "items" $contributions) (dict "title" "Curatele" "items" $curated)) }}
+    {{ range partial "publication-groups.html" . }}
       {{ if .items }}
         <section class="portfolio-section">
           <h2>{{ .title }}</h2>

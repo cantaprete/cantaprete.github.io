@@ -13,7 +13,7 @@
         "@type": "Book",
         "name": "Esploratori coraggiosi",
         "isbn": "9788854064096",
-        "datePublished": "2026-09-14",
+        "datePublished": "2026",
         "numberOfPages": 64,
         "url": "https://www.whitestar.it/product-page/esploratori-coraggiosi"
       }
@@ -156,7 +156,7 @@
       "item": {
         "@type": "Book",
         "name": "Storie maledette - Brividi d'estate",
-        "datePublished": "2015-06-01",
+        "datePublished": "2015",
         "numberOfPages": 94
       }
     },
@@ -189,7 +189,7 @@
         "@type": "Book",
         "name": "Esercizi di riscaldamento",
         "isbn": "9788861457133",
-        "datePublished": "2014-06-05",
+        "datePublished": "2014",
         "numberOfPages": 150,
         "url": "https://www.amazon.it/Esercizi-riscaldamento-J-Donati/dp/8861457134",
         "publisher": {
@@ -211,7 +211,7 @@
       "item": {
         "@type": "Book",
         "name": "Raccontami una storia",
-        "datePublished": "2013-01-01",
+        "datePublished": "2013",
         "numberOfPages": 55
       }
     },
@@ -225,7 +225,7 @@
         "@type": "Book",
         "name": "La casa in testa",
         "isbn": "9788890843600",
-        "datePublished": "2012-01-01",
+        "datePublished": "2012",
         "numberOfPages": 237
       }
     }

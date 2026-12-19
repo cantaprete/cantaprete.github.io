@@ -1,4 +1,4 @@
-{{- $portrait := resources.Get "images/self/jacopo-donati.jpg" -}}
+{{- $portrait := partial "portrait-resource.html" . -}}
 {{- $srcset := slice -}}
 {{- range slice 256 320 400 512 640 800 1024 -}}
   {{- if le . $portrait.Width -}}

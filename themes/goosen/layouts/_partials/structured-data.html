@@ -2,6 +2,9 @@
 {{- $person := merge $ref (dict
   "@type" "Person"
   "name" site.Title
+  "jobTitle" site.Home.Title
+  "description" site.Home.Description
+  "image" (partial "portrait-resource.html" .).Permalink
   "url" (site.GetPage "/chi-sono").Permalink
   "sameAs" (slice
     "https://www.amazon.com/author/jacopodonati"
@@ -9,11 +12,13 @@
     "https://www.simonandschuster.ca/authors/Jacopo-Donati/264916287"
   )
 ) -}}
+{{- $name := .Title -}}
 {{- $type := "WebPage" -}}
 {{- $props := dict -}}
 {{- $items := slice -}}
 
 {{- if .IsHome -}}
+  {{- $name = site.Title -}}
   {{- $type = "WebSite" -}}
   {{- $props = dict "publisher" $ref -}}
 {{- else if eq .Layout "biography" -}}
@@ -38,6 +43,9 @@
   {{- end -}}
 {{- else if eq .Path "/guide" -}}
   {{- $type = "CollectionPage" -}}
+  {{- range $index, $guide := .RegularPages.ByTitle -}}
+    {{- $items = $items | append (dict "@type" "ListItem" "position" (add $index 1) "name" $guide.Title "url" $guide.Permalink) -}}
+  {{- end -}}
 {{- else if eq .Path "/servizi" -}}
   {{- $type = "CollectionPage" -}}
   {{- range $index, $entry := hugo.Data.services -}}
@@ -46,14 +54,16 @@
   {{- end -}}
 {{- else if eq .Layout "portfolio" -}}
   {{- $type = "CollectionPage" -}}
-  {{- range hugo.Data.books.itemListElement -}}
-    {{- $role := cond (eq .role "coauthor") "author" .role -}}
-    {{- $book := merge .item (dict $role $ref) -}}
-    {{- $cover := partial "book-cover.html" (dict "coverId" .coverId "mode" "resource" "warn" false) -}}
-    {{- with $cover.image -}}
-      {{- $book = merge $book (dict "image" .Permalink) -}}
+  {{- range partial "publication-groups.html" . -}}
+    {{- range .items -}}
+      {{- $role := cond (eq .role "coauthor") "author" .role -}}
+      {{- $book := merge .item (dict $role $ref) -}}
+      {{- $cover := partial "book-cover.html" (dict "coverId" .coverId "mode" "resource" "warn" false) -}}
+      {{- with $cover.image -}}
+        {{- $book = merge $book (dict "image" .Permalink) -}}
+      {{- end -}}
+      {{- $items = $items | append (dict "@type" "ListItem" "position" (add (len $items) 1) "item" $book) -}}
     {{- end -}}
-    {{- $items = $items | append (dict "@type" "ListItem" "position" .position "item" $book) -}}
   {{- end -}}
 {{- end -}}
 
@@ -62,7 +72,7 @@
 {{- end -}}
 {{- $page := merge $props (dict
   "@type" $type
-  "name" .Title
+  "name" $name
   "url" .Permalink
   "description" (or .Description site.Params.description)
 ) -}}

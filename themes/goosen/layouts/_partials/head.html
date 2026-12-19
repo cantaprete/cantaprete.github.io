@@ -13,7 +13,7 @@
 <meta property="og:description" content="{{ $description }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:site_name" content="{{ site.Title }}">
-{{- $image := resources.Get "images/self/jacopo-donati.jpg" }}
+{{- $image := partial "portrait-resource.html" . }}
 {{- with $image }}
 <meta property="og:image" content="{{ .Permalink }}">
 {{- end }}
