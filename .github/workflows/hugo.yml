@@ -142,3 +142,46 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Recupera il sito pubblicato e lo stato IndexNow
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh run download "$GITHUB_RUN_ID" --name github-pages --dir archive
+          mkdir published
+          tar -xf archive/artifact.tar -C published
+          artifacts="repos/$GITHUB_REPOSITORY/actions/artifacts"
+          latest=$(gh api "$artifacts?name=indexnow-state&per_page=100" \
+            --jq '[.artifacts[] | select(.expired == false)] | max_by(.id) | .id // empty')
+          if [[ -n "$latest" ]]; then
+            gh api "$artifacts/$latest/zip" > previous.zip
+            unzip -p previous.zip indexnow.json > previous.json
+          fi
+
+      - name: Notifica le variazioni a IndexNow
+        run: |
+          args=()
+          if [[ -f previous.json ]]; then
+            args+=(--previous previous.json)
+          fi
+          python3 scripts/indexnow.py published --send "${args[@]}"
+
+      - name: Conserva lo stato e gli invii in sospeso
+        uses: actions/upload-artifact@v7
+        with:
+          name: indexnow-state
+          path: indexnow.json
+          if-no-files-found: error
