@@ -1,0 +1,16 @@
+<form class="book-length" data-tariffa="{{ .Page.Params.tariffa | jsonify }}" hidden>
+  <div role="group" aria-label="Unità di misura">
+    <label><input type="radio" name="unit" value="cartelle" checked> Cartelle editoriali</label>
+    <label><input type="radio" name="unit" value="battute"> Battute, spazi inclusi</label>
+  </div>
+  <div class="book-fields">
+    <label><span>Numero di cartelle editoriali</span>
+      <input name="amount" type="text" inputmode="decimal" aria-describedby="costo-errore">
+    </label>
+  </div>
+  <div id="costo-errore" role="alert"></div>
+  <button class="cta" type="submit">Calcola</button>
+  <div role="status" aria-atomic="true"></div>
+</form>
+<noscript>Per usare il calcolatore attiva JavaScript. Puoi consultare gli esempi nella tabella qui sopra.</noscript>
+{{ partialCached "head/js.html" (dict "path" "js/costo-scheda.js" "defer" true) "costo-scheda" }}

@@ -1,0 +1,12 @@
+{{- $t := .Page.Params.tariffa -}}
+<p>La quota fissa di <strong>{{ $t.fissa }} €</strong> comprende l’elaborazione della valutazione e la stesura della scheda. A questa si aggiunge <strong>{{ $t.per_cartella }} € per cartella editoriale</strong> di {{ lang.FormatNumber 0 $t.battute }} battute, spazi inclusi.</p>
+<table class="book-examples">
+  <caption>Esempi di costo indicativi</caption>
+  <thead><tr><th scope="col">Cartelle</th><th scope="col">Prezzo</th></tr></thead>
+  <tbody>
+    {{ range slice 100 200 300 500 }}
+      <tr><td>{{ . }}</td><td>{{ add $t.fissa (mul . $t.per_cartella) }} €</td></tr>
+    {{ end }}
+  </tbody>
+</table>
+<p>Dalla presa in carico del manoscritto, consegno la scheda entro <strong>{{ $t.settimane }} settimane</strong> per testi fino a {{ $t.soglia }} cartelle ed entro <strong>{{ $t.settimane_oltre }} settimane</strong> per testi più lunghi.</p>
