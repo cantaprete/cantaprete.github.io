@@ -1,5 +1,5 @@
 ---
-title: "Corsi e laboratori"
+title: "Corsi di scrittura"
 seoTitle: "Corsi di scrittura creativa e professionale"
 description: "Progetto e tengo corsi di scrittura creativa e professionale su misura per aziende, enti di formazione, scuole e istituzioni culturali."
 layout: service
@@ -32,13 +32,23 @@ La revisione e la riscrittura permettono di sperimentare soluzioni diverse. Come
 
 ### Scrittura professionale
 
-Propongo esercitazioni su testi di uso quotidiano, come relazioni, sintesi e proposte. L’obiettivo è esporre le informazioni con chiarezza ed efficacia, tenendo conto di chi leggerà il testo e di quali decisioni dovrà prendere.
+Scrivere con maggiore chiarezza significa ridurre i fraintendimenti, facilitare la circolazione delle informazioni e diminuire il tempo necessario a produrre e interpretare i documenti di lavoro.
+
+Per questo, nelle esercitazioni su relazioni, sintesi e proposte, partiamo da due domande. Chi leggerà il testo? Quali decisioni dovrà prendere?
 
 Un esercizio può consistere nel ridurre una relazione a una pagina. Si selezionano le informazioni essenziali, si decide in quale ordine presentarle e si scelgono i dati e gli esempi che sostengono l’argomentazione. In fase di revisione si eliminano le ripetizioni e si riscrivono i passaggi ambigui.
 
+## Esempi di percorsi formativi
+
+Ecco tre possibili percorsi. Per ciascuno, contenuti e durata si possono adattare alle esigenze del committente.
+
+- **Scrivere meglio al lavoro: chiarezza, struttura e sintesi — 8 ore.** Da un verbale di riunione si ricava un’email che indica le decisioni prese, chi deve fare cosa ed entro quando.
+- **Revisionare i testi professionali: il metodo dell’editor — 4 ore.** Si rivede una proposta in due passaggi. Prima si controllano l’ordine e la completezza delle informazioni, poi si riscrivono le frasi ambigue e si eliminano le ripetizioni.
+- **L’arte del racconto: laboratorio di scrittura creativa — 10 ore.** Si scrive un racconto a partire da un conflitto tra due personaggi. Dopo la lettura in gruppo si riscrive la scena decisiva dal punto di vista dell’altro personaggio.
+
 ## Formati e durata
 
-Le durate sono indicative e si possono adattare al programma e al calendario del committente.
+Le durate sono indicative.
 
 - **Workshop introduttivi di 2–3 ore** per affrontare un tema con un’esercitazione guidata.
 - **Laboratori intensivi di 4–8 ore** per scrivere, discutere e rivedere i testi in gruppo.
