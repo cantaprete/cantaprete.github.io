@@ -1,7 +1,8 @@
 ---
-title: "Schede di lettura"
-seoTitle: "Schede di lettura e valutazione manoscritti"
-description: "Valutazione editoriale di manoscritti di narrativa con una scheda di lettura sintetica. Calcola il costo e i tempi di consegna in base alla lunghezza del testo."
+title: "Valutazione del manoscritto con scheda di lettura"
+linkTitle: "Schede di lettura"
+seoTitle: "Valutazione manoscritti e schede di lettura"
+description: "Leggo il tuo manoscritto di narrativa e preparo una scheda di valutazione con indicazioni per la revisione. Calcola il costo e i tempi di consegna."
 layout: service
 tariffa:
   fissa: 150
@@ -24,9 +25,9 @@ serviceTopics:
 
 Quando si lavora a lungo su un manoscritto, può diventare difficile distinguere ciò che funziona da ciò che richiede ancora un intervento. Una scheda di lettura serve a osservare il testo da una prospettiva diversa e a individuare le possibili direzioni di lavoro.
 
-Mi occupo di valutazione di manoscritti nell'ambito della mia attività editoriale, sia per autori sia per agenzie e case editrici.
+Mi occupo della valutazione di manoscritti inediti per autori, agenzie e case editrici.
 
-## Che cosa contiene una scheda di lettura
+## Che cosa contiene la scheda di valutazione {#che-cosa-contiene-una-scheda-di-lettura}
 
 Leggo integralmente il manoscritto e preparo una scheda sintetica di valutazione editoriale di circa due pagine. L'analisi tiene conto delle caratteristiche dell'opera e delle intenzioni dell'autore e può riguardare:
 

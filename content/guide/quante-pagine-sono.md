@@ -1,22 +1,23 @@
 ---
-title: "Calcolatore parole e pagine di un libro"
-seoTitle: "Quante pagine sono 50.000 parole? Calcolatore"
-description: "Stima quante pagine occuperà il tuo manoscritto a stampa o quante parole contiene un libro a partire dalle pagine. Puoi filtrare per editore."
+title: "Quante pagine avrà il tuo libro?"
+seoTitle: "Calcolatore di parole e pagine di un libro"
+description: "Stima il numero di pagine di un libro a partire dalle parole o fai il calcolo inverso. Confronta le stime per editore e gli esempi da 30.000 a 100.000 parole."
 date: 2026-12-16
+lastmod: 2026-12-22
 type: "article"
 serviceTopics:
   - editing
 ---
 
-Inserisci il numero di parole del tuo manoscritto per stimare quante pagine occuperà a stampa. Se hai un libro sotto mano, puoi anche partire dalle pagine e risalire al numero di parole.
+Inserisci il numero di parole del tuo manoscritto per stimare quante pagine occuperà a stampa. Se hai un libro sotto mano, seleziona **Da pagine a parole** per stimare quante parole contiene.
 
 {{< lunghezza-libri >}}
 
-## Dalle parole alle pagine
+## Quante pagine sono 50.000 parole? {#dalle-parole-alle-pagine}
 
 {{< esempi-lunghezza >}}
 
-## Come ho calcolato le stime
+## Come ho calcolato il rapporto tra parole e pagine {#come-ho-calcolato-le-stime}
 
 Per ogni libro della mia biblioteca ho diviso il numero di parole dell’ebook per le pagine della corrispondente edizione a stampa. La biblioteca comprende libri di generi e formati diversi.
 

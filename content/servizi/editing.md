@@ -1,6 +1,8 @@
 +++
-title = "Editing narrativa e saggistica"
-description = "Editing professionale di romanzi e saggi per autori e case editrici. Scopri il metodo di lavoro, le tariffe e come richiedere un preventivo."
+title = "Editing di romanzi e saggi"
+linkTitle = "Editing narrativa e saggistica"
+seoTitle = "Editing di romanzi e saggi per autori ed editori"
+description = "Come lavoro sul tuo libro, dalla struttura allo stile. Qui trovi le tariffe per cartella, i tempi di avvio e le informazioni per chiedere un preventivo."
 layout = "service"
 pricing = "Da 4,50 € a 9,00 € a cartella editoriale."
 pricingNote = "Una cartella corrisponde a **2.000 caratteri, spazi inclusi**."
@@ -9,17 +11,17 @@ aliases = ["/editing/", "/editing.html"]
 relatedServices = ["/servizi/schede-di-lettura/"]
 serviceTopics = ["editing", "sinossi"]
 [cta]
-  label = "Inizia il primo contatto"
+  label = "Chiedi un preventivo"
   url = "#primo-contatto"
 +++
 
 Lavoro come editor di narrativa dal 2015, collaborando con agenzie letterarie, case editrici e autori indipendenti.
 
-L’editing è un lavoro sul testo che tiene conto tanto delle intenzioni di chi scrive quanto dell’esperienza di chi legge. Può riguardare la struttura narrativa, la costruzione dei personaggi, il ritmo, i dialoghi, la lingua e lo stile. La natura e la profondità dell’intervento dipendono dalle caratteristiche del manoscritto e dagli obiettivi dell’autore.
+Tengo conto tanto delle intenzioni di chi scrive quanto dell’esperienza di chi legge. Nell’editing di un romanzo posso intervenire sulla struttura narrativa, sulla costruzione dei personaggi, sul ritmo, sui dialoghi, sulla lingua e sullo stile. La natura e la profondità dell’intervento dipendono dalle caratteristiche del manoscritto e dagli obiettivi dell’autore.
 
 Il mio compito non è riscrivere il tuo libro come lo avrei scritto io, ma aiutarti a realizzare il libro che vuoi scrivere.
 
-## Come lavoro
+## Come lavoro sul manoscritto {#come-lavoro}
 
 Ogni manoscritto richiede un approccio diverso. Per questo, prima di formulare un preventivo, cerco di capire non soltanto come funziona il testo, ma anche quali sono le tue intenzioni e le tue aspettative.
 
@@ -29,9 +31,9 @@ L’editing è un percorso di collaborazione: le scelte finali spettano sempre a
 
 È importante ricordare che un buon editing migliora il manoscritto, ma non garantisce la pubblicazione. Le decisioni di agenzie e case editrici dipendono anche dalle loro linee editoriali, dalle esigenze di catalogo e dalla sensibilità di chi valuta il testo.
 
-Se il manoscritto è ancora in fase di elaborazione, o se desideri capire quali aspetti richiedono un intervento prima di intraprendere un editing completo, potrebbe essere più utile una scheda di lettura o un percorso di affiancamento alla scrittura.
+Se il manoscritto è ancora in fase di elaborazione, o se desideri capire quali aspetti richiedono un intervento prima di intraprendere un editing completo, potrebbe essere più utile una [scheda di lettura]({{< relref "/servizi/schede-di-lettura" >}}) o un percorso di [affiancamento alla scrittura]({{< relref "/servizi/ghostwriting" >}}).
 
-## Tariffario
+## Quanto costa l’editing di un libro? {#tariffario}
 
 La tariffa per un editing è generalmente compresa tra **4,50 € e 9,00 € a cartella editoriale**.
 
@@ -84,7 +86,7 @@ Nella tua email puoi indicare:
 
 1. **Una breve descrizione del progetto.**
 2. **Il genere** del testo.
-3. **La lunghezza indicativa**, anche in termini di cartelle o pagine.
+3. **La lunghezza indicativa**, in cartelle o pagine. Se conosci solo il numero di parole, puoi [stimare le pagine a stampa]({{< relref "/guide/quante-pagine-sono" >}}). Per il calcolo della tariffa contano le battute, spazi inclusi.
 4. **Il tipo di intervento richiesto** o la difficoltà che vorresti affrontare.
 
 È utile indicare anche se hai già ricevuto una scheda di lettura e quali osservazioni desideri discutere.

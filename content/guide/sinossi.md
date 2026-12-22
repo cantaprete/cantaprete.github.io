@@ -1,8 +1,9 @@
 ---
-title: "Come scrivere una sinossi"
-description: "Come scrivere la sinossi di un romanzo, quali informazioni includere e quali errori evitare quando si presenta un manoscritto a un editore o a un'agenzia letteraria."
+title: "Come scrivere la sinossi di un libro"
+linkTitle: "Come scrivere una sinossi"
+description: "Come scrivere una sinossi per un editore o un’agenzia letteraria. Quali eventi raccontare, perché svelare il finale e quanto spazio dedicare alla trama."
 date: 2026-10-25T10:25:54Z
-lastmod: 2026-12-09T09:08:26Z
+lastmod: 2026-12-22
 url: "/come-fare-la-sinossi/"
 aliases:
   - "/guide/come-fare-la-sinossi/"
@@ -18,9 +19,9 @@ tags:
   - editoria
 ---
 
-La sinossi di un romanzo è un documento che riassume l’intera storia, dall’inizio alla fine, mettendone in evidenza gli elementi narrativi essenziali.
+La sinossi di un libro ne riassume il contenuto in poche pagine. Nel caso di un romanzo, racconta la storia dall’inizio alla fine, compresi i colpi di scena e lo scioglimento.
 
-Oltre al manoscritto, un editore o un agente letterario ti chiederà spesso di inviare la sinossi dell’opera. [Anch’io la chiedo](/servizi/editing/) per capire quale tipo di intervento richieda un manoscritto. È un documento importante, eppure quasi nessuno dei miei allievi, all’inizio, sa come scriverla.
+Oltre al manoscritto, un editore o un agente letterario ti chiederà spesso di inviare la sinossi dell’opera. Anch’io la chiedo quando preparo un [preventivo per l’editing]({{< relref "/servizi/editing" >}}#formulazione-del-preventivo) per capire quale tipo di intervento richieda un manoscritto. È un documento importante, eppure quasi nessuno dei miei allievi, all’inizio, sa come scriverla.
 
 ## La differenza tra sinossi e quarta di copertina
 
@@ -30,7 +31,7 @@ L’errore che molto spesso viene commesso è pensare che una sinossi sia la ste
 
 La sinossi **non è una quarta di copertina**. Non avere timore di svelare il colpo di scena finale: la sinossi deve raccontare tutta la storia, spoiler compresi.
 
-## Come scrivere una sinossi
+## Come scegliere gli eventi da raccontare {#come-scrivere-una-sinossi}
 
 Una buona sinossi racconta tutta la storia, ma non per questo ne contiene *ogni* parte. Una cattiva sinossi è come qualcuno che racconta un aneddoto e, invece di arrivare al punto, continua a inserire dettagli irrilevanti.
 
@@ -65,3 +66,5 @@ Se l’editore o l’agenzia letteraria a cui intendi sottoporre il manoscritto 
 In assenza di indicazioni specifiche, una o due pagine sono generalmente un buon riferimento. Se ti ritrovi con una sinossi di dieci pagine, probabilmente c’è ancora molto da sfoltire.
 
 Scrivere una sinossi, peraltro, non serve soltanto a presentare il manoscritto. È anche un modo per osservarlo da una certa distanza e individuare eventuali problemi nella sua struttura narrativa.
+
+Se hai individuato un punto debole ma non sai come affrontare la revisione, puoi chiedermi una [scheda di lettura del manoscritto]({{< relref "/servizi/schede-di-lettura" >}}).
