@@ -1,53 +1,59 @@
 ---
 title: "Corsi e laboratori"
-seoTitle: "Corsi e laboratori di scrittura"
-description: "Progettazione e conduzione di corsi di scrittura creativa e laboratori di narrazione per biblioteche, scuole, istituzioni culturali, aziende e privati."
+seoTitle: "Corsi di scrittura creativa e professionale"
+description: "Progetto e tengo corsi di scrittura creativa e professionale su misura per aziende, enti di formazione, scuole e istituzioni culturali."
 layout: service
 aliases:
   - /corsi/
-pricing: "Su preventivo"
-pricingNote: "In base alla durata, ai destinatari e alle modalità del percorso."
+pricing: "Preventivo personalizzato"
+pricingNote: "Il compenso dipende dalla progettazione richiesta, dalla durata e dalle modalità di svolgimento."
 cta:
-  label: "Proponi un corso"
+  label: "Richiedi una proposta"
   url: "#progettare-un-corso"
 serviceTopics:
   - corsi
 ---
 
-Dal 2015 tengo corsi e laboratori di scrittura in biblioteche e aziende dell'Emilia-Romagna. Collaboro con Bottega Finzioni, dove svolgo attività di docenza dal 2019.
-
-Progetto percorsi formativi per adulti, bambini e ragazzi, rivolti a chi desidera avvicinarsi alla scrittura o approfondire il funzionamento delle storie.
-
-## Che cosa si può imparare
-
-Mi interessa soprattutto capire come funzionano le storie: perché alcuni personaggi ci rimangono impressi, come si costruisce una scena, che cosa tiene insieme una trama e in che modo le scelte linguistiche cambiano la nostra esperienza di lettori.
-
-A seconda dei destinatari e degli obiettivi, un percorso può affrontare:
-
-- Le tecniche della narrazione e la costruzione delle storie.
-- La progettazione di personaggi, ambientazioni e trame.
-- Il punto di vista, la voce narrante, i dialoghi e lo stile.
-- La lettura e l'analisi di testi narrativi.
-- La revisione e la riscrittura dei propri testi.
-
-Alterno la discussione di esempi ed esercizi pratici, adattando il lavoro all'età e all'esperienza dei partecipanti.
+Dal 2019 insegno a Bottega Finzioni, dove collaboro dal 2015. Ho tenuto corsi e laboratori di scrittura in biblioteche e aziende dell’Emilia-Romagna.
 
 ## A chi si rivolgono i corsi
 
-Collaboro con biblioteche, istituzioni culturali, scuole, associazioni e aziende interessate a organizzare attività formative legate alla scrittura e alla narrazione.
+Per aziende e società di formazione propongo percorsi dedicati alla scrittura sul lavoro. Per biblioteche, associazioni, istituzioni culturali, scuole e festival progetto laboratori di narrativa.
 
-I percorsi possono essere introduttivi o di approfondimento, articolati in singoli incontri, laboratori o cicli di lezioni. È possibile concordare attività in presenza oppure online, quando il formato lo consente.
+Concordo con il committente gli obiettivi del corso e scelgo testi ed esercizi in base all’età, all’esperienza e alle esigenze dei partecipanti.
 
-Per chi desidera lavorare individualmente a un progetto di scrittura, propongo anche percorsi di [affiancamento](/servizi/ghostwriting/).
+## Che cosa si può imparare
+
+### Scrittura creativa e narrativa
+
+Nei laboratori per adulti e ragazzi alterno la lettura di esempi alla scrittura e alla discussione dei testi. Si lavora sulle tecniche narrative e sulla costruzione di una storia, dallo sviluppo dei personaggi e della trama alla stesura dei dialoghi.
+
+La revisione e la riscrittura permettono di sperimentare soluzioni diverse. Come cambia una scena se a raccontarla è un altro personaggio? Quali battute si possono tagliare senza perdere il senso del dialogo?
+
+### Scrittura professionale
+
+Propongo esercitazioni su testi di uso quotidiano, come relazioni, sintesi e proposte. L’obiettivo è esporre le informazioni con chiarezza ed efficacia, tenendo conto di chi leggerà il testo e di quali decisioni dovrà prendere.
+
+Un esercizio può consistere nel ridurre una relazione a una pagina. Si selezionano le informazioni essenziali, si decide in quale ordine presentarle e si scelgono i dati e gli esempi che sostengono l’argomentazione. In fase di revisione si eliminano le ripetizioni e si riscrivono i passaggi ambigui.
+
+## Formati e durata
+
+Le durate sono indicative e si possono adattare al programma e al calendario del committente.
+
+- **Workshop introduttivi di 2–3 ore** per affrontare un tema con un’esercitazione guidata.
+- **Laboratori intensivi di 4–8 ore** per scrivere, discutere e rivedere i testi in gruppo.
+- **Percorsi formativi di 10–20 ore** per alternare incontri, lavoro individuale e confronto sulle riscritture.
+
+Progetto anche corsi su misura, con durata e frequenza da concordare. Gli incontri possono svolgersi in presenza, online o in modalità ibrida.
 
 ## Laboratori e progetti
 
-**Storie da pescare** è uno strumento didattico per sviluppare la creatività narrativa, rivolto principalmente a bambini e bambine dai 9 ai 12 anni. Dalla pesca casuale di personaggi, oggetti e ambienti nasce l’avvio di una storia, da sviluppare con fantasia e autonomia.
-
-Puoi scoprire il laboratorio e [provare l’applicazione dedicata](/servizi/corsi/storie-da-pescare/).
+[Storie da pescare](/servizi/corsi/storie-da-pescare/) è un laboratorio di scrittura creativa per bambine e bambini dai 9 ai 12 anni. Si pescano a caso personaggi, oggetti e ambienti e si usano questi elementi per inventare una storia. Nella pagina del laboratorio puoi provare il gioco.
 
 ## Progettare un corso
 
-Per organizzare un corso o un laboratorio, scrivimi a {{< email_contatto "info" >}}.
+Se sei responsabile della formazione o organizzi attività culturali, scrivimi a {{< email_contatto "info" >}}.
 
-Indicami i destinatari, il numero indicativo di partecipanti, gli obiettivi, la durata prevista e le eventuali esigenze organizzative. A partire da queste informazioni possiamo definire insieme il programma, le modalità di svolgimento e il compenso.
+Indicami a chi è rivolto il corso, quanti partecipanti prevedi e che cosa vorresti che imparassero. Se hai già in mente un periodo, una sede o una modalità di svolgimento, segnalami anche queste esigenze.
+
+Su questa base ti preparo una proposta con programma, durata e preventivo personalizzato.
