@@ -64,8 +64,8 @@ Il risultato è una stima e non costituisce un preventivo vincolante. Per le fra
 
 ## Inviare il manoscritto
 
-Scrivimi a {{< email_contatto "manoscritti" >}} allegando il manoscritto completo, una breve presentazione del progetto e le ragioni per cui desideri una valutazione.
+Scrivimi a {{< email_contatto name="manoscritti" subject="Richiesta di scheda di lettura" >}} allegando il manoscritto completo, una breve presentazione del progetto e le ragioni per cui desideri una valutazione.
 
 Se hai dubbi specifici sul testo, indicameli: mi aiuteranno a comprendere le tue aspettative.
 
-Per valutazioni su mandato di agenzie e case editrici, scrivi a {{< email_contatto "info" >}}.
+Per valutazioni su mandato di agenzie e case editrici, scrivi a {{< email_contatto name="info" subject="Collaborazione editoriale – Schede di lettura" >}}.

@@ -8,7 +8,10 @@
     <section class="compact-content">
       <div class="container grid service-grid guide-grid">
         {{ partial "guide-aside.html" (dict "page" . "block" "index") }}
-        <article class="service-main guide-main prose">{{ .Content }}</article>
+        <article class="service-main guide-main prose">
+          {{ .Content }}
+          {{ partial "cta-finale.html" . }}
+        </article>
         {{ partial "guide-aside.html" (dict "page" . "block" "related") }}
       </div>
     </section>

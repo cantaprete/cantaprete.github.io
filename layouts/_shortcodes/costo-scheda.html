@@ -11,6 +11,9 @@
   <div id="costo-errore" role="alert"></div>
   <button class="cta" type="submit">Calcola</button>
   <div role="status" aria-atomic="true"></div>
+  <div hidden data-request>
+    <a class="cta" data-umami-event="cta-calcolatore-scheda" href="{{ .Page.Params.cta.url }}">Richiedi una scheda di lettura <span class="arrow" aria-hidden="true">→</span></a>
+  </div>
 </form>
 <noscript>Per usare il calcolatore attiva JavaScript. Puoi consultare gli esempi nella tabella qui sopra.</noscript>
 {{ partialCached "head/js.html" (dict "path" "js/costo-scheda.js" "defer" true) "costo-scheda" }}

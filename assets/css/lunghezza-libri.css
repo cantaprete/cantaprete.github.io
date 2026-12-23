@@ -37,6 +37,7 @@
   border-top: 1px solid var(--rule);
   overflow-wrap: anywhere;
 }
+.book-length [data-request] { margin-top: var(--space-4); }
 .book-length strong { display: block; font: bold 1.6rem var(--serif); }
 .book-examples { font-variant-numeric: tabular-nums; }
 .book-examples caption { text-align: left; }

@@ -11,7 +11,7 @@ aliases = ["/editing/", "/editing.html"]
 relatedServices = ["/servizi/schede-di-lettura/"]
 serviceTopics = ["editing", "sinossi"]
 [cta]
-  label = "Chiedi un preventivo"
+  label = "Richiedi un preventivo"
   url = "#primo-contatto"
 +++
 
@@ -80,7 +80,9 @@ Se vorrai riprendere il percorso in un secondo momento, concorderemo una nuova d
 
 ## Primo contatto
 
-Per un primo contatto, scrivimi a {{< email_contatto "manoscritti" >}}.
+Non è necessario inviare subito il manoscritto completo. Il primo contatto serve a capire quale intervento possa essere più adatto al tuo progetto.
+
+Se sei un autore, scrivimi a {{< email_contatto name="manoscritti" subject="Richiesta di preventivo – Editing" >}}.
 
 Nella tua email puoi indicare:
 
@@ -91,6 +93,8 @@ Nella tua email puoi indicare:
 
 È utile indicare anche se hai già ricevuto una scheda di lettura e quali osservazioni desideri discutere.
 
+Per incarichi editoriali e collaborazioni continuative con case editrici, agenzie e studi redazionali, scrivimi a {{< email_contatto name="info" subject="Collaborazione editoriale – Editing" >}}.
+
 ## Formulazione del preventivo
 
 Una volta definita la natura del progetto, per formulare un preventivo può essere necessario inviare:
@@ -98,7 +102,5 @@ Una volta definita la natura del progetto, per formulare un preventivo può esse
 1. **Il manoscritto completo**, in formato DOC, DOCX, ODT o RTF, non PDF.
 2. **Una sinossi della storia**, anche provvisoria. Se non sai da dove cominciare, puoi consultare la mia [guida alla scrittura della sinossi](/come-fare-la-sinossi/).
 3. **Ulteriori informazioni sul progetto**, incluse le tue aspettative e gli aspetti del testo che desideri approfondire.
-
-Non è necessario inviare subito il manoscritto completo: il primo contatto serve a verificare se il progetto può essere preso in carico e quale tipo di intervento può essere più adatto.
 
 Buon lavoro.

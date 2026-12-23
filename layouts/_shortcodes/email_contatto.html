@@ -1,1 +1,5 @@
-{{ partial "email_contatto.html" (.Get 0) }}
+{{- if .IsNamedParams -}}
+  {{ partial "email_contatto.html" .Params }}
+{{- else -}}
+  {{ partial "email_contatto.html" (.Get 0) }}
+{{- end -}}

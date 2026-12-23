@@ -1,1 +1,7 @@
-<a class="email-link" data-umami-event="contatto-{{ . }}" data-string="{{ . | base64Encode }}" href="#">Mostra indirizzo email</a>
+{{- $name := . -}}
+{{- $subject := "" -}}
+{{- if reflect.IsMap . -}}
+  {{- $name = .name -}}
+  {{- $subject = .subject -}}
+{{- end -}}
+<a class="email-link" data-umami-event="contatto-{{ $name }}" data-string="{{ $name | base64Encode }}"{{ with $subject }} data-subject="{{ . }}"{{ end }} href="#">Mostra indirizzo email</a>

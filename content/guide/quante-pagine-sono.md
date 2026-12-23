@@ -5,6 +5,11 @@ description: "Stima il numero di pagine di un libro a partire dalle parole o fai
 date: 2026-12-16
 lastmod: 2026-12-22
 type: "article"
+cta:
+  title: "Vuoi capire come migliorare il tuo manoscritto?"
+  text: "Una scheda di lettura offre una valutazione professionale del testo e individua le possibili direzioni di revisione."
+  label: "Scopri le schede di lettura"
+  url: "/servizi/schede-di-lettura/"
 serviceTopics:
   - editing
 ---

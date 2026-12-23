@@ -47,6 +47,6 @@ Per gli impaginati complessi, le verifiche dei contenuti e le lavorazioni che ri
 
 ## Richiedere un preventivo
 
-Per collaborazioni professionali, scrivimi a {{< email_contatto "info" >}}. Se sei un autore, puoi scrivere a {{< email_contatto "manoscritti" >}}.
+Per collaborazioni professionali, scrivimi a {{< email_contatto name="info" subject="Collaborazione editoriale – Correzione bozze" >}}. Se sei un autore, puoi scrivere a {{< email_contatto name="manoscritti" subject="Richiesta di preventivo – Correzione bozze" >}}.
 
 Indicami la tipologia di pubblicazione, la lunghezza del testo, il formato dei file, il tipo di intervento richiesto e le eventuali scadenze. Se disponibili, allega alcune pagine rappresentative del lavoro e le norme redazionali.

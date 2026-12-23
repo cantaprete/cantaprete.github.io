@@ -7,8 +7,8 @@
       <div class="hero-aside">
         <p class="lead">Dal 2015 lavoro con case editrici, istituzioni culturali e autori alla progettazione, alla scrittura e alla revisione di testi di narrativa e saggistica.</p>
         <div class="hero-actions">
-          <a class="cta" href="{{ (site.GetPage "/servizi").RelPermalink }}">Servizi professionali <span class="arrow" aria-hidden="true">→</span></a>
-          <a class="hero-secondary-link" href="{{ (site.GetPage "/contatti").RelPermalink }}">Contattami <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="cta" data-umami-event="cta-home-servizi" href="{{ (site.GetPage "/servizi").RelPermalink }}">Servizi professionali <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="hero-secondary-link" data-umami-event="cta-home-contatti" href="{{ (site.GetPage "/contatti").RelPermalink }}">Contattami <span class="arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
     </div>
@@ -21,7 +21,7 @@
       <div class="services-column">
         <h2>Servizi</h2>
         {{ range hugo.Data.services }}
-          <a class="service-link" href="{{ (site.GetPage (printf "/servizi/%s" .slug)).RelPermalink }}">
+          <a class="service-link" data-umami-event="cta-scheda-{{ .slug }}" href="{{ (site.GetPage (printf "/servizi/%s" .slug)).RelPermalink }}">
             <h3>{{ .title }}</h3>
             <span class="arrow" aria-hidden="true">→</span>
             <p>{{ .description }}</p>

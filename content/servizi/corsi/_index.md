@@ -62,7 +62,7 @@ Progetto anche corsi su misura, con durata e frequenza da concordare. Gli incont
 
 ## Progettare un corso
 
-Se sei responsabile della formazione o organizzi attività culturali, scrivimi a {{< email_contatto "info" >}}.
+Se sei responsabile della formazione o organizzi attività culturali, scrivimi a {{< email_contatto name="info" subject="Richiesta di proposta formativa" >}}.
 
 Indicami a chi è rivolto il corso, quanti partecipanti prevedi e che cosa vorresti che imparassero. Se hai già in mente un periodo, una sede o una modalità di svolgimento, segnalami anche queste esigenze.
 

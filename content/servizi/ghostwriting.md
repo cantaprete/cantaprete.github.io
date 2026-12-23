@@ -47,6 +47,6 @@ Prima dell'avvio concordiamo il perimetro del lavoro, le modalità di confronto,
 
 ## Proporre un progetto
 
-Per progetti editoriali, divulgativi o aziendali, scrivimi a {{< email_contatto "info" >}}. Per un percorso di scrittura personale, scrivi a {{< email_contatto "manoscritti" >}}.
+Per progetti editoriali, divulgativi o aziendali, scrivimi a {{< email_contatto name="info" subject="Proposta di progetto – Ghostwriting" >}}. Per un percorso di scrittura personale, scrivi a {{< email_contatto name="manoscritti" subject="Proposta di progetto – Ghostwriting" >}}.
 
 Raccontami brevemente che cosa vorresti realizzare, a chi si rivolge il progetto, quali materiali hai già a disposizione e che tipo di collaborazione immagini.

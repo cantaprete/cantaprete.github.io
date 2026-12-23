@@ -4,7 +4,8 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.email-link[data-string]').forEach(link => {
         const address = atob(link.dataset.string) + '@' + domain
 
-        link.href = 'mailto:' + address
+        const subject = link.dataset.subject
+        link.href = 'mailto:' + address + (subject ? '?subject=' + encodeURIComponent(subject) : '')
         link.textContent = address
         link.removeAttribute('data-string')
     })

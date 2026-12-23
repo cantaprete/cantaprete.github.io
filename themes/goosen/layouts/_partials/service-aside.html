@@ -35,7 +35,7 @@
   {{- end }}
   {{- with .Params.cta }}
     {{- if and .label .url }}
-      <a class="cta" href="{{ .url }}">{{ .label }} <span class="arrow" aria-hidden="true">→</span></a>
+      <a class="cta" data-umami-event="cta-servizio-laterale" href="{{ .url }}">{{ .label }} <span class="arrow" aria-hidden="true">→</span></a>
     {{- end }}
   {{- end }}
   {{- with $articles }}

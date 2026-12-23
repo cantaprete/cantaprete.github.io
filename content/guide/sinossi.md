@@ -8,6 +8,11 @@ url: "/come-fare-la-sinossi/"
 aliases:
   - "/guide/come-fare-la-sinossi/"
 type: "article"
+cta:
+  title: "Hai terminato il tuo manoscritto?"
+  text: "Una valutazione editoriale può aiutarti a individuare i punti di forza del testo e gli aspetti su cui lavorare prima di presentarlo a un editore."
+  label: "Scopri il servizio di valutazione manoscritti"
+  url: "/servizi/schede-di-lettura/"
 serviceTopics:
   - editing
   - ghostwriting
@@ -21,7 +26,7 @@ tags:
 
 La sinossi di un libro ne riassume il contenuto in poche pagine. Nel caso di un romanzo, racconta la storia dall’inizio alla fine, compresi i colpi di scena e lo scioglimento.
 
-Oltre al manoscritto, un editore o un agente letterario ti chiederà spesso di inviare la sinossi dell’opera. Anch’io la chiedo quando preparo un [preventivo per l’editing]({{< relref "/servizi/editing" >}}#formulazione-del-preventivo) per capire quale tipo di intervento richieda un manoscritto. È un documento importante, eppure quasi nessuno dei miei allievi, all’inizio, sa come scriverla.
+Oltre al manoscritto, un editore o un agente letterario ti chiederà spesso di inviare la sinossi dell’opera. Anch’io la chiedo quando preparo un [preventivo per l’editing]({{< relref "/servizi/editing" >}}#primo-contatto) per capire quale tipo di intervento richieda un manoscritto. È un documento importante, eppure quasi nessuno dei miei allievi, all’inizio, sa come scriverla.
 
 ## La differenza tra sinossi e quarta di copertina
 

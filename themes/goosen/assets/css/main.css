@@ -142,6 +142,7 @@ img { max-width: 100%; height: auto; }
 .service-hero-aside { grid-column: 9 / -1; }
 .service-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
 .service-main { grid-column: span 8; }
+.service-main > h2:first-child { margin-top: 0; }
 .service-aside { grid-column: 10 / -1; border-left: 1px solid var(--rule);
   padding-left: var(--space-5); }
 .service-aside > * + * { margin-top: var(--space-5); }

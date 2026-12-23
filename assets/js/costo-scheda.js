@@ -5,12 +5,14 @@
   const label = amount.labels[0].querySelector('span');
   const error = form.querySelector('[role="alert"]');
   const result = form.querySelector('[role="status"]');
+  const request = form.querySelector('[data-request]');
   const euro = new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR' });
 
   function clear() {
     amount.removeAttribute('aria-invalid');
     error.textContent = '';
     result.replaceChildren();
+    request.hidden = true;
   }
 
   amount.addEventListener('input', clear);
@@ -45,6 +47,7 @@
     const price = document.createElement('strong');
     price.textContent = 'Costo stimato: ' + euro.format(tariffa.fissa + tariffa.per_cartella * cartelle);
     result.append(price, `Consegna entro ${settimane} settimane dalla presa in carico.`);
+    request.hidden = false;
   });
 
   form.hidden = false;
