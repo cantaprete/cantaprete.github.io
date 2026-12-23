@@ -1,7 +1,8 @@
 ---
 title: "Come scrivere la sinossi di un libro"
+seoTitle: "Come scrivere la sinossi di un libro: guida ed esempio"
 linkTitle: "Come scrivere una sinossi"
-description: "Come scrivere una sinossi per un editore o un’agenzia letteraria. Quali eventi raccontare, perché svelare il finale e quanto spazio dedicare alla trama."
+description: "Come scrivere la sinossi di un libro per un editore o un’agenzia. Quali eventi scegliere, perché raccontare il finale e quanto scrivere, con un esempio."
 date: 2026-10-25T10:25:54Z
 lastmod: 2026-12-22
 url: "/come-fare-la-sinossi/"
@@ -24,17 +25,13 @@ tags:
   - editoria
 ---
 
-La sinossi di un libro ne riassume il contenuto in poche pagine. Nel caso di un romanzo, racconta la storia dall’inizio alla fine, compresi i colpi di scena e lo scioglimento.
+La sinossi editoriale è un breve riassunto del contenuto di un libro destinato a un editore o a un agente letterario. Nel caso di un romanzo, racconta gli eventi essenziali della storia, dall’inizio alla fine.
 
 Oltre al manoscritto, un editore o un agente letterario ti chiederà spesso di inviare la sinossi dell’opera. Anch’io la chiedo quando preparo un [preventivo per l’editing]({{< relref "/servizi/editing" >}}#primo-contatto) per capire quale tipo di intervento richieda un manoscritto. È un documento importante, eppure quasi nessuno dei miei allievi, all’inizio, sa come scriverla.
 
 ## La differenza tra sinossi e quarta di copertina
 
-La sinossi è uno sguardo d’insieme sul libro, un testo di lavoro che riassume gli aspetti principali del manoscritto. All’editore o all’agente serve per capire come funziona la storia che hai raccontato.
-
-L’errore che molto spesso viene commesso è pensare che una sinossi sia la stessa cosa di una quarta di copertina, il testo che trovi di solito stampato sul retro del libro o nel risvolto per invogliare il lettore ad acquistare il volume.
-
-La sinossi **non è una quarta di copertina**. Non avere timore di svelare il colpo di scena finale: la sinossi deve raccontare tutta la storia, spoiler compresi.
+La quarta di copertina ha il compito di invogliare il lettore a leggere il libro. Può lasciarlo col dubbio che il protagonista non riesca a cavarsela. Chi legge una sinossi per valutare il manoscritto, invece, ha bisogno di sapere **come va a finire**. Altrimenti come fa a capire se la soluzione che hai trovato è convincente e se le scelte del protagonista hanno avuto un peso nello scioglimento della storia?
 
 ## Come scegliere gli eventi da raccontare {#come-scrivere-una-sinossi}
 
@@ -56,13 +53,15 @@ Fare la sinossi delle fiabe è un buon esercizio. Se queste ti annoiano, puoi us
 
 ## Dal manoscritto alla sinossi
 
-Se hai lavorato facendo una scaletta, puoi partire da quella; se hai lavorato diversamente, dovrai riprendere il manoscritto e scorrerlo, pagina per pagina, per estrapolare i fatti essenziali.
-
-Una volta creato un primo elenco, vaglialo punto per punto, dall’inizio alla fine. A ogni riga chiediti cosa succederebbe se togliessi quel punto: la storia reggerebbe o diventerebbe incomprensibile? Si capirebbero ancora le motivazioni dei personaggi e le conseguenze delle loro azioni?
-
-Una volta individuati gli elementi essenziali, rielabora l’elenco in modo da rendere il testo fluido e discorsivo.
+1. **Elenca gli eventi.** Se hai lavorato facendo una scaletta, parti da quella. Altrimenti scorri il manoscritto, pagina per pagina, e annota i fatti principali.
+2. **Prova a togliere un evento alla volta.** La storia reggerebbe o diventerebbe incomprensibile? Si capirebbero ancora le motivazioni dei personaggi e le conseguenze delle loro azioni?
+3. **Trasforma l’elenco in un racconto.** Collega i fatti rimasti in modo che sia chiaro come si arriva dalla situazione iniziale allo scioglimento.
 
 Di norma, la sinossi si scrive in terza persona e al presente, indipendentemente dalla persona e dal tempo verbale utilizzati nel romanzo.
+
+## Un esempio di sinossi di *Cappuccetto Rosso*
+
+La mamma manda Cappuccetto Rosso a far visita alla nonna malata. Nel bosco la bambina incontra il lupo e gli dice dove abita la nonna. Il lupo le propone di fare a gara a chi arriva prima e si riserva la strada più corta. Mentre Cappuccetto Rosso si attarda a raccogliere fiori, il lupo si fa aprire dalla nonna imitando la voce della bambina, la divora e si mette a letto al suo posto. Quando arriva Cappuccetto Rosso, il lupo la invita ad avvicinarsi. La bambina si meraviglia che la nonna abbia denti così grandi. Il lupo le spiega che sono per mangiarla meglio e se la mangia.
 
 ## Quanto deve essere lunga una sinossi?
 

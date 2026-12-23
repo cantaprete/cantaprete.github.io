@@ -1,8 +1,8 @@
 +++
 title = "Editing di romanzi e saggi"
 linkTitle = "Editing narrativa e saggistica"
-seoTitle = "Editing di romanzi e saggi per autori ed editori"
-description = "Come lavoro sul tuo libro, dalla struttura allo stile. Qui trovi le tariffe per cartella, i tempi di avvio e le informazioni per chiedere un preventivo."
+seoTitle = "Editing di libri e romanzi: editor freelance e tariffe"
+description = "Lavoro sulla struttura e sullo stile di romanzi e saggi per autori e case editrici. Qui trovi le tariffe a cartella e i tempi per ricevere un preventivo."
 layout = "service"
 pricing = "Da 4,50 € a 9,00 € a cartella editoriale."
 pricingNote = "Una cartella corrisponde a **2.000 caratteri, spazi inclusi**."
@@ -15,9 +15,11 @@ serviceTopics = ["editing", "sinossi"]
   url = "#primo-contatto"
 +++
 
-Lavoro come editor di narrativa dal 2015, collaborando con agenzie letterarie, case editrici e autori indipendenti.
+Lavoro come editor di narrativa dal 2015. Come editor freelance mi occupo dell’editing di romanzi e saggi per autori, case editrici, agenzie e studi redazionali.
 
-Tengo conto tanto delle intenzioni di chi scrive quanto dell’esperienza di chi legge. Nell’editing di un romanzo posso intervenire sulla struttura narrativa, sulla costruzione dei personaggi, sul ritmo, sui dialoghi, sulla lingua e sullo stile. La natura e la profondità dell’intervento dipendono dalle caratteristiche del manoscritto e dagli obiettivi dell’autore.
+Nell’editing di un romanzo, un intervento **strutturale** può consistere nello spostare una scena perché il lettore scopra qualcosa sul protagonista prima di vederlo agire. Sul piano **stilistico** posso suggerirti di cambiare il ritmo di una frase o di togliere da un dialogo le parole che quel personaggio non direbbe mai.
+
+Per stabilire [quanto costa l’editing di un libro](#tariffario) tengo conto sia della lunghezza del manoscritto sia del tipo di lavoro che richiede.
 
 Il mio compito non è riscrivere il tuo libro come lo avrei scritto io, ma aiutarti a realizzare il libro che vuoi scrivere.
 
@@ -31,7 +33,9 @@ L’editing è un percorso di collaborazione: le scelte finali spettano sempre a
 
 È importante ricordare che un buon editing migliora il manoscritto, ma non garantisce la pubblicazione. Le decisioni di agenzie e case editrici dipendono anche dalle loro linee editoriali, dalle esigenze di catalogo e dalla sensibilità di chi valuta il testo.
 
-Se il manoscritto è ancora in fase di elaborazione, o se desideri capire quali aspetti richiedono un intervento prima di intraprendere un editing completo, potrebbe essere più utile una [scheda di lettura]({{< relref "/servizi/schede-di-lettura" >}}) o un percorso di [affiancamento alla scrittura]({{< relref "/servizi/ghostwriting" >}}).
+Se vuoi capire quali aspetti del manoscritto richiedono un intervento, puoi chiedermi una [scheda di lettura]({{< relref "/servizi/schede-di-lettura" >}}). Se cerchi un confronto continuativo mentre scrivi, propongo un percorso di [affiancamento alla scrittura]({{< relref "/servizi/ghostwriting" >}}).
+
+Anche dopo un editing professionale possono rimanere refusi o errori tipografici. Individuarli è compito della [correzione di bozze]({{< relref "/servizi/correzione-bozze" >}}).
 
 ## Quanto costa l’editing di un libro? {#tariffario}
 
