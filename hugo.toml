@@ -5,6 +5,11 @@ title = 'Jacopo Donati'
 theme = 'goosen'
 enableRobotsTXT = false
 
+# Le date editoriali dipendono solo dal front matter.
+[frontmatter]
+  date = ['date']
+  lastmod = ['lastmod', 'date']
+
 [outputs]
   home = ['HTML', 'RSS', 'LLMS']
   taxonomy = []

@@ -1,0 +1,11 @@
+{{- $dates := dict -}}
+{{- $format := "2006-01-02T15:04:05Z07:00" -}}
+{{- if .Date -}}
+  {{- $dates = dict "datePublished" (.Date.Format $format) -}}
+  {{- if .Lastmod.After .Date -}}
+    {{- $dates = merge $dates (dict "dateModified" (.Lastmod.Format $format)) -}}
+  {{- end -}}
+{{- else -}}
+  {{- warnf "%s: data di pubblicazione mancante" .Path -}}
+{{- end -}}
+{{- return $dates -}}

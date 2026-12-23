@@ -35,11 +35,9 @@
 {{- else if and .IsPage (eq .Section "guide") -}}
   {{- $type = "Article" -}}
   {{- $props = dict "headline" .Title "author" $ref "mainEntityOfPage" (dict "@id" .Permalink) -}}
-  {{- with .PublishDate -}}
-    {{- $props = merge $props (dict "datePublished" (.Format "2006-01-02T15:04:05Z07:00")) -}}
-  {{- end -}}
-  {{- if and .Lastmod (ne .Lastmod .PublishDate) -}}
-    {{- $props = merge $props (dict "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")) -}}
+  {{- $props = merge $props (partial "guide-dates.html" .) -}}
+  {{- with partial "guide-image.html" . -}}
+    {{- $props = merge $props (dict "image" .Permalink) -}}
   {{- end -}}
 {{- else if eq .Path "/guide" -}}
   {{- $type = "CollectionPage" -}}

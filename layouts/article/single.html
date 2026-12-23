@@ -3,6 +3,14 @@
     <header class="page-hero">
       <div class="container">
         <h1>{{ .Title }}</h1>
+        <p class="caption">
+          <a href="{{ (site.GetPage "/chi-sono").RelPermalink }}">{{ site.Title }}</a>
+          {{- $dates := partial "guide-dates.html" . -}}
+          {{- with or $dates.dateModified $dates.datePublished }}
+            · {{ if $dates.dateModified }}Aggiornato{{ else }}Pubblicato{{ end }} il
+            <time datetime="{{ . }}">{{ time.Format "2 January 2006" . }}</time>
+          {{- end }}
+        </p>
       </div>
     </header>
     <section class="compact-content">

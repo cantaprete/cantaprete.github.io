@@ -10,17 +10,26 @@
 {{- if partial "noindex.html" . }}
 <meta name="robots" content="noindex, follow">
 {{- end }}
-<meta property="og:type" content="{{ if and .IsPage (eq .Section "guide") }}article{{ else }}website{{ end }}">
+{{- $guide := and .IsPage (eq .Section "guide") }}
+<meta property="og:type" content="{{ if $guide }}article{{ else }}website{{ end }}">
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $description }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:site_name" content="{{ site.Title }}">
 {{- $image := resources.Get "images/self/jacopo-donati.jpg" }}
+{{- if $guide }}
+  {{- $image = partial "guide-image.html" . }}
+{{- end }}
 {{- with $image }}
 <meta property="og:image" content="{{ .Permalink }}">
 {{- end }}
+{{- if and $guide $image }}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ $image.Permalink }}">
+{{- else }}
 <meta name="twitter:card" content="summary">
+{{- end }}
 <meta name="twitter:title" content="{{ $title }}">
 {{ partialCached "head/css.html" (dict "path" "css/main.css") "main" }}
 {{- if or (.HasShortcode "lunghezza-libri") (.HasShortcode "costo-scheda") (.HasShortcode "costo-editing") }}
