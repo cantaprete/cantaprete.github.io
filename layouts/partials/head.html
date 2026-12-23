@@ -23,7 +23,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{{ $title }}">
 {{ partialCached "head/css.html" (dict "path" "css/main.css") "main" }}
-{{- if or (.HasShortcode "lunghezza-libri") (.HasShortcode "costo-scheda") }}
+{{- if or (.HasShortcode "lunghezza-libri") (.HasShortcode "costo-scheda") (.HasShortcode "costo-editing") }}
 {{ partialCached "head/css.html" (dict "path" "css/lunghezza-libri.css") "lunghezza-libri" }}
 {{- end }}
 {{- if eq .Layout "story-app" }}

@@ -1,0 +1,22 @@
+<form class="book-length" data-costo-editing aria-label="Costo dell’editing" hidden novalidate>
+  <div class="book-fields">
+    <label>Battute, spazi inclusi
+      <input name="battute" type="text" inputmode="numeric" required>
+    </label>
+    <label>Battute per cartella
+      <select name="dimensione">
+        <option value="2000">2.000</option>
+        <option value="1800">1.800</option>
+      </select>
+    </label>
+    <label>Euro per cartella
+      <input name="tariffa" type="text" inputmode="decimal" required>
+    </label>
+  </div>
+  <div id="editing-errore" role="alert"></div>
+  <button class="cta" type="submit">Calcola il costo</button>
+  <div role="status" aria-atomic="true"></div>
+  <p>La tariffa che inserisci non rappresenta il listino di Jacopo Donati. La simulazione non costituisce un preventivo e non considera arrotondamenti commerciali, minimi, prestazioni aggiuntive o imposte.</p>
+</form>
+<noscript>Per calcolare il costo senza JavaScript, dividi le battute per 2.000 o 1.800 e moltiplica il risultato per la tariffa a cartella.</noscript>
+{{ partialCached "head/js.html" (dict "path" "js/costo-editing.js" "defer" true) "costo-editing" }}
