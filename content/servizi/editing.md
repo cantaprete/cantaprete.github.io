@@ -8,7 +8,7 @@ pricing = "Da 4,50 € a 9,00 € a cartella editoriale."
 pricingNote = "Una cartella corrisponde a **2.000 caratteri, spazi inclusi**."
 duration = "Entro due settimane dalla ricezione del manoscritto comunicherò la mia disponibilità e, qualora possa prendere in carico il progetto, ti invierò un preventivo. Generalmente l’editing inizia entro uno o due mesi dall’accettazione del preventivo."
 aliases = ["/editing/", "/editing.html"]
-relatedServices = ["/servizi/schede-di-lettura/", "/servizi/consulenza-editoriale/"]
+relatedServices = ["/servizi/schede-di-lettura/", "/servizi/consulenza-editoriale/", "/servizi/affiancamento-alla-scrittura/"]
 serviceTopics = ["editing", "sinossi"]
 [cta]
   label = "Richiedi un preventivo"
@@ -33,7 +33,7 @@ L’editing è un percorso di collaborazione: le scelte finali spettano sempre a
 
 È importante ricordare che un buon editing migliora il manoscritto, ma non garantisce la pubblicazione. Le decisioni di agenzie e case editrici dipendono anche dalle loro linee editoriali, dalle esigenze di catalogo e dalla sensibilità di chi valuta il testo.
 
-Se vuoi capire quali aspetti del manoscritto richiedono un intervento, puoi chiedermi una [scheda di lettura]({{< relref "/servizi/schede-di-lettura" >}}). Se cerchi un confronto continuativo mentre scrivi, propongo un percorso di [affiancamento alla scrittura]({{< relref "/servizi/ghostwriting" >}}).
+Se vuoi capire quali aspetti del manoscritto richiedono un intervento, puoi chiedermi una [scheda di lettura]({{< relref "/servizi/schede-di-lettura" >}}). Se cerchi un confronto continuativo mentre scrivi, propongo un percorso di [affiancamento alla scrittura]({{< relref "/servizi/affiancamento-alla-scrittura" >}}).
 
 Anche dopo un editing professionale possono rimanere refusi o errori tipografici. Individuarli è compito della [correzione di bozze]({{< relref "/servizi/correzione-bozze" >}}).
 

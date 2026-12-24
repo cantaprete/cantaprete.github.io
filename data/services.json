@@ -20,9 +20,14 @@
     "description": "Un’ora di confronto individuale su un problema di scrittura, revisione o pubblicazione."
   },
   {
-    "title": "Ghostwriting e affiancamento",
+    "title": "Affiancamento alla scrittura",
+    "slug": "affiancamento-alla-scrittura",
+    "description": "Un percorso individuale di supporto alla progettazione, alla stesura e alla revisione di un libro."
+  },
+  {
+    "title": "Ghostwriting",
     "slug": "ghostwriting",
-    "description": "Scrittura su commissione, redazione di libri e supporto autoriale in fase di progetto, ricerca e stesura."
+    "description": "Progettazione e scrittura su commissione di libri, testi narrativi e progetti divulgativi."
   },
   {
     "title": "Corsi",

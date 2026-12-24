@@ -11,7 +11,7 @@ cta:
 relatedServices:
   - /servizi/editing/
   - /servizi/schede-di-lettura/
-  - /servizi/ghostwriting/
+  - /servizi/affiancamento-alla-scrittura/
 serviceTopics:
   - consulenza
   - valutazione
@@ -20,7 +20,7 @@ serviceTopics:
 
 Hai una storia che non sai come sviluppare? C'è un passaggio del tuo romanzo che non ti convince? Hai terminato il manoscritto e non sai a quali editori proporlo?
 
-La consulenza editoriale è un incontro individuale in cui possiamo affrontare una o due questioni legate al tuo progetto, senza che sia necessario avviare un [editing](/servizi/editing/) o un percorso di [affiancamento alla scrittura](/servizi/ghostwriting/#affiancamento-alla-scrittura).
+La consulenza editoriale è un incontro individuale in cui possiamo affrontare una o due questioni legate al tuo progetto, senza che sia necessario avviare un [editing](/servizi/editing/) o un percorso di [affiancamento alla scrittura](/servizi/affiancamento-alla-scrittura/).
 
 ## Di che cosa possiamo parlare
 

@@ -77,7 +77,7 @@ Questo non significa, però, svolgere una ricerca sistematica di possibili desti
 
 Una consulenza può concludersi con un unico incontro. Se parlando di un problema abbiamo trovato una strada da percorrere, potresti continuare a lavorare autonomamente senza avere bisogno di altro.
 
-Potresti però renderti conto che vorresti un confronto simile con una certa regolarità, man mano che procedi nella scrittura del romanzo. In quel caso si può pensare a un percorso di [affiancamento alla scrittura](/servizi/ghostwriting/#affiancamento-alla-scrittura), concordando modalità e frequenza degli incontri e la quantità di materiale da esaminare.
+Potresti però renderti conto che vorresti un confronto simile con una certa regolarità, man mano che procedi nella scrittura del romanzo. In quel caso si può pensare a un percorso di [affiancamento alla scrittura](/servizi/affiancamento-alla-scrittura/), concordando modalità e frequenza degli incontri e la quantità di materiale da esaminare.
 
 Allo stesso modo, può emergere che il problema affrontato durante la consulenza interessa una parte più ampia del romanzo, e che sarebbe utile una scheda di lettura o un editing.
 
