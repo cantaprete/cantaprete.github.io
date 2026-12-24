@@ -7,7 +7,7 @@
 <div class="service-groups{{ if $home }} service-groups-home{{ end }}">
   {{ range hugo.Data.serviceGroups }}
     {{ $items := where hugo.Data.services "group" .id }}
-    <section class="service-group{{ if eq (len $items) 1 }} service-group-single{{ end }}">
+    <section class="service-group{{ if and (not $home) (eq (len $items) 1) }} service-group-single{{ end }}">
       {{ if $home }}<h3 class="label">{{ .title }}</h3>{{ else }}<h2>{{ .title }}</h2>{{ end }}
       <div class="service-list">
         {{ range $items }}
@@ -19,6 +19,18 @@
             <p>{{ .description }}</p>
           </a>
         {{ end }}
+      </div>
+    </section>
+  {{ end }}
+  {{ if $home }}
+    <section class="service-group">
+      <h3 class="label">Contatti</h3>
+      <div class="service-list">
+        <div class="service-link">
+          <h4>Hai un progetto da discutere?</h4>
+          <p>Se non sai quale servizio scegliere o cerchi un collaboratore editoriale, possiamo parlarne.</p>
+          <a data-umami-event="cta-home-contatti" href="{{ (site.GetPage "/contatti").RelPermalink }}">Contattami <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
       </div>
     </section>
   {{ end }}
