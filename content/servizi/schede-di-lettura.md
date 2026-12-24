@@ -19,6 +19,7 @@ cta:
 relatedServices:
   - /servizi/editing/
   - /servizi/ghostwriting/
+  - /servizi/consulenza-editoriale/
 serviceTopics:
   - valutazione
 ---

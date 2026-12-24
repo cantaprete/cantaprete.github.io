@@ -15,6 +15,11 @@
     "description": "Valutazione editoriale di manoscritti con analisi critica, punti di forza e suggerimenti."
   },
   {
+    "title": "Consulenza editoriale",
+    "slug": "consulenza-editoriale",
+    "description": "Un’ora di confronto individuale su un problema di scrittura, revisione o pubblicazione."
+  },
+  {
     "title": "Ghostwriting e affiancamento",
     "slug": "ghostwriting",
     "description": "Scrittura su commissione, redazione di libri e supporto autoriale in fase di progetto, ricerca e stesura."

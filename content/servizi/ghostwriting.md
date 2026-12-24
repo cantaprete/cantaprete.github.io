@@ -12,6 +12,7 @@ cta:
 relatedServices:
   - /servizi/editing/
   - /servizi/schede-di-lettura/
+  - /servizi/consulenza-editoriale/
 serviceTopics:
   - ghostwriting
   - affiancamento

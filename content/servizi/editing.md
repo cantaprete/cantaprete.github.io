@@ -8,7 +8,7 @@ pricing = "Da 4,50 € a 9,00 € a cartella editoriale."
 pricingNote = "Una cartella corrisponde a **2.000 caratteri, spazi inclusi**."
 duration = "Entro due settimane dalla ricezione del manoscritto comunicherò la mia disponibilità e, qualora possa prendere in carico il progetto, ti invierò un preventivo. Generalmente l’editing inizia entro uno o due mesi dall’accettazione del preventivo."
 aliases = ["/editing/", "/editing.html"]
-relatedServices = ["/servizi/schede-di-lettura/"]
+relatedServices = ["/servizi/schede-di-lettura/", "/servizi/consulenza-editoriale/"]
 serviceTopics = ["editing", "sinossi"]
 [cta]
   label = "Richiedi un preventivo"
