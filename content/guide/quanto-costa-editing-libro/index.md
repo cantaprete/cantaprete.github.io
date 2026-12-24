@@ -15,6 +15,8 @@ cta:
 serviceTopics:
   - editing
   - valutazione
+image: "costo-editing.png"
+imageAlt: "Una bilancia con un manoscritto su un piatto e delle monete sull'altro."
 ---
 
 Hai finito di scrivere l’ultima pagina del tuo romanzo e ora cerchi qualcuno che ti aiuti nell’editing, ma non sai a chi rivolgerti. Perché alcuni chiedono 2 € a cartella, mentre altri arrivano a 10 € o più?
