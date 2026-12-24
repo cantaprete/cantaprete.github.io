@@ -1,0 +1,25 @@
+{{- $home := .IsHome -}}
+{{- range hugo.Data.services -}}
+  {{- if ne (len (where hugo.Data.serviceGroups "id" .group)) 1 -}}
+    {{- errorf "Gruppo mancante o ambiguo per il servizio %s" .slug -}}
+  {{- end -}}
+{{- end -}}
+<div class="service-groups{{ if $home }} service-groups-home{{ end }}">
+  {{ range hugo.Data.serviceGroups }}
+    {{ $items := where hugo.Data.services "group" .id }}
+    <section class="service-group{{ if eq (len $items) 1 }} service-group-single{{ end }}">
+      {{ if $home }}<h3 class="label">{{ .title }}</h3>{{ else }}<h2>{{ .title }}</h2>{{ end }}
+      <div class="service-list">
+        {{ range $items }}
+          {{ $page := site.GetPage (printf "/servizi/%s" .slug) }}
+          {{ if not $page }}{{ errorf "Pagina del servizio %s mancante" .slug }}{{ end }}
+          <a class="service-link" data-umami-event="cta-scheda-{{ .slug }}" href="{{ $page.RelPermalink }}">
+            {{ if $home }}<h4>{{ .title }}</h4>{{ else }}<h3>{{ .title }}</h3>{{ end }}
+            <span class="arrow" aria-hidden="true">→</span>
+            <p>{{ .description }}</p>
+          </a>
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
+</div>

@@ -10,7 +10,7 @@
 {{- /* Account for the grid gutters and the padding inside each column. */ -}}
 {{- $sizes := "(max-width: 480px) calc(100vw - 3rem), (max-width: 767px) 90vw, (max-width: 1199px) calc(33.75vw - 40px), (max-width: 1440px) calc(22.5vw - 49px), 275px" -}}
 {{- if .home -}}
-  {{- $sizes = "(max-width: 480px) calc(100vw - 5rem), (max-width: 767px) calc(90vw - 2rem), (max-width: 1199px) calc(33.75vw - 47px), (max-width: 1440px) calc(30vw - 53.33px), 379px" -}}
+  {{- $sizes = "auto, 24rem" -}}
 {{- end -}}
 <img {{ if .home }}loading="lazy"{{ else }}class="bio-pic"{{ end }}
   src="{{ $fallback.RelPermalink }}" srcset="{{ delimit $srcset ", " }}" sizes="{{ $sizes }}"

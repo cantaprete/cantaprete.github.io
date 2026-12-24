@@ -17,40 +17,13 @@
   {{ partial "clients.html" . }}
 
   <section class="section" id="servizi">
-    <div class="container grid">
-      <div class="services-column">
-        <h2>Servizi</h2>
-        {{ range hugo.Data.services }}
-          <a class="service-link" data-umami-event="cta-scheda-{{ .slug }}" href="{{ (site.GetPage (printf "/servizi/%s" .slug)).RelPermalink }}">
-            <h3>{{ .title }}</h3>
-            <span class="arrow" aria-hidden="true">→</span>
-            <p>{{ .description }}</p>
-          </a>
-        {{ end }}
-      </div>
-      <div class="portfolio-column">
-        <h2>Pubblicazioni</h2>
-        {{ $featuredBooks := where hugo.Data.books.itemListElement "featured" true | first 3 }}
-        <div class="home-book-grid">
-          {{ range $featuredBooks }}
-            {{ $publication := .item }}
-            {{ $publicationID := printf "publication-%s" (urlize (or .coverId $publication.name)) }}
-            <article class="home-book-card">
-              <a class="home-book-link" href="{{ (site.GetPage "/libri").RelPermalink }}#{{ $publicationID }}" aria-label="Scopri {{ $publication.name }} nella pagina Libri">
-                {{ partial "book-cover.html" (dict
-                  "coverId" .coverId
-                  "title" $publication.name
-                  "sizes" "(max-width: 360px) calc(100vw - 3rem), (max-width: 480px) calc(50vw - 2rem), (max-width: 767px) calc(45vw - .5rem), (max-width: 1199px) calc(22.5vw - 1.125rem), (max-width: 1440px) calc(15vw - 22.67px), 193px"
-                ) }}
-              </a>
-              {{ partial "publication-caption.html" . }}
-            </article>
-          {{ end }}
-          <div class="home-books-intro">
-            <p>Racconti, narrativa e libri illustrati per bambini e ragazzi.</p>
-            <a href="{{ (site.GetPage "/libri").RelPermalink }}" class="home-books-link">Tutti i libri <span class="arrow" aria-hidden="true">→</span></a>
-          </div>
-        </div>
+    <div class="container">
+      <h2>Servizi</h2>
+      {{ partial "service-groups.html" . }}
+      <div class="service-guidance">
+        <p><strong>Non sai da dove cominciare?</strong><br>
+          Possiamo discutere del tuo progetto in una consulenza individuale.</p>
+        <a data-umami-event="cta-home-consulenza" href="{{ (site.GetPage "/servizi/consulenza-editoriale").RelPermalink }}">Scopri la consulenza <span class="arrow" aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
@@ -65,8 +38,35 @@
         <p>Scrittore, editor e correttore di bozze freelance con partita IVA, attivo nell’editoria dal 2015.</p>
         <p><a href="{{ (site.GetPage "/chi-sono").RelPermalink }}">Leggi il percorso professionale <span class="arrow" aria-hidden="true">→</span></a></p>
       </div>
-      <div class="bio-placeholder" role="img" aria-label="Ritratto di Jacopo Donati">
+      <div class="bio-placeholder">
         {{ partial "portrait.html" (dict "home" true) }}
+      </div>
+    </div>
+  </section>
+
+  <section class="section home-publications">
+    <div class="container">
+      <h2>Pubblicazioni</h2>
+      {{ $featuredBooks := where hugo.Data.books.itemListElement "featured" true | first 3 }}
+      <div class="home-book-grid">
+        {{ range $featuredBooks }}
+          {{ $publication := .item }}
+          {{ $publicationID := printf "publication-%s" (urlize (or .coverId $publication.name)) }}
+          <article class="home-book-card">
+            <a class="home-book-link" href="{{ (site.GetPage "/libri").RelPermalink }}#{{ $publicationID }}" aria-label="Scopri {{ $publication.name }} nella pagina Libri">
+              {{ partial "book-cover.html" (dict
+                "coverId" .coverId
+                "title" $publication.name
+                "sizes" "auto, 12rem"
+              ) }}
+            </a>
+            {{ partial "publication-caption.html" . }}
+          </article>
+        {{ end }}
+        <div class="home-books-intro">
+          <p>Racconti, narrativa e libri illustrati per bambini e ragazzi.</p>
+          <a href="{{ (site.GetPage "/libri").RelPermalink }}" class="home-books-link">Tutti i libri <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
       </div>
     </div>
   </section>

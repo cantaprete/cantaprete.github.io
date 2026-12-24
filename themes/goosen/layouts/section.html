@@ -8,16 +8,7 @@
     <section class="compact-content">
       <div class="container">
         <div class="prose">{{ .Content }}</div>
-        <div class="grid" style="margin-top: 3rem;">
-          {{ range hugo.Data.services }}
-            <article style="grid-column: span 4;">
-              <a class="service-link" data-umami-event="cta-scheda-{{ .slug }}" href="{{ (site.GetPage (printf "/servizi/%s" .slug)).RelPermalink }}">
-                <h2>{{ .title }}</h2>
-                <p>{{ .description }}</p>
-              </a>
-            </article>
-          {{ end }}
-        </div>
+        {{ partial "service-groups.html" . }}
         {{ partial "cta-finale.html" . }}
       </div>
     </section>

@@ -2,36 +2,43 @@
   {
     "title": "Editing",
     "slug": "editing",
+    "group": "revisione",
     "description": "Revisione strutturale, narrativa e stilistica di testi di narrativa e saggistica."
   },
   {
-    "title": "Correzione bozze",
+    "title": "Correzione di bozze",
     "slug": "correzione-bozze",
+    "group": "revisione",
     "description": "Controllo ortografico, grammaticale e tipografico, anche su impaginati."
   },
   {
     "title": "Schede di lettura",
     "slug": "schede-di-lettura",
+    "group": "revisione",
     "description": "Valutazione editoriale di manoscritti con analisi critica, punti di forza e suggerimenti."
   },
   {
     "title": "Consulenza editoriale",
     "slug": "consulenza-editoriale",
+    "group": "scrittura",
     "description": "Un’ora di confronto professionale su un problema di scrittura, revisione o pubblicazione. 60 €, online."
   },
   {
     "title": "Affiancamento alla scrittura",
     "slug": "affiancamento-alla-scrittura",
+    "group": "scrittura",
     "description": "Un percorso individuale di supporto alla progettazione, alla stesura e alla revisione di un libro."
   },
   {
     "title": "Ghostwriting",
     "slug": "ghostwriting",
+    "group": "scrittura",
     "description": "Progettazione e scrittura su commissione di libri, testi narrativi e progetti divulgativi."
   },
   {
-    "title": "Corsi",
+    "title": "Corsi e laboratori di scrittura",
     "slug": "corsi",
+    "group": "formazione",
     "description": "Corsi su misura di scrittura creativa e professionale per aziende, società di formazione, scuole ed enti culturali."
   }
 ]
