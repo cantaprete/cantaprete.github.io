@@ -1,0 +1,11 @@
+{{- /* Stable sorts: apply the least significant criterion first. */ -}}
+{{- $ranked := slice -}}
+{{- $others := slice -}}
+{{- range sort .RegularPages.ByTitle "PublishDate" "desc" -}}
+  {{- if isset .Params "guideorder" -}}
+    {{- $ranked = $ranked | append . -}}
+  {{- else -}}
+    {{- $others = $others | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- return (sort $ranked "Params.guideorder" | append $others) -}}

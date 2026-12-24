@@ -41,7 +41,7 @@
   {{- end -}}
 {{- else if eq .Path "/guide" -}}
   {{- $type = "CollectionPage" -}}
-  {{- range $index, $guide := .RegularPages.ByTitle -}}
+  {{- range $index, $guide := partial "guide-order.html" . -}}
     {{- $items = $items | append (dict "@type" "ListItem" "position" (add $index 1) "name" $guide.Title "url" $guide.Permalink) -}}
   {{- end -}}
 {{- else if eq .Path "/servizi" -}}

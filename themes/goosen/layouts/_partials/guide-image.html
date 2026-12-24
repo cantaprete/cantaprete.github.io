@@ -1,11 +1,5 @@
-{{- /* image: percorso relativo al bundle della guida o ad assets/. */ -}}
-{{- $image := false -}}
-{{- with .Params.image -}}
-  {{- $source := or ($.Resources.Get .) (resources.Get .) -}}
-  {{- if and $source (reflect.IsImageResourceProcessable $source) -}}
-    {{- $image = $source.Fit "1200x1200 jpg q85" -}}
-  {{- else -}}
-    {{- warnf "%s: immagine editoriale assente o non elaborabile: %s" $.Path . -}}
-  {{- end -}}
+{{- $image := partial "guide-image-source.html" . -}}
+{{- with $image -}}
+  {{- $image = .Fit "1200x1200 jpg q85" -}}
 {{- end -}}
 {{- return $image -}}

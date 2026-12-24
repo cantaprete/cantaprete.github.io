@@ -4,6 +4,14 @@
   color-scheme: light dark;
   --paper: #f8f6f1; --ink: #191919; --muted: #65635f;
   --rule: #ccc8c0; --accent: #9e2b1b; --tint: #efe7df;
+  --guide-editing: #9e2b1b;
+  --guide-correzione-bozze: #785614;
+  --guide-schede-di-lettura: #48664c;
+  --guide-consulenza-editoriale: #375d79;
+  --guide-affiancamento-alla-scrittura: #70527d;
+  --guide-ghostwriting: #326763;
+  --guide-corsi: #675c50;
+  --guide-strumenti: #65635f;
   --serif: "freight-text-pro", "Freight fallback", Georgia, serif;
   --sans: "neue-haas-grotesk-text", "Haas fallback", Arial, sans-serif;
   --display: clamp(3rem, 6vw, 5.5rem);
@@ -192,12 +200,23 @@ th, td { padding: .75rem; border-bottom: 1px solid var(--rule); text-align: left
 .page-hero { padding-block: var(--space-8) var(--space-6); border-bottom: 2px solid var(--ink); }
 .page-hero > * { text-align: center; }
 .compact-content { padding-block: var(--space-7); }
-.guide-list { margin: 0; padding: 0; border-top: 1px solid var(--rule); list-style: none; }
-.guide-list-item { padding-block: var(--space-5); border-bottom: 1px solid var(--rule); }
+.guide-list { --columns: 2; row-gap: 0; margin: 0; padding: 0; list-style: none; }
+.guide-list-item { padding-block: var(--space-5); border-top: 1px solid var(--rule);
+  overflow-wrap: anywhere; }
+.guide-list-item img { float: right; width: 28%; margin: 0 0 var(--space-2) var(--space-4); }
+.guide-label { display: block; margin-bottom: var(--space-3); }
+.guide-label[data-service="editing"] { color: var(--guide-editing); }
+.guide-label[data-service="correzione-bozze"] { color: var(--guide-correzione-bozze); }
+.guide-label[data-service="schede-di-lettura"] { color: var(--guide-schede-di-lettura); }
+.guide-label[data-service="consulenza-editoriale"] { color: var(--guide-consulenza-editoriale); }
+.guide-label[data-service="affiancamento-alla-scrittura"] { color: var(--guide-affiancamento-alla-scrittura); }
+.guide-label[data-service="ghostwriting"] { color: var(--guide-ghostwriting); }
+.guide-label[data-service="corsi"] { color: var(--guide-corsi); }
+.guide-label[data-service="strumenti"] { color: var(--guide-strumenti); }
 .guide-list-item h2 { margin: 0; font-size: var(--h3); }
 .guide-list-item h2 a { color: var(--ink); text-decoration: none; }
 .guide-list-item h2 a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
-.guide-list-item p { max-width: 60ch; margin: var(--space-2) 0 0; color: var(--muted); }
+.guide-list-item p { margin: var(--space-2) 0 0; color: var(--muted); }
 @media (max-width: 1199px) {
   :root { --columns: 8; --gutter: 1.5rem; }
   .editorial-clients-list { justify-content: flex-start; }
@@ -238,7 +257,15 @@ th, td { padding: .75rem; border-bottom: 1px solid var(--rule); text-align: left
 }
 @media (prefers-color-scheme: dark) {
   :root { --paper: #1c1c1b; --ink: #edeae3; --muted: #aaa69f;
-    --rule: #454440; --accent: #e58b73; --tint: #2b2623; }
+    --rule: #454440; --accent: #e58b73; --tint: #2b2623;
+    --guide-editing: #e58b73;
+    --guide-correzione-bozze: #d3b16c;
+    --guide-schede-di-lettura: #9ec5a0;
+    --guide-consulenza-editoriale: #9cbcd9;
+    --guide-affiancamento-alla-scrittura: #cbb0d7;
+    --guide-ghostwriting: #8dc4bc;
+    --guide-corsi: #c4b8a8;
+    --guide-strumenti: #aaa69f; }
 }
 @media print {
   :root { color-scheme: light; --paper: #fff; --ink: #000; --muted: #333;
@@ -246,6 +273,7 @@ th, td { padding: .75rem; border-bottom: 1px solid var(--rule); text-align: left
   nav, .cta, .article-sidebar, .skip-link { display: none; }
   .container { max-width: none; padding: 0; }
   .grid { display: block; }
+  .guide-label[data-service] { color: var(--ink); }
   .prose { max-width: none; }
 }
 

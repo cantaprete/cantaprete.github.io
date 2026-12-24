@@ -5,6 +5,8 @@ description: "Stima quante pagine a stampa avrà il tuo libro dal numero di paro
 date: 2026-12-16
 lastmod: 2026-12-22
 type: "article"
+guideOrder: 40
+primaryService: "strumenti"
 cta:
   title: "Vuoi capire come migliorare il tuo manoscritto?"
   text: "Una scheda di lettura offre una valutazione professionale del testo e individua le possibili direzioni di revisione."

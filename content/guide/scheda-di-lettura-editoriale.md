@@ -15,6 +15,8 @@ cta:
 serviceTopics:
   - valutazione
   - editing
+primaryService: schede-di-lettura
+guideOrder: 25
 ---
 
 Hai letto e riletto il tuo manoscritto per capire come potevi migliorarlo. Hai modificato interi capitoli, riscritto dialoghi, tolto qualche personaggio e ora non riesci più a capire se la storia funziona meglio di prima o se qualcosa ancora non va. O magari l'hai già proposto a una casa editrice che però l'ha rifiutato, senza spiegarti perché.

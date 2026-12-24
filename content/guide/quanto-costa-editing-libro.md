@@ -7,6 +7,8 @@ lastmod: 2026-12-23
 summary: "Come si calcola il costo dell’editing di un manoscritto, perché le tariffe possono variare e che cosa valutare prima di scegliere un editor."
 seoTitle: "Quanto costa l’editing di un libro? Prezzi e preventivi"
 type: "article"
+guideOrder: 10
+primaryService: "editing"
 cta:
   title: "Parliamo del tuo manoscritto"
   text: "Se vuoi capire quale intervento sia più adatto al tuo libro e quanto potrebbe costare, puoi contattarmi."

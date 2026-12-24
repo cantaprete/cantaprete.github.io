@@ -53,6 +53,12 @@ Communicate with the user in Italian. Preserve Italian as the primary language o
 - Preserve the distinction between navigation titles and SEO titles.
 - Keep evergreen guides independent of chronological blog conventions.
 
+### Guide index
+
+- Optional numeric `guideOrder` sorts only the guide index and its JSON-LD ItemList, ascending (zero included). Unranked guides follow. Break ties and sort unranked guides by publication date descending, then title ascending.
+- Optional `primaryService` sets the index label. Use a slug from `data/services.json` or `strumenti`. Omit it for no label. Keep `serviceTopics` and CTAs independent.
+- Illustrative thumbnails are decorative by default. Set `thumbnailAlt` for an informative thumbnail.
+
 ### Asset pipeline
 
 - Process CSS and JavaScript through Hugo Pipes.

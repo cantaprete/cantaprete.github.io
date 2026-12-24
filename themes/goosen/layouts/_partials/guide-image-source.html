@@ -1,0 +1,11 @@
+{{- /* image: percorso relativo al bundle della guida o ad assets/. */ -}}
+{{- $image := false -}}
+{{- with .Params.image -}}
+  {{- $source := or ($.Resources.Get .) (resources.Get .) -}}
+  {{- if and $source (reflect.IsImageResourceProcessable $source) -}}
+    {{- $image = $source -}}
+  {{- else -}}
+    {{- warnf "%s: immagine editoriale assente o non elaborabile: %s" $.Path . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $image -}}

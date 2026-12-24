@@ -26,6 +26,7 @@
   {
     "title": "Affiancamento alla scrittura",
     "slug": "affiancamento-alla-scrittura",
+    "shortTitle": "Affiancamento",
     "group": "scrittura",
     "description": "Un percorso individuale di supporto alla progettazione, alla stesura e alla revisione di un libro."
   },
@@ -38,6 +39,7 @@
   {
     "title": "Corsi e laboratori di scrittura",
     "slug": "corsi",
+    "shortTitle": "Corsi",
     "group": "formazione",
     "description": "Corsi su misura di scrittura creativa e professionale per aziende, società di formazione, scuole ed enti culturali."
   }

@@ -7,11 +7,21 @@
   </header>
   <section class="compact-content guide-index">
     <div class="container">
-      <ul class="guide-list">
-        {{ range .RegularPages.ByTitle }}
+      <ul class="grid guide-list" role="list">
+        {{ range $index, $guide := partial "guide-order.html" . }}
           <li class="guide-list-item">
+            {{ partial "guide-label.html" . }}
+            {{ with partial "guide-image-source.html" . }}
+              {{ $thumb := .Fill "192x128 webp" }}
+              {{ $small := .Fill "96x64 webp" }}
+              {{ $large := .Fill "384x256 webp" }}
+              <img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}"
+                srcset="{{ $small.RelPermalink }} 96w, {{ $thumb.RelPermalink }} 192w, {{ $large.RelPermalink }} 384w"
+                sizes="(max-width: 767px) 25vw, (max-width: 1440px) 12.5vw, 177px"
+                alt="{{ $guide.Params.thumbnailAlt }}"{{ if ge $index 2 }} loading="lazy"{{ end }}>
+            {{ end }}
             <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-            {{ with .Description }}<p>{{ . }}</p>{{ end }}
+            {{ with or .RawSummary .Description }}<p>{{ . }}</p>{{ end }}
           </li>
         {{ end }}
       </ul>

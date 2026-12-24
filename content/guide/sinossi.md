@@ -9,6 +9,8 @@ url: "/come-fare-la-sinossi/"
 aliases:
   - "/guide/come-fare-la-sinossi/"
 type: "article"
+guideOrder: 30
+primaryService: "schede-di-lettura"
 cta:
   title: "Hai terminato il tuo manoscritto?"
   text: "Una valutazione editoriale può aiutarti a individuare i punti di forza del testo e gli aspetti su cui lavorare prima di presentarlo a un editore."

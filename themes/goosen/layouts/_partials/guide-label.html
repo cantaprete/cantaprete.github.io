@@ -1,0 +1,14 @@
+{{- if isset .Params "primaryservice" -}}
+  {{- $slug := .Params.primaryService -}}
+  {{- $label := "" -}}
+  {{- if eq $slug "strumenti" -}}
+    {{- $label = "Strumenti" -}}
+  {{- else -}}
+    {{- range where hugo.Data.services "slug" $slug -}}
+      {{- $label = or .shortTitle .title -}}
+    {{- else -}}
+      {{- warnf "%s: primaryService sconosciuto (%v)" .Path $slug -}}
+    {{- end -}}
+  {{- end -}}
+  {{- with $label }}<span class="label guide-label" data-service="{{ $slug }}">{{ . }}</span>{{ end -}}
+{{- end -}}

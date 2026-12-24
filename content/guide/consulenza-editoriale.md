@@ -7,6 +7,8 @@ date: 2026-12-24
 lastmod: 2026-12-24
 seoTitle: "Consulenza editoriale: cos'è e quando serve"
 type: "article"
+guideOrder: 20
+primaryService: "consulenza-editoriale"
 cta:
   title: "Hai una questione da discutere?"
   text: "Scopri come funziona l’incontro e quali materiali puoi inviarmi."
