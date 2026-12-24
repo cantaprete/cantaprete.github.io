@@ -3,7 +3,7 @@
   {{- if and $target .title .text .label }}
     <section class="prose">
       <h2>{{ .title }}</h2>
-      <p>{{ .text }}</p>
+      {{ $.RenderString (dict "display" "block") .text }}
       <a class="cta" data-umami-event="cta-{{ $.Section }}" href="{{ $target.RelPermalink }}">{{ .label }} <span class="arrow" aria-hidden="true">→</span></a>
     </section>
   {{- else }}

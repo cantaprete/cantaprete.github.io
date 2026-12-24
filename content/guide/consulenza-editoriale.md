@@ -87,8 +87,6 @@ Non è necessario decidere tutto prima del primo incontro.
 
 Le modalità e i prezzi variano da un professionista all'altro, anche in funzione della durata del colloquio e del lavoro preparatorio richiesto.
 
-La mia consulenza costa **60 €** e comprende un'ora di videoconferenza, preceduta, se necessario, dalla lettura di una sinossi o di un estratto concordato di non più di due cartelle editoriali (4.000 battute spazi inclusi). Se al termine della consulenza vuoi continuare con un intervento editoriale più ampio direttamente collegato al problema affrontato, il costo dell'incontro sarà scalato dal compenso del servizio successivo.
+La mia consulenza costa **60 €** e comprende un'ora di videoconferenza, preceduta, se necessario, dalla lettura di una sinossi o di un estratto concordato di non più di due cartelle editoriali (4.000 battute spazi inclusi). Se in seguito mi affidi un incarico di editing, valutazione del manoscritto o affiancamento alla scrittura direttamente collegato al problema affrontato, i 60 € saranno scalati dal compenso del nuovo incarico.
 
 Se invece desideri semplicemente capire se sono il professionista giusto per un incarico di editing, non occorre prenotare una consulenza a pagamento: possiamo organizzare un breve colloquio introduttivo gratuito e senza impegno.
-
-Per richiedere una [consulenza editoriale](/servizi/consulenza-editoriale/) puoi [contattarmi](/contatti/), raccontandomi brevemente a quale progetto stai lavorando e di cosa vorresti discutere.

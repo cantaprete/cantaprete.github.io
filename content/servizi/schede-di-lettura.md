@@ -47,6 +47,8 @@ Se, per esempio, il ritmo del romanzo rallenta a metà, nella scheda ti spiego d
 
 La scheda non prevede una correzione sistematica delle singole pagine né una riscrittura del manoscritto.
 
+Se vuoi discutere una questione specifica senza richiedere una valutazione complessiva del manoscritto, puoi scegliere una [consulenza editoriale]({{< relref "/servizi/consulenza-editoriale" >}}).
+
 Se invece desideri un confronto continuativo mentre scrivi o rielabori il testo, puoi valutare un percorso di [affiancamento alla scrittura](/servizi/affiancamento-alla-scrittura/).
 
 Una valutazione professionale non garantisce la pubblicazione e non sostituisce le decisioni di un editore o di un agente letterario.

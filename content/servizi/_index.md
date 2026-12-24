@@ -7,8 +7,12 @@ weight = 1
 [params]
     menuHighlighted = true
 [cta]
-  title = "Hai un progetto da discutere?"
-  text = "Se non sai quale servizio sia più adatto alle tue esigenze o cerchi un collaboratore editoriale per più attività, possiamo parlarne."
+  title = "Non sai quale intervento sia più adatto al tuo progetto?"
+  text = """
+Se stai lavorando a un libro e desideri confrontarti con un professionista prima di decidere come procedere, puoi richiedere una [consulenza editoriale individuale](/servizi/consulenza-editoriale/).
+
+Se invece cerchi un collaboratore per un progetto editoriale o formativo, puoi contattarmi direttamente.
+"""
   label = "Contattami"
   url = "/contatti/"
 +++

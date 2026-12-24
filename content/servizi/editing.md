@@ -33,7 +33,11 @@ L’editing è un percorso di collaborazione: le scelte finali spettano sempre a
 
 È importante ricordare che un buon editing migliora il manoscritto, ma non garantisce la pubblicazione. Le decisioni di agenzie e case editrici dipendono anche dalle loro linee editoriali, dalle esigenze di catalogo e dalla sensibilità di chi valuta il testo.
 
-Se vuoi capire quali aspetti del manoscritto richiedono un intervento, puoi chiedermi una [scheda di lettura]({{< relref "/servizi/schede-di-lettura" >}}). Se cerchi un confronto continuativo mentre scrivi, propongo un percorso di [affiancamento alla scrittura]({{< relref "/servizi/affiancamento-alla-scrittura" >}}).
+Se vuoi capire quali aspetti del manoscritto richiedono un intervento, puoi chiedermi una [scheda di lettura]({{< relref "/servizi/schede-di-lettura" >}}).
+
+Se hai un dubbio circoscritto, per esempio su come costruire una scena, può bastare una [consulenza editoriale]({{< relref "/servizi/consulenza-editoriale" >}}).
+
+Se cerchi un confronto continuativo mentre scrivi, propongo un percorso di [affiancamento alla scrittura]({{< relref "/servizi/affiancamento-alla-scrittura" >}}).
 
 Anche dopo un editing professionale possono rimanere refusi o errori tipografici. Individuarli è compito della [correzione di bozze]({{< relref "/servizi/correzione-bozze" >}}).
 

@@ -91,7 +91,11 @@ Se intendi autopubblicarti, l'editing professionale è particolarmente utile: ti
 
 Se invece vuoi presentare il manoscritto a un editore o a un'agenzia letteraria, un editing può aiutarti a mettere a punto il progetto. Non è però un requisito per la presentazione, né una garanzia di pubblicazione.
 
-Se non sei ancora sicuro che la storia funzioni, una [scheda di lettura]({{< relref "/servizi/schede-di-lettura" >}}) può essere un primo passo meno costoso e più proporzionato: riceverai un'analisi del manoscritto e puoi decidere se occuparti personalmente della revisione. Se il tuo obiettivo principale è imparare a scrivere meglio, può essere più utile frequentare uno o due buoni [corsi di scrittura]({{< relref "/servizi/corsi" >}}), acquisendo consapevolezza di alcuni meccanismi che potrai applicare anche ai libri successivi. C’è [Bottega Finzioni](https://www.bottegafinzioni.it), dove insegno, c’è la [Scuola Belleville](https://www.bellevillelascuola.com), e ce ne sono molte altre: scegli quella il cui programma risponde meglio alle tue esigenze.
+Se non sei ancora sicuro che la storia funzioni, una [scheda di lettura]({{< relref "/servizi/schede-di-lettura" >}}) può essere un primo passo meno costoso e più proporzionato: riceverai un'analisi del manoscritto e puoi decidere se occuparti personalmente della revisione.
+
+Se il dubbio riguarda un singolo passaggio, per esempio il punto di vista da adottare in una scena, può bastare discuterne con un editor durante una [consulenza editoriale]({{< relref "/servizi/consulenza-editoriale" >}}).
+
+Se il tuo obiettivo principale è imparare a scrivere meglio, può essere più utile frequentare uno o due buoni [corsi di scrittura]({{< relref "/servizi/corsi" >}}), acquisendo consapevolezza di alcuni meccanismi che potrai applicare anche ai libri successivi. C’è [Bottega Finzioni](https://www.bottegafinzioni.it), dove insegno, c’è la [Scuola Belleville](https://www.bellevillelascuola.com), e ce ne sono molte altre: scegli quella il cui programma risponde meglio alle tue esigenze.
 
 Infine, il problema potrebbe non esserci affatto. Se da un primo esame il manoscritto sembra già ben costruito e ben scritto, può non esserci motivo di intervenire. In questi casi preferisco dirlo all'autore, anche a costo di rinunciare all'incarico. Se desidera comunque un'analisi più approfondita, possiamo valutare insieme quale lavoro abbia senso fare.
 

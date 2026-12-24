@@ -14,7 +14,7 @@ Per case editrici, agenzie, studi redazionali, aziende, enti di formazione e ist
 
 ## Manoscritti e servizi per autori
 
-Per richieste di editing, correzione di bozze, valutazione di manoscritti e affiancamento alla scrittura.
+Per richieste di editing, correzione di bozze, valutazione di manoscritti, consulenza editoriale e affiancamento alla scrittura.
 
 **{{< email_contatto "manoscritti" >}}**
 
