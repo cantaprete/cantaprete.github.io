@@ -5,7 +5,6 @@ summary: "Come rileggere il proprio romanzo con distacco, valutare le critiche e
 slug: "quando-serve-editing"
 date: 2026-12-26
 lastmod: 2026-12-26
-draft: true
 seoTitle: "Quando serve l’editing di un manoscritto?"
 author: "Jacopo Donati"
 type: "article"
