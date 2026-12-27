@@ -8,8 +8,6 @@ sitemap:
   disable: true
 ---
 
-# Privacy e cookie
-
 ## Titolare del trattamento
 
 Il titolare del trattamento dei dati personali è Jacopo Donati, contattabile all'indirizzo {{< email_contatto "info" >}}.
@@ -62,7 +60,7 @@ L'utilizzo di tali servizi può comportare trasferimenti di dati al di fuori del
 
 Nei limiti previsti dagli articoli 15–22 del GDPR, l'interessato può richiedere l'accesso ai propri dati personali, la rettifica, la cancellazione, la limitazione del trattamento e la portabilità dei dati, nonché opporsi al trattamento.
 
-Per esercitare tali diritti è possibile scrivere a info@jacopodonati.it.
+Per esercitare tali diritti è possibile scrivere a {{< email_contatto "info" >}}.
 
 L'interessato ha inoltre diritto di presentare un reclamo al [Garante per la protezione dei dati personali](https://www.garanteprivacy.it/).
 
